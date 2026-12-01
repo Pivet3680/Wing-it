@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 3a2e0d8f977160948abb81f6c90d3818
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2139937029267088111
+    second: Luna_StandingShoot_90deg 1_0
+  - first:
+      213: -1798376960254720878
+    second: Luna_StandingShoot_90deg 1_1
+  - first:
+      213: 2929077748959901437
+    second: Luna_StandingShoot_90deg 1_2
+  - first:
+      213: 8178317221286951941
+    second: Luna_StandingShoot_90deg 1_3
+  - first:
+      213: -3688931087990802563
+    second: Luna_StandingShoot_90deg 1_4
+  - first:
+      213: -8593334090884774826
+    second: Luna_StandingShoot_90deg 1_5
+  - first:
+      213: -7510094550338847838
+    second: Luna_StandingShoot_90deg 1_6
+  - first:
+      213: -231468483401118717
+    second: Luna_StandingShoot_90deg 1_7
+  - first:
+      213: -8331089218756270139
+    second: Luna_StandingShoot_90deg 1_8
+  - first:
+      213: 3354030743510796567
+    second: Luna_StandingShoot_90deg 1_9
+  - first:
+      213: 8636085430976791677
+    second: Luna_StandingShoot_90deg 1_10
+  - first:
+      213: 6210125776385258096
+    second: Luna_StandingShoot_90deg 1_11
+  - first:
+      213: 2182735667485734563
+    second: Luna_StandingShoot_90deg 1_12
+  - first:
+      213: 8199676784936015107
+    second: Luna_StandingShoot_90deg 1_13
+  - first:
+      213: -5899395935675673140
+    second: Luna_StandingShoot_90deg 1_14
+  - first:
+      213: -6060114061264058578
+    second: Luna_StandingShoot_90deg 1_15
+  - first:
+      213: 8580502455727907187
+    second: Luna_StandingShoot_90deg 1_16
+  - first:
+      213: 7163220324406406274
+    second: Luna_StandingShoot_90deg 1_17
+  - first:
+      213: -3410954470090982358
+    second: Luna_StandingShoot_90deg 1_18
+  - first:
+      213: 9014123810403240074
+    second: Luna_StandingShoot_90deg 1_19
+  - first:
+      213: -4795764399808920194
+    second: Luna_StandingShoot_90deg 1_20
+  - first:
+      213: -8880665365606857912
+    second: Luna_StandingShoot_90deg 1_21
+  - first:
+      213: 6667451452652066399
+    second: Luna_StandingShoot_90deg 1_22
+  - first:
+      213: -1362686610422720378
+    second: Luna_StandingShoot_90deg 1_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_0
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 2324
+        width: 202
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d94d81c9a6d42e0800000000000000
+      internalID: -2139937029267088111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_1
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 2324
+        width: 203
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29445cfcea1ea07e0800000000000000
+      internalID: -1798376960254720878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_2
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 2324
+        width: 203
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6714a91bc26a820800000000000000
+      internalID: 2929077748959901437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_3
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 2324
+        width: 203
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cb443ae283f7170800000000000000
+      internalID: 8178317221286951941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_4
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1876
+        width: 203
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77b96368b84eccc0800000000000000
+      internalID: -3688931087990802563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_5
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1876
+        width: 203
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6540f8c7c285eb880800000000000000
+      internalID: -8593334090884774826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_6
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 1876
+        width: 203
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abb471fbc8c6c790800000000000000
+      internalID: -7510094550338847838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_7
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 1876
+        width: 203
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c8d2604a8a9ccf0800000000000000
+      internalID: -231468483401118717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_8
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1428
+        width: 203
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c722fbde76026c80800000000000000
+      internalID: -8331089218756270139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_9
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1428
+        width: 203
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71943b8d039eb8e20800000000000000
+      internalID: 3354030743510796567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_10
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 1428
+        width: 203
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d744c4b81f989d770800000000000000
+      internalID: 8636085430976791677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_11
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 1428
+        width: 203
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072b0ffad7cce2650800000000000000
+      internalID: 6210125776385258096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_12
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 980
+        width: 203
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6ff036682aa4e10800000000000000
+      internalID: 2182735667485734563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_13
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 980
+        width: 203
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305d027979a1bc170800000000000000
+      internalID: 8199676784936015107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_14
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 980
+        width: 202
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc51ba027a2212ea0800000000000000
+      internalID: -5899395935675673140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_15
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 980
+        width: 202
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2781008e5626eba0800000000000000
+      internalID: -6060114061264058578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_16
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 532
+        width: 202
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3716704a581141770800000000000000
+      internalID: 8580502455727907187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_17
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 532
+        width: 202
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c2a14ceeed86360800000000000000
+      internalID: 7163220324406406274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_18
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 532
+        width: 202
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c32314bfad9a0d0800000000000000
+      internalID: -3410954470090982358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_19
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 532
+        width: 202
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88c970c8d9981d70800000000000000
+      internalID: 9014123810403240074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_20
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 84
+        width: 202
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75cceaffa5027db0800000000000000
+      internalID: -4795764399808920194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_21
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 84
+        width: 202
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84383e9d6e981c480800000000000000
+      internalID: -8880665365606857912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_22
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 84
+        width: 202
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f561d7045cb878c50800000000000000
+      internalID: 6667451452652066399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Luna_StandingShoot_90deg 1_23
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 84
+        width: 202
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68892956fb3c61de0800000000000000
+      internalID: -1362686610422720378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Luna_StandingShoot_90deg 1_0: -2139937029267088111
+      Luna_StandingShoot_90deg 1_1: -1798376960254720878
+      Luna_StandingShoot_90deg 1_10: 8636085430976791677
+      Luna_StandingShoot_90deg 1_11: 6210125776385258096
+      Luna_StandingShoot_90deg 1_12: 2182735667485734563
+      Luna_StandingShoot_90deg 1_13: 8199676784936015107
+      Luna_StandingShoot_90deg 1_14: -5899395935675673140
+      Luna_StandingShoot_90deg 1_15: -6060114061264058578
+      Luna_StandingShoot_90deg 1_16: 8580502455727907187
+      Luna_StandingShoot_90deg 1_17: 7163220324406406274
+      Luna_StandingShoot_90deg 1_18: -3410954470090982358
+      Luna_StandingShoot_90deg 1_19: 9014123810403240074
+      Luna_StandingShoot_90deg 1_2: 2929077748959901437
+      Luna_StandingShoot_90deg 1_20: -4795764399808920194
+      Luna_StandingShoot_90deg 1_21: -8880665365606857912
+      Luna_StandingShoot_90deg 1_22: 6667451452652066399
+      Luna_StandingShoot_90deg 1_23: -1362686610422720378
+      Luna_StandingShoot_90deg 1_3: 8178317221286951941
+      Luna_StandingShoot_90deg 1_4: -3688931087990802563
+      Luna_StandingShoot_90deg 1_5: -8593334090884774826
+      Luna_StandingShoot_90deg 1_6: -7510094550338847838
+      Luna_StandingShoot_90deg 1_7: -231468483401118717
+      Luna_StandingShoot_90deg 1_8: -8331089218756270139
+      Luna_StandingShoot_90deg 1_9: 3354030743510796567
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

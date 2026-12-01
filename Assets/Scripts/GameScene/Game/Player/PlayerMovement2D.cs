@@ -57,6 +57,11 @@ public class PlayerMovement2D : MonoBehaviour
 
     public int FacingDirection { get; private set; } = 1;
 
+    public int _aimDirection = 1;
+
+    private static readonly int ShootingStateHash =
+        Animator.StringToHash("Base Layer.Shooting");
+
     private void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
@@ -195,6 +200,7 @@ public class PlayerMovement2D : MonoBehaviour
         if (_isDashing)
         {
             _isDashing = false;
+            _animator?.SetBool("isDashing", false);
             _rb.gravityScale = _originalGravity;
         }
         // 무적 상태라면, 피격 무시
@@ -218,6 +224,7 @@ public class PlayerMovement2D : MonoBehaviour
     private void StartDash()
     {
         _isDashing = true;
+        _animator?.SetBool("isDashing", true);
 
         _dashDirection = FacingDirection;
         _dashStartX = _rb.position.x;
@@ -244,6 +251,7 @@ public class PlayerMovement2D : MonoBehaviour
     private void StopDash()
     {
         _isDashing = false;
+        _animator?.SetBool("isDashing", false);
 
         // 중력 복원
         _rb.gravityScale = _originalGravity;
@@ -292,6 +300,8 @@ public class PlayerMovement2D : MonoBehaviour
             _rb.gravityScale = _originalGravity;
 
         _isDashing = false;
+
+        _animator?.SetBool("isDashing", false);
     }
 
     private void OnDrawGizmosSelected()
@@ -305,5 +315,45 @@ public class PlayerMovement2D : MonoBehaviour
             _groundCheck.position,
             _checkSize
         );
+    }
+
+    private void LateUpdate()
+    {
+        if(_spriteRenderer == null || _animator == null)
+        {
+            return;
+        }
+
+        bool isShooting =
+            _animator.GetCurrentAnimatorStateInfo(0)
+            .fullPathHash == ShootingStateHash;
+
+        if(isShooting && !_isDashing
+            && !_isCrouching && !_isknockedBack)
+        {
+            _spriteRenderer.flipX = _aimDirection < 0;
+        }
+        else
+        {
+            _spriteRenderer.flipX = FacingDirection < 0;
+        }
+    }
+
+    public void SetAimDirection(Vector2 direction)
+    {
+        float horizontal = direction.normalized.x;
+
+        if(horizontal < -0.05f)
+        {
+            _aimDirection = -1;
+        }
+        else if (horizontal > 0.05f)
+        {
+            _aimDirection = 1;
+        }
+        else
+        {
+            _aimDirection = _spriteRenderer.flipX ? -1 : 1;
+        }
     }
 }
