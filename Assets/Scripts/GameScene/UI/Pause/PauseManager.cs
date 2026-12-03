@@ -1,0 +1,120 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
+
+public class PauseManager : MonoBehaviour
+{
+    [Header("Pause UI")]
+    [SerializeField] private GameObject _pauseMenu;
+
+    [Header("Pause UI")]
+    [SerializeField] private GameObject _aimCursorUI;
+
+    [Header("Scene Settings")]
+    [SerializeField] private string _stageSelectSceneName;
+    [SerializeField] private string _titleSceneName;
+    private bool _isPaused = false;
+
+    public bool Ispause => _isPaused;
+
+    private void Awake()
+    {
+        _pauseMenu.SetActive(false);
+    }
+
+    private void Update()
+    {
+        if (Keyboard.current == null)
+            return;
+
+        if (Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            TogglePause();
+        }
+    }
+    public void TogglePause()
+    {
+        if (_isPaused)
+        {
+            Resume();
+        }
+        else
+        {
+            Pause();
+        }
+    }
+
+
+    public void Pause()
+    {
+        _isPaused = true;
+        Time.timeScale = 0f;
+
+        _pauseMenu.SetActive(true);
+        if (_aimCursorUI != null)
+            _aimCursorUI.SetActive(false);
+
+        Cursor.visible = true;
+    }
+
+    public void Resume()
+    {
+        _isPaused = false;
+        Time.timeScale = 1f;
+
+        _pauseMenu.SetActive(false);
+
+        // 조준점 활성화
+        if (_aimCursorUI != null)
+            _aimCursorUI.SetActive(true);
+
+        // 일반 마우스 커서 숨김
+        Cursor.visible = _aimCursorUI == null;
+    }
+
+    // 스테이지 선택창 이동
+    public void GoToStageSelect()
+    {
+        LoadScene(_stageSelectSceneName);
+    }
+
+    // 타이틀 화면 이동
+    public void GotoTitle()
+    {
+        LoadScene(_titleSceneName);
+    }
+
+    // 공통씬 전환 처리
+    private void LoadScene(string sceneName)
+    {
+        if(string.IsNullOrWhiteSpace(sceneName) ||
+            !Application.CanStreamedLevelBeLoaded(sceneName))
+        {
+            Debug.LogWarning($"불러 올 수 없는 씬 : {sceneName}");
+            return;
+        }
+
+        Time.timeScale = 1f;
+        Cursor.visible = true;
+
+        SceneManager.LoadScene(sceneName);
+    }
+
+    // 게임 종료
+    public void QuitGame()
+    {
+        Time.timeScale = 1f;
+        Cursor.visible = true;
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
+    }
+
+    private void OnDestroy()
+    {
+        Time.timeScale = 1f;
+        Cursor.visible = true;
+    }
+}
