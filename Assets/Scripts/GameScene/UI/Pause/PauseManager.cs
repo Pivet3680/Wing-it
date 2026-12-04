@@ -6,16 +6,25 @@ public class PauseManager : MonoBehaviour
 {
     [Header("Pause UI")]
     [SerializeField] private GameObject _pauseMenu;
-
-    [Header("Pause UI")]
     [SerializeField] private GameObject _aimCursorUI;
+
+    // 추가: 스테이지 클리어 상태 참조
+    [Header("Stage State")]
+    [SerializeField]
+    private StageClearController _stageClearController;
 
     [Header("Scene Settings")]
     [SerializeField] private string _stageSelectSceneName;
     [SerializeField] private string _titleSceneName;
+
     private bool _isPaused = false;
 
     public bool Ispause => _isPaused;
+
+    // 추가: 일시정지 기능 사용 가능 여부
+    private bool CanPause =>
+        _stageClearController == null ||
+        !_stageClearController.IsCleared;
 
     private void Awake()
     {
@@ -24,6 +33,10 @@ public class PauseManager : MonoBehaviour
 
     private void Update()
     {
+        // 추가: 클리어 이후 입력 차단
+        if (!CanPause)
+            return;
+
         if (Keyboard.current == null)
             return;
 
@@ -32,8 +45,13 @@ public class PauseManager : MonoBehaviour
             TogglePause();
         }
     }
+
     public void TogglePause()
     {
+        // 추가: UI 버튼을 통한 호출도 차단
+        if (!CanPause)
+            return;
+
         if (_isPaused)
         {
             Resume();
@@ -44,13 +62,17 @@ public class PauseManager : MonoBehaviour
         }
     }
 
-
     public void Pause()
     {
+        // 추가
+        if (!CanPause)
+            return;
+
         _isPaused = true;
         Time.timeScale = 0f;
 
         _pauseMenu.SetActive(true);
+
         if (_aimCursorUI != null)
             _aimCursorUI.SetActive(false);
 
@@ -59,6 +81,10 @@ public class PauseManager : MonoBehaviour
 
     public void Resume()
     {
+        // 추가
+        if (!CanPause)
+            return;
+
         _isPaused = false;
         Time.timeScale = 1f;
 
@@ -84,10 +110,10 @@ public class PauseManager : MonoBehaviour
         LoadScene(_titleSceneName);
     }
 
-    // 공통씬 전환 처리
+    // 공통 씬 전환 처리
     private void LoadScene(string sceneName)
     {
-        if(string.IsNullOrWhiteSpace(sceneName) ||
+        if (string.IsNullOrWhiteSpace(sceneName) ||
             !Application.CanStreamedLevelBeLoaded(sceneName))
         {
             Debug.LogWarning($"불러 올 수 없는 씬 : {sceneName}");
@@ -105,6 +131,7 @@ public class PauseManager : MonoBehaviour
     {
         Time.timeScale = 1f;
         Cursor.visible = true;
+
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
 #else
