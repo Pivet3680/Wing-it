@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class PlayerHealth2D : MonoBehaviour
@@ -16,6 +17,15 @@ public class PlayerHealth2D : MonoBehaviour
     public int MaxHealth => _maxHealth;
     public int CurrentHealth => _currentHealth;
     public bool IsDead => _isDead;
+
+    // 현재 체력 또는 최대 체력이 변경되면 호출
+    public event Action<int, int> OnHealthChanged;
+    
+    // ㅕㅑdp guswo cpfur wjdqh wjsekf
+    private void NotifyHealthChanged()
+    {
+        OnHealthChanged?.Invoke(_currentHealth, _maxHealth);
+    }
 
     public bool IsInvincible =>
         Time.time < _invincibleUntil;
@@ -41,6 +51,7 @@ public class PlayerHealth2D : MonoBehaviour
 
         // 현재 체력 감소
         _currentHealth = Mathf.Max(0, _currentHealth - damage);
+        NotifyHealthChanged();
 
         Debug.Log($"Player Hp : {_currentHealth}/{_maxHealth}");
 
@@ -67,7 +78,11 @@ public class PlayerHealth2D : MonoBehaviour
             return;
 
         _currentHealth = Mathf.Min(
-            _maxHealth, _currentHealth + amount);
+            _maxHealth, 
+            _currentHealth + amount
+            );
+
+        NotifyHealthChanged();
         
     }
 
@@ -79,6 +94,8 @@ public class PlayerHealth2D : MonoBehaviour
         _isDead = true;
         _currentHealth = 0;
 
+        NotifyHealthChanged();
+
         Debug.Log("Player Dead");
         게임오버트렌지션.Play(this);
     }
@@ -88,5 +105,41 @@ public class PlayerHealth2D : MonoBehaviour
         _currentHealth = _maxHealth;
         _isDead = false;
         _invincibleUntil = 0f;
+
+        NotifyHealthChanged();
+    }
+
+    public void ChangeMaxHealth(
+        int amount,
+        bool healAddedHealth = true)
+    {
+        if (amount == 0)
+            return;
+
+        int previousMax = _maxHealth;
+
+        // 최대 체력은 최소 1
+        _maxHealth = Mathf.Max(
+            1,
+            _maxHealth + amount
+            );
+
+        int difference = _maxHealth - previousMax;
+
+        // 최대 체력이 증가하면 증가량만큼 회복
+        if(difference > 0 && healAddedHealth && !_isDead)
+        {
+            _currentHealth += difference;
+        }
+
+        // 현재 체력이 최대 체력을 초과하지 않도록 제한
+        _currentHealth = Mathf.Clamp(
+            _currentHealth,
+            0,
+            _maxHealth
+            );
+
+        // 최대 체력 변경 시 UI 갱신
+        NotifyHealthChanged();
     }
 }

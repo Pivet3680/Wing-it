@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: fb1821fc9cd1a60489b8da24ec4f6178
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6677096331377338447
+    second: RingFill_0
+  - first:
+      213: 8762730399329740237
+    second: RingFill_1
+  - first:
+      213: -4516122357250067044
+    second: RingFill_2
+  - first:
+      213: -3525386153158741790
+    second: RingFill_3
+  - first:
+      213: 258554743671012924
+    second: RingFill_4
+  - first:
+      213: 1908708234690116684
+    second: RingFill_5
+  - first:
+      213: -6193279329978529751
+    second: RingFill_6
+  - first:
+      213: -2422614036476636101
+    second: RingFill_7
+  - first:
+      213: 2855892215113027931
+    second: RingFill_8
+  - first:
+      213: -7784507902920470096
+    second: RingFill_9
+  - first:
+      213: -2808299236074848738
+    second: RingFill_10
+  - first:
+      213: -8200987424816845949
+    second: RingFill_11
+  - first:
+      213: -4562018383360551273
+    second: RingFill_12
+  - first:
+      213: 8867744577970651029
+    second: RingFill_13
+  - first:
+      213: 9140788912048397358
+    second: RingFill_14
+  - first:
+      213: -1636785144958492057
+    second: RingFill_15
+  - first:
+      213: 8399199788877919828
+    second: RingFill_16
+  - first:
+      213: 5375162371013751155
+    second: RingFill_17
+  - first:
+      213: -7664343541091876102
+    second: RingFill_18
+  - first:
+      213: -6191725539057205131
+    second: RingFill_19
+  - first:
+      213: -7946453145925896754
+    second: RingFill_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RingFill_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 29
+        width: 834
+        height: 830
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7903d63403653a0800000000000000
+      internalID: -6677096331377338447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_1
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 717
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5e09a0fd87b9970800000000000000
+      internalID: 8762730399329740237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_2
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 702
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95f8edb4a28351c0800000000000000
+      internalID: -4516122357250067044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_3
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 711
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e074e4d8ff431fc0800000000000000
+      internalID: -3525386153158741790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_4
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 650
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3eb0836b22969300800000000000000
+      internalID: 258554743671012924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_5
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 599
+        width: 54
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c3194d6081d7a10800000000000000
+      internalID: 1908708234690116684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_6
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 579
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9284cd5434d0d0aa0800000000000000
+      internalID: -6193279329978529751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_7
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 571
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b345fef8e55216ed0800000000000000
+      internalID: -2422614036476636101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_8
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 569
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b519d96a6da22a720800000000000000
+      internalID: 2855892215113027931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_9
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 571
+        width: 31
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1543f6e4fd7f390800000000000000
+      internalID: -7784507902920470096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_10
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 303
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ef1ca49bae609d0800000000000000
+      internalID: -2808299236074848738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_11
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 288
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ba858436d303e80800000000000000
+      internalID: -8200987424816845949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_12
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 267
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7961ef0737470b0c0800000000000000
+      internalID: -4562018383360551273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_13
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 242
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f36d8d5be801b70800000000000000
+      internalID: 8867744577970651029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_14
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 239
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c5975e51b9ade70800000000000000
+      internalID: 9140788912048397358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_15
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 185
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762ec1d2598f849e0800000000000000
+      internalID: -1636785144958492057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_16
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 188
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456ba9505b3ff8470800000000000000
+      internalID: 8399199788877919828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_17
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 164
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371325692b9689a40800000000000000
+      internalID: 5375162371013751155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_18
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 43
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2c8a42828c2a590800000000000000
+      internalID: -7664343541091876102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_19
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 46
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57008c96d62921aa0800000000000000
+      internalID: -6191725539057205131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingFill_20
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec53dc447f688b190800000000000000
+      internalID: -7946453145925896754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RingFill_0: -6677096331377338447
+      RingFill_1: 8762730399329740237
+      RingFill_10: -2808299236074848738
+      RingFill_11: -8200987424816845949
+      RingFill_12: -4562018383360551273
+      RingFill_13: 8867744577970651029
+      RingFill_14: 9140788912048397358
+      RingFill_15: -1636785144958492057
+      RingFill_16: 8399199788877919828
+      RingFill_17: 5375162371013751155
+      RingFill_18: -7664343541091876102
+      RingFill_19: -6191725539057205131
+      RingFill_2: -4516122357250067044
+      RingFill_20: -7946453145925896754
+      RingFill_3: -3525386153158741790
+      RingFill_4: 258554743671012924
+      RingFill_5: 1908708234690116684
+      RingFill_6: -6193279329978529751
+      RingFill_7: -2422614036476636101
+      RingFill_8: 2855892215113027931
+      RingFill_9: -7784507902920470096
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

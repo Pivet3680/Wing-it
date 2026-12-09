@@ -44,6 +44,13 @@ public sealed class 게임오버트렌지션 : MonoBehaviour
         var transition = FindFirstObjectByType<게임오버트렌지션>();
         if (!transition)
         {
+            if (player.gameObject.scene.name == "GameScene" &&
+                Application.CanStreamedLevelBeLoaded(player.gameObject.scene.path))
+            {
+                SceneManager.LoadScene(player.gameObject.scene.path);
+                return;
+            }
+
             Debug.LogError("Game Over: add 게임오버트렌지션 to the gameplay scene.", player);
             return;
         }

@@ -18,6 +18,8 @@ public class PlayerMovement2D : MonoBehaviour
 
     private bool _isknockedBack;
     private float _knockbackEndTime;
+    public bool IsKnockedBack =>
+        _isknockedBack && Time.time < _knockbackEndTime;
     private float _invincibleEndTime;
 
     [Header("Ground Check")]

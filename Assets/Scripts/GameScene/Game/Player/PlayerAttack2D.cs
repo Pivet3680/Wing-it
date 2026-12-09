@@ -1,8 +1,43 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class PlayerAttack2D : MonoBehaviour
 {
+    [Header("Pet")]
+    [SerializeField]
+    private PetTransform2D _petTransform;
+
+    [Header("Ammo Setting")]
+    [SerializeField, Min(1)]
+    private int _maxAmmo = 9;
+
+    [SerializeField, Min(0.01f)]
+    private float _reloadDuration = 1.2f;
+    // 현재 남은 탄약
+    private int _currentAmmo;
+    // 재장전 진행 여부
+    private bool _isReloading;
+    // 남은 재장전 시간
+    private float _reloadRemaining;
+
+    public int MaxAmmo => _maxAmmo;
+
+    public int CurrentAmmo => _currentAmmo;
+
+    public bool IsReloading => _isReloading;
+
+    // 현재 탄창 비율 (0 ~ 1)
+    public float AmmoRatio =>
+        (float)_currentAmmo / _maxAmmo;
+
+    // 재장전 진행률 (0 ~ 1)
+    public float ReloadProgress =>
+        _isReloading
+        ? 1f - Mathf.Clamp01(
+            _reloadRemaining / _reloadDuration)
+        : 0f;
+
     // 총알 프리팹의 Projectile2D 컴포넌트 참조
     [SerializeField] private Projectile2D _bulletPrefab;
 
@@ -31,17 +66,56 @@ public class PlayerAttack2D : MonoBehaviour
         // MainCamera 태그가 지정된 카메라를 가져와 저장
         _mainCamera = Camera.main;
         _movement = GetComponent<PlayerMovement2D>();
+
+        // 게임 시작 시 탄창을 가득 채울
+        _currentAmmo = _maxAmmo;
     }
 
     private void Update()
     {
-        // 마우스 장치가 없다면 이번 Update 종료
-        if (Mouse.current == null) return;
+        // 일시정지 중에는 모든 처리 중단
+        if (Time.timeScale == 0f)
+            return;
+        
+        // 블록 상태라면 재장전 취소 및 사격 제한
+        if(_petTransform != null && _petTransform.IsBlock)
+        {
+            CancelReload();
+            return;
+        }
 
-        // 게임 시간 배율이 0이면 이번 Update 종료
-        if (Time.timeScale == 0f) return;
+        // 재장전 진행
+        if(_isReloading)
+        {
+            UpdateReload();
+            return;
+        }
 
-        // 마우스 왼쪽 버튼을 새롭게 누른 순간 감지
+        // 피격 경직 중에는 새로운 공격 및 재장전 불가
+        if (_movement != null && _movement.IsKnockedBack)
+            return;
+
+        // R키 수동 재장전
+        if(Keyboard.current != null &&
+            Keyboard.current.rKey.wasPressedThisFrame)
+        {
+            StartReload();
+
+            if (_isReloading)
+                return;
+        }
+
+        // 탄약이 없다면 자동 재장전
+        if(_currentAmmo <= 0)
+        {
+            StartReload();
+            return;
+        }
+
+        if (Mouse.current == null)
+            return;
+
+        // 마우스 좌클릭 사격
         if (Mouse.current.leftButton.wasPressedThisFrame)
         {
             Fire();
@@ -82,8 +156,65 @@ public class PlayerAttack2D : MonoBehaviour
         // 계산한 방향으로 발사
         bullet.Launch(direction);
 
-        // 사격 애니메이션 재생
+        // 실제 사격에 성공했을 때만 탄약 감소
+        _currentAmmo--;
+
         PlayShootAnimation(direction);
+
+        // 마지막 탄약을 사용하면 자동 재장전
+        if(_currentAmmo <= 0)
+        {
+            StartReload();
+        }
+    }
+
+    private void StartReload()
+    {
+        // 이미 재장전 중이라면 실행하지 않음
+        if (_isReloading)
+            return;
+
+        // 탄창이 가득 차 있다면 실행하지 않음
+        if (_currentAmmo >= _maxAmmo)
+            return;
+
+        // 블록 상태에서는 재장전 불가
+        if (_petTransform != null && _petTransform.IsBlock)
+            return;
+
+        _isReloading = true;
+
+        _reloadRemaining = _reloadDuration;
+    }
+
+    private void UpdateReload()
+    {
+        _reloadRemaining -= Time.deltaTime;
+
+        if(_reloadRemaining <= 0f)
+        {
+            CompleteReload();
+        }
+    }
+
+    private void CompleteReload()
+    {
+        // 탄창을 최대치까지 채움
+        _currentAmmo = _maxAmmo;
+
+        _isReloading = false;
+
+        _reloadRemaining = 0f;
+    }
+
+    private void CancelReload()
+    {
+        if (!_isReloading)
+            return;
+
+        _isReloading = false;
+
+        _reloadRemaining = 0f;
     }
 
     private void PlayShootAnimation(Vector2 direction)
