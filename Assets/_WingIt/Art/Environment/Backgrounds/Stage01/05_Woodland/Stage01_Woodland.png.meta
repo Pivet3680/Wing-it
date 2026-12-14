@@ -1,0 +1,402 @@
+fileFormatVersion: 2
+guid: 5fa45bd9970a17a4980ff5877d8d1e61
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6496953053126950666
+    second: Stage01_Woodland_0
+  - first:
+      213: 408390261788059817
+    second: Stage01_Woodland_1
+  - first:
+      213: 8790354473780080891
+    second: Stage01_Woodland_2
+  - first:
+      213: -1242918476061372359
+    second: Stage01_Woodland_3
+  - first:
+      213: -5869721243412048475
+    second: Stage01_Woodland_4
+  - first:
+      213: -125046735138293919
+    second: Stage01_Woodland_5
+  - first:
+      213: -5631170679750419356
+    second: Stage01_Woodland_6
+  - first:
+      213: -5364266852173524553
+    second: Stage01_Woodland_7
+  - first:
+      213: 7828580685520061302
+    second: Stage01_Woodland_8
+  - first:
+      213: 3051778487716861162
+    second: Stage01_Woodland_9
+  - first:
+      213: -6438903962974177926
+    second: Stage01_Woodland_10
+  - first:
+      213: -6064319236778850704
+    second: Stage01_Woodland_11
+  - first:
+      213: 3799589153162682556
+    second: Stage01_Woodland_12
+  - first:
+      213: 5449307955208480902
+    second: Stage01_Woodland_13
+  - first:
+      213: 1988364789667643086
+    second: Stage01_Woodland_14
+  - first:
+      213: -420366377246039350
+    second: Stage01_Woodland_15
+  - first:
+      213: 337162445366575551
+    second: Stage01_Woodland_16
+  - first:
+      213: 3620701478762681229
+    second: Stage01_Woodland_17
+  - first:
+      213: 7094062060381738024
+    second: Stage01_Woodland_18
+  - first:
+      213: 5539403142995439104
+    second: Stage01_Woodland_19
+  - first:
+      213: -3044330161119691196
+    second: Stage01_Woodland_20
+  - first:
+      213: -3171634073734998712
+    second: Stage01_Woodland_21
+  - first:
+      213: 7963924000980303260
+    second: Stage01_Woodland_22
+  - first:
+      213: -1127795176572348302
+    second: Stage01_Woodland_23
+  - first:
+      213: -2669111342688343688
+    second: Stage01_Woodland_24
+  - first:
+      213: 7866113692611431910
+    second: Stage01_Woodland_25
+  - first:
+      213: 2109547511009795845
+    second: Stage01_Woodland_26
+  - first:
+      213: -6431948043802032914
+    second: Stage01_Woodland_27
+  - first:
+      213: 3982554687441690945
+    second: Stage01_Woodland_28
+  - first:
+      213: 8659436091748134172
+    second: Stage01_Woodland_29
+  - first:
+      213: -3065614413864762285
+    second: Stage01_Woodland_30
+  - first:
+      213: -2691988086598149628
+    second: Stage01_Woodland_31
+  - first:
+      213: 6442357744329652372
+    second: Stage01_Woodland_32
+  - first:
+      213: 3890683663396341557
+    second: Stage01_Woodland_33
+  - first:
+      213: 6836429307483751125
+    second: Stage01_Woodland_34
+  - first:
+      213: 7637851925048177710
+    second: Stage01_Woodland_35
+  - first:
+      213: 6706046798405333779
+    second: Stage01_Woodland_36
+  - first:
+      213: 6990210257622565214
+    second: Stage01_Woodland_37
+  - first:
+      213: -5356497077090068172
+    second: Stage01_Woodland_38
+  - first:
+      213: 5941011066699558057
+    second: Stage01_Woodland_39
+  - first:
+      213: -4855302422218792417
+    second: Stage01_Woodland_40
+  - first:
+      213: -4429645006028931626
+    second: Stage01_Woodland_41
+  - first:
+      213: -4939750315087625801
+    second: Stage01_Woodland_42
+  - first:
+      213: 1208702962453144047
+    second: Stage01_Woodland_43
+  - first:
+      213: 4845057691188971446
+    second: Stage01_Woodland_44
+  - first:
+      213: 4784549200187190098
+    second: Stage01_Woodland_45
+  - first:
+      213: -1500955247806022736
+    second: Stage01_Woodland_46
+  - first:
+      213: -2490907641695404481
+    second: Stage01_Woodland_47
+  - first:
+      213: 5823736160222838615
+    second: Stage01_Woodland_48
+  - first:
+      213: 2197021138747664749
+    second: Stage01_Woodland_49
+  - first:
+      213: 1415850309212862777
+    second: Stage01_Woodland_50
+  - first:
+      213: 815979313321459617
+    second: Stage01_Woodland_51
+  - first:
+      213: 8987262219470745660
+    second: Stage01_Woodland_52
+  - first:
+      213: -4453974911925017382
+    second: Stage01_Woodland_53
+  - first:
+      213: -5565093046204541206
+    second: Stage01_Woodland_54
+  - first:
+      213: 668613188238728208
+    second: Stage01_Woodland_55
+  - first:
+      213: -7069735398961597241
+    second: Stage01_Woodland_56
+  - first:
+      213: 2856740953356859266
+    second: Stage01_Woodland_57
+  - first:
+      213: -8999692217091478510
+    second: Stage01_Woodland_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Meadow Bush West
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 220
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc8dba2699a8ea448bce607c70d22a98
+      internalID: 1226308194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meadow Bush Center
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 0
+        width: 210
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f49d68a4b1e6f5c40b2c2fc6fb5cea36
+      internalID: -1324004393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meadow Bush East
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 235
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de6970db676c3384ca93b5289097082f
+      internalID: -2029544998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Woodland Tree Belt
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 0
+        width: 1507
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 442999eaba98b094596d768afdf3d69a
+      internalID: -1179698607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Meadow Bush Center: -1324004393
+      Meadow Bush East: -2029544998
+      Meadow Bush West: 1226308194
+      Woodland Tree Belt: -1179698607
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

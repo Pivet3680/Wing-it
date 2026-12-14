@@ -1,0 +1,1465 @@
+fileFormatVersion: 2
+guid: d3988f6a9d094fe4b8a943c25a64d6d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8071599066485508972
+    second: Pennant_0
+  - first:
+      213: -9129117224030807264
+    second: Pennant_1
+  - first:
+      213: 4547263871823562010
+    second: Pennant_2
+  - first:
+      213: -5865409434212080940
+    second: Pennant_3
+  - first:
+      213: -7550069611448744481
+    second: Pennant_4
+  - first:
+      213: 5946933795585551380
+    second: Pennant_5
+  - first:
+      213: -81806614523796811
+    second: Pennant_6
+  - first:
+      213: -6105643920181649599
+    second: Pennant_7
+  - first:
+      213: 8459990362933634466
+    second: Pennant_8
+  - first:
+      213: 235094982481028951
+    second: Pennant_9
+  - first:
+      213: -4943501682079507871
+    second: Pennant_10
+  - first:
+      213: 2461571220156735877
+    second: Pennant_11
+  - first:
+      213: -7132889856878397958
+    second: Pennant_12
+  - first:
+      213: 6308264612571070325
+    second: Pennant_13
+  - first:
+      213: -4897406656534547782
+    second: Pennant_14
+  - first:
+      213: -3840295791189933636
+    second: Pennant_15
+  - first:
+      213: -2453195075128226821
+    second: Pennant_16
+  - first:
+      213: 5557226828054237257
+    second: Pennant_17
+  - first:
+      213: 3447059079972131311
+    second: Pennant_18
+  - first:
+      213: 5033241851480860654
+    second: Pennant_19
+  - first:
+      213: -4340240439004606497
+    second: Pennant_20
+  - first:
+      213: -3709844626290156318
+    second: Pennant_21
+  - first:
+      213: 8456145161651610131
+    second: Pennant_22
+  - first:
+      213: 2496149128161446263
+    second: Pennant_23
+  - first:
+      213: -708662579675455658
+    second: Pennant_24
+  - first:
+      213: -7075560977382925622
+    second: Pennant_25
+  - first:
+      213: 1129205213844646192
+    second: Pennant_26
+  - first:
+      213: 8914622291468912846
+    second: Pennant_27
+  - first:
+      213: 4954092422618892663
+    second: Pennant_28
+  - first:
+      213: -8761414081908155133
+    second: Pennant_29
+  - first:
+      213: 7283768701341012268
+    second: Pennant_30
+  - first:
+      213: 5957867289020726979
+    second: Pennant_31
+  - first:
+      213: 7155850591512064331
+    second: Pennant_32
+  - first:
+      213: 7162117933102593693
+    second: Pennant_33
+  - first:
+      213: -4723562508114253977
+    second: Pennant_34
+  - first:
+      213: -7410385924584606288
+    second: Pennant_35
+  - first:
+      213: 387529053031189001
+    second: Pennant_36
+  - first:
+      213: -2773213648851129606
+    second: Pennant_37
+  - first:
+      213: -1182255166669204659
+    second: Pennant_38
+  - first:
+      213: 6955115529075354459
+    second: Pennant_39
+  - first:
+      213: 5112540729029572315
+    second: Pennant_40
+  - first:
+      213: -4549153662931622211
+    second: Pennant_41
+  - first:
+      213: 5441342806376830270
+    second: Pennant_42
+  - first:
+      213: -2318799961390351267
+    second: Pennant_43
+  - first:
+      213: -1152502072113585523
+    second: Pennant_44
+  - first:
+      213: -6716274510231227907
+    second: Pennant_45
+  - first:
+      213: -7323118740933178332
+    second: Pennant_46
+  - first:
+      213: 5058679631904918462
+    second: Pennant_47
+  - first:
+      213: 7178393708006821925
+    second: Pennant_48
+  - first:
+      213: 4931523608907373314
+    second: Pennant_49
+  - first:
+      213: 9082435157403921710
+    second: Pennant_50
+  - first:
+      213: 4699411334521344444
+    second: Pennant_51
+  - first:
+      213: 1634984740032456823
+    second: Pennant_52
+  - first:
+      213: 719536367327811830
+    second: Pennant_53
+  - first:
+      213: -3867447158782870179
+    second: Pennant_54
+  - first:
+      213: 1405787311530268215
+    second: Pennant_55
+  - first:
+      213: 7323867019629224520
+    second: Pennant_56
+  - first:
+      213: 6307742674459095429
+    second: Pennant_57
+  - first:
+      213: -1627131457783468343
+    second: Pennant_58
+  - first:
+      213: 8086243532051719034
+    second: Pennant_59
+  - first:
+      213: -7355310206869631369
+    second: Pennant_60
+  - first:
+      213: -9125671809737058883
+    second: Pennant_61
+  - first:
+      213: 7421129440919739543
+    second: Pennant_62
+  - first:
+      213: 927863884340910605
+    second: Pennant_63
+  - first:
+      213: -6344135693232652745
+    second: Pennant_64
+  - first:
+      213: -5831592585303274204
+    second: Pennant_65
+  - first:
+      213: 8090431242061930160
+    second: Pennant_66
+  - first:
+      213: 6064398319415177965
+    second: Pennant_67
+  - first:
+      213: -1853769212561141975
+    second: Pennant_68
+  - first:
+      213: -5868104405223894454
+    second: Pennant_69
+  - first:
+      213: -7303500004525269730
+    second: Pennant_70
+  - first:
+      213: -7684110432947533384
+    second: Pennant_71
+  - first:
+      213: -3300976692928578059
+    second: Pennant_72
+  - first:
+      213: -5916150968471662512
+    second: Pennant_73
+  - first:
+      213: -6613381089993304337
+    second: Pennant_74
+  - first:
+      213: -7477637334524500868
+    second: Pennant_75
+  - first:
+      213: -4164934189404709500
+    second: Pennant_76
+  - first:
+      213: -7823976971536846155
+    second: Pennant_77
+  - first:
+      213: -4991734908314507714
+    second: Pennant_78
+  - first:
+      213: -164788192829175431
+    second: Pennant_79
+  - first:
+      213: 352828446298313255
+    second: Pennant_80
+  - first:
+      213: 7692890107318866466
+    second: Pennant_81
+  - first:
+      213: 8514536710690661468
+    second: Pennant_82
+  - first:
+      213: 8510406704757964996
+    second: Pennant_83
+  - first:
+      213: 2263282126371701207
+    second: Pennant_84
+  - first:
+      213: 2271164341945125452
+    second: Pennant_85
+  - first:
+      213: -5200922049195561473
+    second: Pennant_86
+  - first:
+      213: 5531110731037589348
+    second: Pennant_87
+  - first:
+      213: 4838964784278629288
+    second: Pennant_88
+  - first:
+      213: -8594063613699839062
+    second: Pennant_89
+  - first:
+      213: 4422117930277728757
+    second: Pennant_90
+  - first:
+      213: 4425764468501691365
+    second: Pennant_91
+  - first:
+      213: -7443484280558792932
+    second: Pennant_92
+  - first:
+      213: -7517029574293970551
+    second: Pennant_93
+  - first:
+      213: -5875158101577741886
+    second: Pennant_94
+  - first:
+      213: 170066142242846488
+    second: Pennant_95
+  - first:
+      213: 650046602668953448
+    second: Pennant_96
+  - first:
+      213: -7912944111373897988
+    second: Pennant_97
+  - first:
+      213: 5209778776140362507
+    second: Pennant_98
+  - first:
+      213: 1844163914622830800
+    second: Pennant_99
+  - first:
+      213: -1429023266618555822
+    second: Pennant_100
+  - first:
+      213: -776208698372575970
+    second: Pennant_101
+  - first:
+      213: -6375315733105403527
+    second: Pennant_102
+  - first:
+      213: -952186587999378765
+    second: Pennant_103
+  - first:
+      213: -600207743639177846
+    second: Pennant_104
+  - first:
+      213: 4606372886307323219
+    second: Pennant_105
+  - first:
+      213: 7007347233684802565
+    second: Pennant_106
+  - first:
+      213: -125236982097115149
+    second: Pennant_107
+  - first:
+      213: -7586938033343487858
+    second: Pennant_108
+  - first:
+      213: 5024173222949830267
+    second: Pennant_109
+  - first:
+      213: 3187000571137191017
+    second: Pennant_110
+  - first:
+      213: -5212062483324370787
+    second: Pennant_111
+  - first:
+      213: 494481713362675047
+    second: Pennant_112
+  - first:
+      213: 2587676685097196853
+    second: Pennant_113
+  - first:
+      213: 2669783139864774581
+    second: Pennant_114
+  - first:
+      213: 8037832512973210144
+    second: Pennant_115
+  - first:
+      213: 6950936648570238485
+    second: Pennant_116
+  - first:
+      213: 448011059228569021
+    second: Pennant_117
+  - first:
+      213: 3921555408166242118
+    second: Pennant_118
+  - first:
+      213: 6566960739148380669
+    second: Pennant_119
+  - first:
+      213: 3329841127153490263
+    second: Pennant_120
+  - first:
+      213: 8971195416856743464
+    second: Pennant_121
+  - first:
+      213: 1997082976748824822
+    second: Pennant_122
+  - first:
+      213: 6192057407862519415
+    second: Pennant_123
+  - first:
+      213: -5183084483477605040
+    second: Pennant_124
+  - first:
+      213: -4543501408778564528
+    second: Pennant_125
+  - first:
+      213: 10847267863188296
+    second: Pennant_126
+  - first:
+      213: 4127480205734708528
+    second: Pennant_127
+  - first:
+      213: -2433363110423834548
+    second: Pennant_128
+  - first:
+      213: 8378202887722150555
+    second: Pennant_129
+  - first:
+      213: 2969635249952318044
+    second: Pennant_130
+  - first:
+      213: 5663659687734585367
+    second: Pennant_131
+  - first:
+      213: -6199827514363204576
+    second: Pennant_132
+  - first:
+      213: 123541226467052373
+    second: Pennant_133
+  - first:
+      213: 7223574199780089798
+    second: Pennant_134
+  - first:
+      213: 842851392526142805
+    second: Pennant_135
+  - first:
+      213: -4603316867110917647
+    second: Pennant_136
+  - first:
+      213: -6011250793591102630
+    second: Pennant_137
+  - first:
+      213: 6473412192582378007
+    second: Pennant_138
+  - first:
+      213: 1184166184196700993
+    second: Pennant_139
+  - first:
+      213: 4501361345356677786
+    second: Pennant_140
+  - first:
+      213: 5055411189584922848
+    second: Pennant_141
+  - first:
+      213: -4262397107002578187
+    second: Pennant_142
+  - first:
+      213: -708431244645784610
+    second: Pennant_143
+  - first:
+      213: -5848531324852233505
+    second: Pennant_144
+  - first:
+      213: 6897424140221219671
+    second: Pennant_145
+  - first:
+      213: 8403661328165062793
+    second: Pennant_146
+  - first:
+      213: 2794952651659482835
+    second: Pennant_147
+  - first:
+      213: 944155516004427045
+    second: Pennant_148
+  - first:
+      213: 1650665604423837681
+    second: Pennant_149
+  - first:
+      213: -8037726376668264011
+    second: Pennant_150
+  - first:
+      213: -2702133473430371559
+    second: Pennant_151
+  - first:
+      213: -5816566071425622704
+    second: Pennant_152
+  - first:
+      213: 5509745072239935043
+    second: Pennant_153
+  - first:
+      213: -8489146035666040004
+    second: Pennant_154
+  - first:
+      213: -5242354993791857719
+    second: Pennant_155
+  - first:
+      213: -4387288737551629969
+    second: Pennant_156
+  - first:
+      213: 3848571693734080308
+    second: Pennant_157
+  - first:
+      213: -5686210977954748106
+    second: Pennant_158
+  - first:
+      213: 1639105568878155813
+    second: Pennant_159
+  - first:
+      213: 3519205885417101228
+    second: Pennant_160
+  - first:
+      213: 8491572399154389034
+    second: Pennant_161
+  - first:
+      213: -3271216331302382329
+    second: Pennant_162
+  - first:
+      213: -8996118461104852593
+    second: Pennant_163
+  - first:
+      213: -6790165898519715042
+    second: Pennant_164
+  - first:
+      213: 4159299270423276279
+    second: Pennant_165
+  - first:
+      213: -4635003794446952784
+    second: Pennant_166
+  - first:
+      213: -6509541808595795963
+    second: Pennant_167
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Waiting_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3a22441caa76504c93f4e2af9f34c7a
+      internalID: -470920807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waiting_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c550eac95eed66a4da9b712312a5a2a2
+      internalID: -1979732839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waiting_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6587b2e63eb23848a4a456796901781
+      internalID: -875378528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waiting_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef6bad4042955a4faa5319148775303
+      internalID: -213754974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waiting_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dc7286aac0c61c4abb7c68ad47eab4d
+      internalID: 2083859409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waiting_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fd8910712e39534faebcc28e074d974
+      internalID: 1005959884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waiting_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 965836afd396acb408dc84cc50f7b9a6
+      internalID: -786187091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waiting_7
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 298cfab16b8bc304f82e728223ac2a49
+      internalID: -52895755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raised_0
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86afd755a0796c8429e18e9617906f7d
+      internalID: 1406378841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raised_1
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64c2acacc8c482b4f86c9a79cea4ea91
+      internalID: -1540698371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raised_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15e93a1c02f982348bda7861c38fa772
+      internalID: -1764491887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raised_3
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26be422ebd58cbf44ade3410edac70f2
+      internalID: -875539029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raised_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d95d6da0225200b44977fee0f280b5d2
+      internalID: -812349280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raised_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60d139836257da54f9abebb4448a8a78
+      internalID: -628014289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raised_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee5e84c6c9b67f04fb0a084f165d64ad
+      internalID: 1042125176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raised_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf5f22afe98b0de43a24d9b0d3acfa95
+      internalID: -38248888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_0
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8610d3b0853d224b8580fb735fe2fde
+      internalID: 281778389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_1
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9db507f17f3368f4aa7c997ab106c777
+      internalID: 1596625915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b6d0bc83ec3ae04693f010117133c9a
+      internalID: 1977685156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_3
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee4d3d89ff7fa094d82da2bb41fb84a4
+      internalID: 1665504492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af13110b50fbc514e93a25753deb2f13
+      internalID: 1111568898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_5
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8868fcc3e41edc84ba3c75fc018618ac
+      internalID: 153105041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_6
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c2259ef0b7a6b84e82d4df817459546
+      internalID: -826514311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_7
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ececf8cb983d2924a96c3a0433981228
+      internalID: -1699162778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 692fffba288875344902d25c35ca52cf
+      internalID: -1844038197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa6f39fd16d6f7c43b53c173e7ca96fb
+      internalID: -1380267925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6ad501ec2609a04583f90704d322801
+      internalID: 1275375813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34fee13f101700c40bac21adf12ef8e6
+      internalID: -386178663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_12
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 293c43372cf416e4e879dbd00b82929f
+      internalID: -210787586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_13
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a84df4c18d74ea1439b66abc6c4a9a0f
+      internalID: 642780363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcfe79b516eec8f458afdce0e205aec6
+      internalID: -646962393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_15
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33e0a6b9471f3f244b5b70a67e2a30a9
+      internalID: -400140816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398aaa384df7ece45bc53d7772934f2b
+      internalID: -403792787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_17
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17604545bcef7484197400074113f3c6
+      internalID: 1757268151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_18
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03900b3f9943c294db28ef98407aa916
+      internalID: -1337606452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Unfold_19
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b599a93d4b98f3945b6a9d02dbc45915
+      internalID: -1042454417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9b2df974f2b6885488d1ef47bdbf126f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Raised_0: 1406378841
+      Raised_1: -1540698371
+      Raised_2: -1764491887
+      Raised_3: -875539029
+      Raised_4: -812349280
+      Raised_5: -628014289
+      Raised_6: 1042125176
+      Raised_7: -38248888
+      Unfold_0: 281778389
+      Unfold_1: 1596625915
+      Unfold_10: 1275375813
+      Unfold_11: -386178663
+      Unfold_12: -210787586
+      Unfold_13: 642780363
+      Unfold_14: -646962393
+      Unfold_15: -400140816
+      Unfold_16: -403792787
+      Unfold_17: 1757268151
+      Unfold_18: -1337606452
+      Unfold_19: -1042454417
+      Unfold_2: 1977685156
+      Unfold_3: 1665504492
+      Unfold_4: 1111568898
+      Unfold_5: 153105041
+      Unfold_6: -826514311
+      Unfold_7: -1699162778
+      Unfold_8: -1844038197
+      Unfold_9: -1380267925
+      Waiting_0: -470920807
+      Waiting_1: -1979732839
+      Waiting_2: -875378528
+      Waiting_3: -213754974
+      Waiting_4: 2083859409
+      Waiting_5: 1005959884
+      Waiting_6: -786187091
+      Waiting_7: -52895755
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

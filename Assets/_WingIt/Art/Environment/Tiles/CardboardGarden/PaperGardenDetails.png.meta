@@ -1,0 +1,445 @@
+fileFormatVersion: 2
+guid: 219be517b6733d044915a82945536d7a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9095711675425635663
+    second: PaperGardenDetails_0
+  - first:
+      213: -9152976287713463325
+    second: PaperGardenDetails_1
+  - first:
+      213: 5010040267039075648
+    second: PaperGardenDetails_2
+  - first:
+      213: -618611720778270563
+    second: PaperGardenDetails_3
+  - first:
+      213: -6042959945172384751
+    second: PaperGardenDetails_4
+  - first:
+      213: 8471331190212639330
+    second: PaperGardenDetails_5
+  - first:
+      213: 3848340620191161155
+    second: PaperGardenDetails_6
+  - first:
+      213: 410695599067092986
+    second: PaperGardenDetails_7
+  - first:
+      213: -1290203353382968702
+    second: PaperGardenDetails_8
+  - first:
+      213: 6370012272565993188
+    second: PaperGardenDetails_9
+  - first:
+      213: -4965641432521159453
+    second: PaperGardenDetails_10
+  - first:
+      213: -8232028564813453122
+    second: PaperGardenDetails_11
+  - first:
+      213: -8365400100486113716
+    second: PaperGardenDetails_12
+  - first:
+      213: -9105256154497783065
+    second: PaperGardenDetails_13
+  - first:
+      213: 6825732083635468404
+    second: PaperGardenDetails_14
+  - first:
+      213: 561629200851914185
+    second: PaperGardenDetails_15
+  - first:
+      213: 9027417041185251890
+    second: PaperGardenDetails_16
+  - first:
+      213: 2915694444165837134
+    second: PaperGardenDetails_17
+  - first:
+      213: -4999825570505715798
+    second: PaperGardenDetails_18
+  - first:
+      213: 2566921251616058518
+    second: PaperGardenDetails_19
+  - first:
+      213: 8174357258489650154
+    second: PaperGardenDetails_20
+  - first:
+      213: 6712465010203081038
+    second: PaperGardenDetails_21
+  - first:
+      213: 5009203412471901264
+    second: PaperGardenDetails_22
+  - first:
+      213: 1292599542512402536
+    second: PaperGardenDetails_23
+  - first:
+      213: 2086509237376475269
+    second: PaperGardenDetails_24
+  - first:
+      213: -4251564219493410644
+    second: PaperGardenDetails_25
+  - first:
+      213: -8221562935045722951
+    second: PaperGardenDetails_26
+  - first:
+      213: -5690057872866930309
+    second: PaperGardenDetails_27
+  - first:
+      213: -2909270436516950438
+    second: PaperGardenDetails_28
+  - first:
+      213: -7445598417985646131
+    second: PaperGardenDetails_29
+  - first:
+      213: 2897575042613072550
+    second: PaperGardenDetails_30
+  - first:
+      213: -5945965626700369008
+    second: PaperGardenDetails_31
+  - first:
+      213: 3948266600267804907
+    second: PaperGardenDetails_32
+  - first:
+      213: -7117776291753122224
+    second: PaperGardenDetails_33
+  - first:
+      213: -6041392870667099373
+    second: PaperGardenDetails_34
+  - first:
+      213: 1579957234106658471
+    second: PaperGardenDetails_35
+  - first:
+      213: -1978921386623185323
+    second: PaperGardenDetails_36
+  - first:
+      213: -2767099562630060107
+    second: PaperGardenDetails_37
+  - first:
+      213: 9097510053635357975
+    second: PaperGardenDetails_38
+  - first:
+      213: 5511474742583139384
+    second: PaperGardenDetails_39
+  - first:
+      213: 3867897171618838886
+    second: PaperGardenDetails_40
+  - first:
+      213: 1547100836684976953
+    second: PaperGardenDetails_41
+  - first:
+      213: -6538995223124026250
+    second: PaperGardenDetails_42
+  - first:
+      213: 7849801603879001749
+    second: PaperGardenDetails_43
+  - first:
+      213: -6015181997535181220
+    second: PaperGardenDetails_44
+  - first:
+      213: 3915698808191964766
+    second: PaperGardenDetails_45
+  - first:
+      213: 4455703245301980307
+    second: PaperGardenDetails_46
+  - first:
+      213: -3450085967784521111
+    second: PaperGardenDetails_47
+  - first:
+      213: -1218504938711369698
+    second: PaperGardenDetails_48
+  - first:
+      213: 8960300050398764691
+    second: PaperGardenDetails_49
+  - first:
+      213: -4150536342329146522
+    second: PaperGardenDetails_50
+  - first:
+      213: 1584783161107878785
+    second: PaperGardenDetails_51
+  - first:
+      213: 4269745135363567258
+    second: PaperGardenDetails_52
+  - first:
+      213: 7622138931899817062
+    second: PaperGardenDetails_53
+  - first:
+      213: -3913725672010728155
+    second: PaperGardenDetails_54
+  - first:
+      213: 3080753703157663437
+    second: PaperGardenDetails_55
+  - first:
+      213: 1880206054091259494
+    second: PaperGardenDetails_56
+  - first:
+      213: 751856275817264473
+    second: PaperGardenDetails_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 480
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Daisy
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 616
+        width: 283
+        height: 277
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2bf85a9de65e2a2ce2f74953daa75f1
+      internalID: 1098226286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folded Leaves
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 620
+        width: 296
+        height: 261
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2da79c66295dda3d74e343e1df20c52
+      internalID: 287175097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Daisy and Bud
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 620
+        width: 342
+        height: 269
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3131bdb4b59935cba304744be940ebd
+      internalID: -681183684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Clover
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 120
+        width: 334
+        height: 203
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0683d3b299d3572eab0bd3480def4502
+      internalID: -1672149309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Finish Flag
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 105
+        width: 288
+        height: 335
+      alignment: 9
+      pivot: {x: 0.28, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77587c0f04bdc8b926afea5ff9f9f010
+      internalID: 228679126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gold Grass
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 121
+        width: 257
+        height: 269
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a91976fb3bd9141e2f366cfadedc79ab
+      internalID: -854266754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dc62d59d724f4574bb13b828aa553187
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Clover: -1672149309
+      Daisy: 1098226286
+      Daisy and Bud: -681183684
+      Finish Flag: 228679126
+      Folded Leaves: 287175097
+      Gold Grass: -854266754
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

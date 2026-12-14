@@ -1,0 +1,887 @@
+fileFormatVersion: 2
+guid: 73122f4d5ec91474086973fc86402f1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6080597399897847883
+    second: Stage01_FarMountainRange_0
+  - first:
+      213: -1130134221769283965
+    second: Stage01_FarMountainRange_1
+  - first:
+      213: 3672423863899270507
+    second: Stage01_FarMountainRange_2
+  - first:
+      213: -3456955819210216955
+    second: Stage01_FarMountainRange_3
+  - first:
+      213: -5518208445982615967
+    second: Stage01_FarMountainRange_4
+  - first:
+      213: 8853214527778603305
+    second: Stage01_FarMountainRange_5
+  - first:
+      213: 6309519577699730183
+    second: Stage01_FarMountainRange_6
+  - first:
+      213: 1322836256533137232
+    second: Stage01_FarMountainRange_7
+  - first:
+      213: 8832074883228384419
+    second: Stage01_FarMountainRange_8
+  - first:
+      213: 7249070701963596737
+    second: Stage01_FarMountainRange_9
+  - first:
+      213: -6054152700733010011
+    second: Stage01_FarMountainRange_10
+  - first:
+      213: 5124358127940691043
+    second: Stage01_FarMountainRange_11
+  - first:
+      213: -7972211012122805403
+    second: Stage01_FarMountainRange_12
+  - first:
+      213: -6552297324744317310
+    second: Stage01_FarMountainRange_13
+  - first:
+      213: 769416381264514529
+    second: Stage01_FarMountainRange_14
+  - first:
+      213: 5143105524681798
+    second: Stage01_FarMountainRange_15
+  - first:
+      213: -4793617071843033544
+    second: Stage01_FarMountainRange_16
+  - first:
+      213: 4980121932446266695
+    second: Stage01_FarMountainRange_17
+  - first:
+      213: -2997226942468785140
+    second: Stage01_FarMountainRange_18
+  - first:
+      213: 1574543431200858889
+    second: Stage01_FarMountainRange_19
+  - first:
+      213: -222399430531110435
+    second: Stage01_FarMountainRange_20
+  - first:
+      213: -5216117417340202414
+    second: Stage01_FarMountainRange_21
+  - first:
+      213: -5665692986629702586
+    second: Stage01_FarMountainRange_22
+  - first:
+      213: -5906146601613032976
+    second: Stage01_FarMountainRange_23
+  - first:
+      213: 6335052896695631412
+    second: Stage01_FarMountainRange_24
+  - first:
+      213: 6363310658253475095
+    second: Stage01_FarMountainRange_25
+  - first:
+      213: 6348682719326172751
+    second: Stage01_FarMountainRange_26
+  - first:
+      213: 2452920444216296241
+    second: Stage01_FarMountainRange_27
+  - first:
+      213: -9185030557772132207
+    second: Stage01_FarMountainRange_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_0
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 514
+        width: 194
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7cce491e06d9ba0800000000000000
+      internalID: -6080597399897847883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_1
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 550
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386edeab9e4f050f0800000000000000
+      internalID: -1130134221769283965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_2
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 534
+        width: 117
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d22600c0217f230800000000000000
+      internalID: 3672423863899270507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_3
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 530
+        width: 36
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a61c78ffc6600d0800000000000000
+      internalID: -3456955819210216955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 549
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16655a4b7a26b63b0800000000000000
+      internalID: -5518208445982615967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_5
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 524
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9214298e4bfecda70800000000000000
+      internalID: 8853214527778603305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_6
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 522
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7034a2c60aaef8750800000000000000
+      internalID: 6309519577699730183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_7
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 531
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0574aae0198ab5210800000000000000
+      internalID: 1322836256533137232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_8
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 530
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac3a7cdf45d19a70800000000000000
+      internalID: 8832074883228384419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_9
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 528
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c35b3e656fd99460800000000000000
+      internalID: 7249070701963596737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_10
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 514
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af46d8e1345bfba0800000000000000
+      internalID: -6054152700733010011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_11
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 508
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3646acd31906d1740800000000000000
+      internalID: 5124358127940691043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_12
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 502
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b76f3b2540d5190800000000000000
+      internalID: -7972211012122805403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_13
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 510
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2866fd77c409115a0800000000000000
+      internalID: -6552297324744317310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_14
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 516
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed43a94f148daa00800000000000000
+      internalID: 769416381264514529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_15
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 500
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c47d190a5421000800000000000000
+      internalID: 5143105524681798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_16
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 500
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e3c8bbba6a97db0800000000000000
+      internalID: -4793617071843033544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_17
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 498
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74577910382fc1540800000000000000
+      internalID: 4980121932446266695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_18
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 496
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cfaeec9f5b766d0800000000000000
+      internalID: -2997226942468785140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_19
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 500
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903e62c88e6e9d510800000000000000
+      internalID: 1574543431200858889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_20
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 480
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9a1f075e0e9ecf0800000000000000
+      internalID: -222399430531110435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_21
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 457
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25295b858d0ac97b0800000000000000
+      internalID: -5216117417340202414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_22
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 457
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cb38d2f3a6f51b0800000000000000
+      internalID: -5665692986629702586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_23
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 466
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1897b35f6290ea0800000000000000
+      internalID: -5906146601613032976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_24
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 465
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e3ad48b01aae750800000000000000
+      internalID: 6335052896695631412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_25
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 436
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71dc7a454550f4850800000000000000
+      internalID: 6363310658253475095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_26
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 449
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46f815eb4d0b1850800000000000000
+      internalID: 6348682719326172751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_27
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 433
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1334ecbd5268a0220800000000000000
+      internalID: 2452920444216296241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stage01_FarMountainRange_28
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 406
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19052e04f57388080800000000000000
+      internalID: -9185030557772132207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Stage01_FarMountainRange_0: -6080597399897847883
+      Stage01_FarMountainRange_1: -1130134221769283965
+      Stage01_FarMountainRange_10: -6054152700733010011
+      Stage01_FarMountainRange_11: 5124358127940691043
+      Stage01_FarMountainRange_12: -7972211012122805403
+      Stage01_FarMountainRange_13: -6552297324744317310
+      Stage01_FarMountainRange_14: 769416381264514529
+      Stage01_FarMountainRange_15: 5143105524681798
+      Stage01_FarMountainRange_16: -4793617071843033544
+      Stage01_FarMountainRange_17: 4980121932446266695
+      Stage01_FarMountainRange_18: -2997226942468785140
+      Stage01_FarMountainRange_19: 1574543431200858889
+      Stage01_FarMountainRange_2: 3672423863899270507
+      Stage01_FarMountainRange_20: -222399430531110435
+      Stage01_FarMountainRange_21: -5216117417340202414
+      Stage01_FarMountainRange_22: -5665692986629702586
+      Stage01_FarMountainRange_23: -5906146601613032976
+      Stage01_FarMountainRange_24: 6335052896695631412
+      Stage01_FarMountainRange_25: 6363310658253475095
+      Stage01_FarMountainRange_26: 6348682719326172751
+      Stage01_FarMountainRange_27: 2452920444216296241
+      Stage01_FarMountainRange_28: -9185030557772132207
+      Stage01_FarMountainRange_3: -3456955819210216955
+      Stage01_FarMountainRange_4: -5518208445982615967
+      Stage01_FarMountainRange_5: 8853214527778603305
+      Stage01_FarMountainRange_6: 6309519577699730183
+      Stage01_FarMountainRange_7: 1322836256533137232
+      Stage01_FarMountainRange_8: 8832074883228384419
+      Stage01_FarMountainRange_9: 7249070701963596737
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

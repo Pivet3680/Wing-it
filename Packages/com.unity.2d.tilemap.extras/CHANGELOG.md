@@ -1,52 +1,101 @@
 # Changelog
 
-All notable changes to this package will be documented in this file.
+## [10.0.2] - 2026-11-03
+### Fixed
+- [AdvancedRuleOverrideTileEditor] Clear Rule Overrides when the Rule Tile to override is unassigned
+- [RuleTileEditor] Fix IndexOutOfRangeException when a TilingRule has no Sprite entry
+- [HexagonalRuleEntityIdTile] Fix animation rule skipping rules without animations set
+- [RuleEntityIdTile] Fix neighboring tiles not refreshing when a RuleEntityIdTile is placed or erased if the tile does not have an opposite rule
+- [RuleOverrideTile] Fix RuleOverrideTile and AdvancedRuleOverrideTile not animating after the RuleTile's rule output is changed to Animation
 
-The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
+### Changed
+- [RuleOverrideTile] Fix exception from AssetDatabase.AddObjectToAsset when the tile is loaded in an asset import worker
 
-## [6.0.3] - 2026-08-05
+## [10.0.1] - 2026-10-08
+### Fixed
+- Added correct .buginfo file.
+-
+## [10.0.0] - 2026-09-02
+### Added
+- [AutoTileEditor] Add asset preview for AutoTile
+- [EntityIdTile] Add AnimatedEntityIdTile, AutoEntityIdTile, RuleEntityIdTile, HexagonalRuleEntityIdTile and IsometricRuleEntityIdTile
+- [UserSettings] Add a Project Settings page with a Tile Creation Menu setting, which chooses whether the Assets/Create/2D/Tiles menu lists the Entity Id Tiles, the other Tiles, or both. The setting is stored as the TILEMAP_EXTRAS_HIDE_TILE_MENU and TILEMAP_EXTRAS_HIDE_ENTITY_ID_TILE_MENU Scripting Define Symbols, and applies once the scripts have recompiled
+
 ### Changed
 - [AdvancedRuleOverrideTileEditor] Add scrolling to Rules
-- [RuleTileEditor] Add scrolling to Rules
-- [RuleTileEditor] Do not show Select button for Sprite field if not interacting with it
-- [RuleTileOverrideEditor] Do not show Select button for Sprite field if not interacting with it
-- [RuleTile] Optimise GetTileAnimationData to skip rule matching when no TilingRule has Animation output.
-- [RuleTile] Fix matching for GetTileAnimationData to stop at exact rule matched.
-- [GameObjectBrush] Cap each size element to 100 and total size to 10000
+- [AutoTileEditor] Limit number of textures for AutoTile to 0-1000
 - [GameObjectBrush] Set minimum of each size element to 1
 - [RandomBrushEditor] Cap each random Set Size element to 100 and total size to 10000
 - [RandomBrushEditor] Add dialog box to confirm changes if total Tile count exceeds 100000
 - [RandomBrushEditor] Set minimum of Number of Sets to 1
-
-### Added
-- [LineBrushEditor] Add right click to cancel LineBrush line draw
+- [RuleTile] Optimise GetTileAnimationData to skip rule matching when no TilingRule has Animation output.
+- [RuleTile] Fix matching for GetTileAnimationData to stop at exact rule matched.
 
 ### Fixed
 - [GameObjectBrush] Only destroy HideAndDontSave objects set in GameObjectBrush for GameObjectBrush.Reset
-- [LineBrush] Fix MouseDrag painting for LineBrush
-- [LineBrushEditor] Fix start marquee when Grid has different cell sizes or Tilemap has a changed Transform
-- [LineBrushEditor] Fix start marquee for Hexagonal Grid
-- [AutoTileEditor] Fix previous entries remaining in AutoTile when loading a new template
-- [AutoTileEditor] Refresh AutoTileEditor when AutoTile textures have changed
-- [AutoTile] Fix errors when used Sprites are deleted
 
-## [6.0.2] - 2026-04-29
+## [9.0.0] - 2026-05-19
+### Added
+- [LineBrushEditor] Add right click to cancel LineBrush line draw
+- [RuleTileEditor] Add Undo when pasting Rules to a RuleTile.
+
 ### Changed
 - [AutoTile] Change uss for extra right margin for listview entries
+- [GameObjectBrush] Cap each size element to 100 and total size to 10000
+- [RuleTileEditor] Add scrolling to Rules
+- [RuleTileEditor] Do not show Select button for Sprite field if not interacting with it
+- [RuleTileOverrideEditor] Do not show Select button for Sprite field if not interacting with it
 
 ### Fixed
+- [LineBrush] Fix MouseDrag painting for LineBrush
+- [GridInformation] Fix serialization warning
+- [GroupBrush] Fix serialization warning
+- [RuleTile] Fix serialization warning
+- [RuleOverrideTile] Fix OnEnable warning
+- [AutoTile] Fix errors when used Sprites are deleted
+- [AutoTileEditor] Fix previous entries remaining in AutoTile when loading a new template
 - [AutoTileEditor] Fix error when cancelling loading of AutoTileTemplate
+- [AutoTileEditor] Refresh AutoTileEditor when AutoTile textures have changed
+- [LineBrushEditor] Fix start marquee when Grid has different cell sizes or Tilemap has a changed Transform
+- [LineBrushEditor] Fix start marquee for Hexagonal Grid
 
-## [6.0.1] - 2025-09-25
+## [8.0.2] - 2026-02-17
+## [8.0.1] - 2026-02-10
+### Added
+- [GameObjectBrushEditor] Change GameObject Brush name to Game Object Brush
+- [GameObjectBrushEditor] Change SceneRoot Grid name to Scene Root Grid
+- [AutoTile] Add AutoTile (3x3 mask) sample
+
+### Changed
+- [AutoTile] Update images for AutoTile documentation
+
+## [8.0.0] - 2026-01-20
+
+### Changed
+- Update Unity min version for package.
+
+### Added
+- [GameObjectBrushEditor] Add OnSelectionInspectorGUI to allow swapping of GameObjects and Transform changes for selection
+
+### Fixed
+- [GameObjectBrushEditor] Clean up Scene Root Grid editor when Game Object Brush Editor is disabled
+
+## [7.0.0] - 2025-09-30
+### Changed
+- Update Unity min version for package.
 
 ### Added
 - [AutoTile] Add Has Physics Shape property if Collider Type is set to Sprite. AutoTile will set Collider Type to Sprite if the Sprite has physics shape and set Collider Type to None if the Sprite has no physics shape.
+- [RuleTile] Add support for Fast Enter PlayMode for RuleTile
+- [HexagonalRuleTile] Add support for Fast Enter PlayMode for HexagonalRuleTile
+
+## [6.0.1] - 2025-09-25
 
 ### Fixed
 - [RuleTileEditor] Fix exception thrown when a Rule is added to an empty RuleTile, removed and added again.
 - [AutoTileEditor] Fix minimum texture scale size when texture is smaller than 256 pixels
 - [AutoTileEditor] Fix texture display when texture is removed from AutoTile
-  
+
 ## [6.0.0] - 2025-07-17
 
 ### Changed

@@ -1,0 +1,2040 @@
+fileFormatVersion: 2
+guid: 5c8c9a70a2aff3b40bcc554c9b8c2353
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6919892882947749769
+    second: Poppy_0
+  - first:
+      213: -5402253456350879126
+    second: Poppy_1
+  - first:
+      213: 323138053851101425
+    second: Poppy_2
+  - first:
+      213: 8317946905043149314
+    second: Poppy_3
+  - first:
+      213: -6774404394069969658
+    second: Poppy_4
+  - first:
+      213: -7255801256217757396
+    second: Poppy_5
+  - first:
+      213: -6293338200043611246
+    second: Poppy_6
+  - first:
+      213: 6547787069492543015
+    second: Poppy_7
+  - first:
+      213: 2212026741424637606
+    second: Poppy_8
+  - first:
+      213: 977474793859090101
+    second: Poppy_9
+  - first:
+      213: 6941855009216376746
+    second: Poppy_10
+  - first:
+      213: -5793409044374982060
+    second: Poppy_11
+  - first:
+      213: -3876960902117839404
+    second: Poppy_12
+  - first:
+      213: -212185365277975713
+    second: Poppy_13
+  - first:
+      213: 4830312264559821422
+    second: Poppy_14
+  - first:
+      213: -913484535202143800
+    second: Poppy_15
+  - first:
+      213: 1565734816027194021
+    second: Poppy_16
+  - first:
+      213: -6484202033294533174
+    second: Poppy_17
+  - first:
+      213: -4273248046447855913
+    second: Poppy_18
+  - first:
+      213: 4118235696701418189
+    second: Poppy_19
+  - first:
+      213: -88922993427468531
+    second: Poppy_20
+  - first:
+      213: -1122996596838619107
+    second: Poppy_21
+  - first:
+      213: -7432438360809328986
+    second: Poppy_22
+  - first:
+      213: -4961651930123453052
+    second: Poppy_23
+  - first:
+      213: 1733136520579958064
+    second: Poppy_24
+  - first:
+      213: 4657045665518313501
+    second: Poppy_25
+  - first:
+      213: -8767579709728974402
+    second: Poppy_26
+  - first:
+      213: 1387464236140509563
+    second: Poppy_27
+  - first:
+      213: -4284759485933022770
+    second: Poppy_28
+  - first:
+      213: -3922678513635147480
+    second: Poppy_29
+  - first:
+      213: 7865638647963635238
+    second: Poppy_30
+  - first:
+      213: 4962922879770880719
+    second: Poppy_31
+  - first:
+      213: 4902201996542798719
+    second: Poppy_32
+  - first:
+      213: -1991079543971010704
+    second: Poppy_33
+  - first:
+      213: 3842615927515493097
+    second: Poppy_34
+  - first:
+      213: 1360582208252027702
+    second: Poppy_35
+  - first:
+      213: -8429016461903215453
+    second: Poppy_36
+  - first:
+      213: 3798583974900826846
+    second: Poppy_37
+  - first:
+      213: -5920824459408757074
+    second: Poppy_38
+  - first:
+      213: 9004463034749208232
+    second: Poppy_39
+  - first:
+      213: 1179778440219428364
+    second: Poppy_40
+  - first:
+      213: -2117911939827386579
+    second: Poppy_41
+  - first:
+      213: 9082604493078824029
+    second: Poppy_42
+  - first:
+      213: -6421601337985063009
+    second: Poppy_43
+  - first:
+      213: -6283202580231770510
+    second: Poppy_44
+  - first:
+      213: -5671426781458553424
+    second: Poppy_45
+  - first:
+      213: 5371708720112052516
+    second: Poppy_46
+  - first:
+      213: -505154469708410768
+    second: Poppy_47
+  - first:
+      213: 6889921346637994220
+    second: Poppy_48
+  - first:
+      213: 4141780619882645630
+    second: Poppy_49
+  - first:
+      213: 1650975679163736042
+    second: Poppy_50
+  - first:
+      213: 5990221798113495884
+    second: Poppy_51
+  - first:
+      213: 6710576254811053011
+    second: Poppy_52
+  - first:
+      213: -7105260888057933703
+    second: Poppy_53
+  - first:
+      213: -7737406367727311788
+    second: Poppy_54
+  - first:
+      213: -6465934405333230571
+    second: Poppy_55
+  - first:
+      213: -3579795622235098077
+    second: Poppy_56
+  - first:
+      213: -3946174892958892088
+    second: Poppy_57
+  - first:
+      213: 2077782473509697064
+    second: Poppy_58
+  - first:
+      213: 3434893956977392600
+    second: Poppy_59
+  - first:
+      213: -5960361798733199404
+    second: Poppy_60
+  - first:
+      213: 7109004936680481420
+    second: Poppy_61
+  - first:
+      213: 26167422381837927
+    second: Poppy_62
+  - first:
+      213: 6710052124977712120
+    second: Poppy_63
+  - first:
+      213: 111939501920760162
+    second: Poppy_64
+  - first:
+      213: -3719376776780047504
+    second: Poppy_65
+  - first:
+      213: 5249177267821195583
+    second: Poppy_66
+  - first:
+      213: -568488439103517298
+    second: Poppy_67
+  - first:
+      213: 8947767011558991559
+    second: Poppy_68
+  - first:
+      213: -1467001389184802653
+    second: Poppy_69
+  - first:
+      213: 2053880163168256156
+    second: Poppy_70
+  - first:
+      213: 4933916279551148328
+    second: Poppy_71
+  - first:
+      213: 6529293081824015903
+    second: Poppy_72
+  - first:
+      213: 7362570782938050582
+    second: Poppy_73
+  - first:
+      213: 4273551903072761158
+    second: Poppy_74
+  - first:
+      213: 1433657249382081775
+    second: Poppy_75
+  - first:
+      213: -2978071992113997474
+    second: Poppy_76
+  - first:
+      213: -713878273664622755
+    second: Poppy_77
+  - first:
+      213: -2406339528243397290
+    second: Poppy_78
+  - first:
+      213: -282799480845412776
+    second: Poppy_79
+  - first:
+      213: 541987362898489699
+    second: Poppy_80
+  - first:
+      213: 4265204484205059462
+    second: Poppy_81
+  - first:
+      213: 5363151168976517019
+    second: Poppy_82
+  - first:
+      213: -1660580211721423544
+    second: Poppy_83
+  - first:
+      213: -5211929074758243565
+    second: Poppy_84
+  - first:
+      213: 335436061640771258
+    second: Poppy_85
+  - first:
+      213: 456475032127210297
+    second: Poppy_86
+  - first:
+      213: -1141722289443326134
+    second: Poppy_87
+  - first:
+      213: 5797354975940431659
+    second: Poppy_88
+  - first:
+      213: 4303045075174546868
+    second: Poppy_89
+  - first:
+      213: -8622100630499001811
+    second: Poppy_90
+  - first:
+      213: 3706794625577409369
+    second: Poppy_91
+  - first:
+      213: -3164467248466305188
+    second: Poppy_92
+  - first:
+      213: -7186281814602276588
+    second: Poppy_93
+  - first:
+      213: 7569763483053531488
+    second: Poppy_94
+  - first:
+      213: -2937482068110503422
+    second: Poppy_95
+  - first:
+      213: -1050156997740048418
+    second: Poppy_96
+  - first:
+      213: -7321855974924103536
+    second: Poppy_97
+  - first:
+      213: 8723192267885549844
+    second: Poppy_98
+  - first:
+      213: -7424620080318734918
+    second: Poppy_99
+  - first:
+      213: 1679483181822752272
+    second: Poppy_100
+  - first:
+      213: 8829034751506989884
+    second: Poppy_101
+  - first:
+      213: -4521862402342528579
+    second: Poppy_102
+  - first:
+      213: 7950777044972925216
+    second: Poppy_103
+  - first:
+      213: -8185828800607459467
+    second: Poppy_104
+  - first:
+      213: -8864722744749426545
+    second: Poppy_105
+  - first:
+      213: 7082416994689327616
+    second: Poppy_106
+  - first:
+      213: -7648197079130415120
+    second: Poppy_107
+  - first:
+      213: 7184214529836628377
+    second: Poppy_108
+  - first:
+      213: 404663456621768199
+    second: Poppy_109
+  - first:
+      213: -8661298950738187680
+    second: Poppy_110
+  - first:
+      213: 8424880150969776560
+    second: Poppy_111
+  - first:
+      213: -4885625595971954881
+    second: Poppy_112
+  - first:
+      213: -4357259230092723814
+    second: Poppy_113
+  - first:
+      213: -1931170599140532054
+    second: Poppy_114
+  - first:
+      213: -5461458524380904717
+    second: Poppy_115
+  - first:
+      213: 4630752540025432743
+    second: Poppy_116
+  - first:
+      213: -3550223786216213816
+    second: Poppy_117
+  - first:
+      213: -6246699325541857325
+    second: Poppy_118
+  - first:
+      213: -5617465512604383885
+    second: Poppy_119
+  - first:
+      213: 8416733725798986473
+    second: Poppy_120
+  - first:
+      213: -3759797604980822971
+    second: Poppy_121
+  - first:
+      213: 2039145044152559883
+    second: Poppy_122
+  - first:
+      213: -6431624554146038527
+    second: Poppy_123
+  - first:
+      213: 1794892073393171500
+    second: Poppy_124
+  - first:
+      213: -4546275687974415630
+    second: Poppy_125
+  - first:
+      213: -1044104560747349209
+    second: Poppy_126
+  - first:
+      213: 8476132006777854260
+    second: Poppy_127
+  - first:
+      213: 2954877129369209411
+    second: Poppy_128
+  - first:
+      213: 5998057138748851759
+    second: Poppy_129
+  - first:
+      213: -8031398895636761151
+    second: Poppy_130
+  - first:
+      213: 5879714502244194900
+    second: Poppy_131
+  - first:
+      213: -7947742906211190925
+    second: Poppy_132
+  - first:
+      213: 5852796686739488809
+    second: Poppy_133
+  - first:
+      213: -9131173606452261252
+    second: Poppy_134
+  - first:
+      213: -2265960309618843773
+    second: Poppy_135
+  - first:
+      213: 3506103924220837558
+    second: Poppy_136
+  - first:
+      213: -63038581452082485
+    second: Poppy_137
+  - first:
+      213: -5888624174363309514
+    second: Poppy_138
+  - first:
+      213: 7034249005227700439
+    second: Poppy_139
+  - first:
+      213: -8321946567216752079
+    second: Poppy_140
+  - first:
+      213: 7753874113698212954
+    second: Poppy_141
+  - first:
+      213: 7439658019420246073
+    second: Poppy_142
+  - first:
+      213: -3239831763987293132
+    second: Poppy_143
+  - first:
+      213: -389703881428547637
+    second: Poppy_144
+  - first:
+      213: -8741490446652854986
+    second: Poppy_145
+  - first:
+      213: -1963299872334776761
+    second: Poppy_146
+  - first:
+      213: -2047130651782873817
+    second: Poppy_147
+  - first:
+      213: -9160694837589168223
+    second: Poppy_148
+  - first:
+      213: 4677614739014886645
+    second: Poppy_149
+  - first:
+      213: -4716854885045790289
+    second: Poppy_150
+  - first:
+      213: -2973713819589341924
+    second: Poppy_151
+  - first:
+      213: 7812002667605949018
+    second: Poppy_152
+  - first:
+      213: -2439360605770262707
+    second: Poppy_153
+  - first:
+      213: 5740825404269215840
+    second: Poppy_154
+  - first:
+      213: 7135212212415937054
+    second: Poppy_155
+  - first:
+      213: -2488330951485874797
+    second: Poppy_156
+  - first:
+      213: 1388957211363023098
+    second: Poppy_157
+  - first:
+      213: 4838573860652916206
+    second: Poppy_158
+  - first:
+      213: 8050940066866155459
+    second: Poppy_159
+  - first:
+      213: 2408663998698736527
+    second: Poppy_160
+  - first:
+      213: 4026665566093539575
+    second: Poppy_161
+  - first:
+      213: 6149305159263221410
+    second: Poppy_162
+  - first:
+      213: 1896301582068545266
+    second: Poppy_163
+  - first:
+      213: -85881790694398480
+    second: Poppy_164
+  - first:
+      213: -7547167395106631061
+    second: Poppy_165
+  - first:
+      213: -3469343425996364121
+    second: Poppy_166
+  - first:
+      213: 3041266876419762507
+    second: Poppy_167
+  - first:
+      213: 4284480034474703939
+    second: Poppy_168
+  - first:
+      213: 3802669084766094505
+    second: Poppy_169
+  - first:
+      213: 766278419873233866
+    second: Poppy_170
+  - first:
+      213: -8654696088985464401
+    second: Poppy_171
+  - first:
+      213: 7289506118987878117
+    second: Poppy_172
+  - first:
+      213: -2107594232763996976
+    second: Poppy_173
+  - first:
+      213: -8888560602565192680
+    second: Poppy_174
+  - first:
+      213: -1162134074254583111
+    second: Poppy_175
+  - first:
+      213: -5628814180682666842
+    second: Poppy_176
+  - first:
+      213: 4742904002378044183
+    second: Poppy_177
+  - first:
+      213: -886233186326999080
+    second: Poppy_178
+  - first:
+      213: 7606284992081702180
+    second: Poppy_179
+  - first:
+      213: -7923926075250882743
+    second: Poppy_180
+  - first:
+      213: 1632166437855765892
+    second: Poppy_181
+  - first:
+      213: -5375760019525963084
+    second: Poppy_182
+  - first:
+      213: -4402557207840593356
+    second: Poppy_183
+  - first:
+      213: 6269480669551347423
+    second: Poppy_184
+  - first:
+      213: -8034821794666748726
+    second: Poppy_185
+  - first:
+      213: -2129444224230531887
+    second: Poppy_186
+  - first:
+      213: -6767520592308048074
+    second: Poppy_187
+  - first:
+      213: -527952024207663484
+    second: Poppy_188
+  - first:
+      213: -4904254366624258410
+    second: Poppy_189
+  - first:
+      213: -2930237699956781892
+    second: Poppy_190
+  - first:
+      213: 4409691081451708204
+    second: Poppy_191
+  - first:
+      213: -2018777410319946170
+    second: Poppy_192
+  - first:
+      213: 3232924521403613704
+    second: Poppy_193
+  - first:
+      213: 3604793846305615160
+    second: Poppy_194
+  - first:
+      213: 1838794658964749644
+    second: Poppy_195
+  - first:
+      213: 2900302791350093561
+    second: Poppy_196
+  - first:
+      213: 1102298667300757773
+    second: Poppy_197
+  - first:
+      213: 163169081034724728
+    second: Poppy_198
+  - first:
+      213: -5710406432842693453
+    second: Poppy_199
+  - first:
+      213: 377655205056412556
+    second: Poppy_200
+  - first:
+      213: -5801966242923948015
+    second: Poppy_201
+  - first:
+      213: 2347862578412697998
+    second: Poppy_202
+  - first:
+      213: -7540752699583611879
+    second: Poppy_203
+  - first:
+      213: -4638043455447799525
+    second: Poppy_204
+  - first:
+      213: 3270068050655066381
+    second: Poppy_205
+  - first:
+      213: 6814630030115107013
+    second: Poppy_206
+  - first:
+      213: 6660382349260423260
+    second: Poppy_207
+  - first:
+      213: 8707442157008378651
+    second: Poppy_208
+  - first:
+      213: 1040549584345655060
+    second: Poppy_209
+  - first:
+      213: 8534736548829782058
+    second: Poppy_210
+  - first:
+      213: 1679817432680760802
+    second: Poppy_211
+  - first:
+      213: -5166985363627714698
+    second: Poppy_212
+  - first:
+      213: 5912185862722442775
+    second: Poppy_213
+  - first:
+      213: 4595490875622870307
+    second: Poppy_214
+  - first:
+      213: 509216330305909095
+    second: Poppy_215
+  - first:
+      213: -1182120468294596241
+    second: Poppy_216
+  - first:
+      213: -6360066252325283341
+    second: Poppy_217
+  - first:
+      213: 6721538306559748437
+    second: Poppy_218
+  - first:
+      213: 1092365831961860153
+    second: Poppy_219
+  - first:
+      213: 7319831187117673405
+    second: Poppy_220
+  - first:
+      213: 3671984192187867382
+    second: Poppy_221
+  - first:
+      213: 5877725327744335934
+    second: Poppy_222
+  - first:
+      213: -6794085908830838248
+    second: Poppy_223
+  - first:
+      213: 5655185126011103139
+    second: Poppy_224
+  - first:
+      213: -4761289848606876830
+    second: Poppy_225
+  - first:
+      213: 2744195725764930576
+    second: Poppy_226
+  - first:
+      213: -978387280234577996
+    second: Poppy_227
+  - first:
+      213: -2065258821547356028
+    second: Poppy_228
+  - first:
+      213: 7775250308321859487
+    second: Poppy_229
+  - first:
+      213: -6179047137683167807
+    second: Poppy_230
+  - first:
+      213: 3418365641504903967
+    second: Poppy_231
+  - first:
+      213: -7386151464542682042
+    second: Poppy_232
+  - first:
+      213: 1767041606296208520
+    second: Poppy_233
+  - first:
+      213: 4354259053226104536
+    second: Poppy_234
+  - first:
+      213: 1253090632261131004
+    second: Poppy_235
+  - first:
+      213: 6665266228618230076
+    second: Poppy_236
+  - first:
+      213: -7420776102925858825
+    second: Poppy_237
+  - first:
+      213: 3848702003789629623
+    second: Poppy_238
+  - first:
+      213: -1695982692915316648
+    second: Poppy_239
+  - first:
+      213: 6237231606374593829
+    second: Poppy_240
+  - first:
+      213: -3045286794755888280
+    second: Poppy_241
+  - first:
+      213: 7044316821284530870
+    second: Poppy_242
+  - first:
+      213: -1583806341323136325
+    second: Poppy_243
+  - first:
+      213: -3501870181274017021
+    second: Poppy_244
+  - first:
+      213: -2440878277324809291
+    second: Poppy_245
+  - first:
+      213: 438735410271796647
+    second: Poppy_246
+  - first:
+      213: -7987824899557596639
+    second: Poppy_247
+  - first:
+      213: -5086166211366171277
+    second: Poppy_248
+  - first:
+      213: -6567896769600729113
+    second: Poppy_249
+  - first:
+      213: 1825920401419825772
+    second: Poppy_250
+  - first:
+      213: -8163696941644161097
+    second: Poppy_251
+  - first:
+      213: 588084967275367720
+    second: Poppy_252
+  - first:
+      213: 8045304430061496708
+    second: Poppy_253
+  - first:
+      213: -1427272043808187974
+    second: Poppy_254
+  - first:
+      213: 4998837051954591734
+    second: Poppy_255
+  - first:
+      213: 2242441818462709960
+    second: Poppy_256
+  - first:
+      213: -512616671501948163
+    second: Poppy_257
+  - first:
+      213: 1900213236484198
+    second: Poppy_258
+  - first:
+      213: 8389962361499556212
+    second: Poppy_259
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 80
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bud_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4f526e27e2accd49873a735488353e1
+      internalID: -431402755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bud_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2b93a91d38dda747ae4e9f0ca38ac41
+      internalID: 1620701956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bud_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1031571f2c047dd4f9e98db14121b9c5
+      internalID: -412379784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bud_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bb635241d370ed43b38e7a32ffdfd29
+      internalID: 827493663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bud_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 657dcc70aa2fd5341be8df01e281e195
+      internalID: 86279295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bud_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60c50152923aeb241bd502fe377e174c
+      internalID: -320567055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bud_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a30ce40feb8ab0a46b054d32ead5f2d2
+      internalID: -1935440948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bud_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c0df8ce9e2e854f917b6e4d770fd8f
+      internalID: -677340408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_0
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24100cbb54cc36f46a0b03ee2fb1c6ed
+      internalID: 1608307779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d581cbce0fceba4e9c1bc8453fe35b8
+      internalID: -1688800393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84ba31868747f1f47bfc441d94f83152
+      internalID: 2037916722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_3
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 301a30fd9be381643941ae1776ca0e3f
+      internalID: -539562506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 187e208f547d6d0429f640b8ec7b44bc
+      internalID: 918270524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_5
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ef5074cd4f0d64c859922c292b4ffc
+      internalID: -1236392428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ba7922390eb49a47bc923fc3398f858
+      internalID: 1629131235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Open_7
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 857e458361cd92a46911c989146d2d51
+      internalID: 1040935489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Past_0
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea58b6d6327428645964f0d0ed9f149f
+      internalID: -1424383798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Past_1
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be4478228961eba4e9caff25ed3bac8d
+      internalID: 1485977551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Past_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f45a8f126c73892498c1152ce9623c7f
+      internalID: 1388787574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Past_3
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0139b23496d586348a752b499e28a481
+      internalID: -1844246400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Past_4
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e928ecbda4624fc478ec5fdda2c6f9ac
+      internalID: -828216011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Past_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0687f3019d0d6b4b817b281a8f0b702
+      internalID: 1742719933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Past_6
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5588d9152c790f94ba10779ea2f97a5b
+      internalID: -1213365754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Past_7
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8d7ea27a40d003499f159d6c2d77c9a
+      internalID: -11707951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_0
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 129e42ead03b6214796ad89c1e722244
+      internalID: 886002858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_1
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fb3c8ec0a2a47047977c1409db3a4a8
+      internalID: -4511398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_2
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa237d4fb6438654e8822f843eedc042
+      internalID: 1701765965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 227246b600dbd4946a211e5771483eee
+      internalID: -2100165421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54b529f0274b32d4bb17b845c0f2cf8f
+      internalID: 1771482608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0cc7f4a200eedb4b8bd0be67ae2a630
+      internalID: -2051726322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6fd6048233b90d4f8adb0bb70e68a2e
+      internalID: 590245805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df2dfe82a26e89b419649c1f23d3d057
+      internalID: -61825476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f64952d4c4cdd42b24c164849b6998
+      internalID: -762276088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_9
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83cc684015f2c9d4680b4295cefa4456
+      internalID: 646151739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_10
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: decb1250229dd644ba8dd8501931c37c
+      internalID: -927287259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b90e9e14905c5d945849318bd33cb6bb
+      internalID: -140005726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa7d299600558174eba3a6541f09e470
+      internalID: -1399900091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63ab0c858f48cc64f82c4d4a2f6e6cfa
+      internalID: -1389320577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_14
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f73113f3536fd5a4f94d40185ef366bd
+      internalID: 277493560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_15
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d0cc114abb41b64c895f42f54ec285d
+      internalID: -564223592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_16
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fee301d3fcf235b4295fdf1a4dfb6ff6
+      internalID: -273189950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_17
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aa9eb8210732a947b6ecd87834e1323
+      internalID: 1309587388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0804bc086bc9b8e4bb8e7ba78b50afee
+      internalID: 144176505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_19
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c70829e8944b93d429abe57da83c2d0c
+      internalID: 839015997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_20
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2b7d302d36d26d48bff54423f2b0592
+      internalID: 1475426581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_21
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 975d157bbe3554b44a1fca24234610a2
+      internalID: -401926888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_22
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fae6ae0961cca5b47ade628a5eae408a
+      internalID: -1263670213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_23
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70f9792219c9eae478c50ee1e959a250
+      internalID: 1744545695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bloom_24
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7677fbbf34e552a4397a2895524f218b
+      internalID: 1491373098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9301a1a4c21795f44b7d3338fc8f6d6e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bloom_0: 886002858
+      Bloom_1: -4511398
+      Bloom_10: -927287259
+      Bloom_11: -140005726
+      Bloom_12: -1399900091
+      Bloom_13: -1389320577
+      Bloom_14: 277493560
+      Bloom_15: -564223592
+      Bloom_16: -273189950
+      Bloom_17: 1309587388
+      Bloom_18: 144176505
+      Bloom_19: 839015997
+      Bloom_2: 1701765965
+      Bloom_20: 1475426581
+      Bloom_21: -401926888
+      Bloom_22: -1263670213
+      Bloom_23: 1744545695
+      Bloom_24: 1491373098
+      Bloom_3: -2100165421
+      Bloom_4: 1771482608
+      Bloom_5: -2051726322
+      Bloom_6: 590245805
+      Bloom_7: -61825476
+      Bloom_8: -762276088
+      Bloom_9: 646151739
+      Bud_0: -431402755
+      Bud_1: 1620701956
+      Bud_2: -412379784
+      Bud_3: 827493663
+      Bud_4: 86279295
+      Bud_5: -320567055
+      Bud_6: -1935440948
+      Bud_7: -677340408
+      Open_0: 1608307779
+      Open_1: -1688800393
+      Open_2: 2037916722
+      Open_3: -539562506
+      Open_4: 918270524
+      Open_5: -1236392428
+      Open_6: 1629131235
+      Open_7: 1040935489
+      Past_0: -1424383798
+      Past_1: 1485977551
+      Past_2: 1388787574
+      Past_3: -1844246400
+      Past_4: -828216011
+      Past_5: 1742719933
+      Past_6: -1213365754
+      Past_7: -11707951
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

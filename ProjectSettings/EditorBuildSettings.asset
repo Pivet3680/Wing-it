@@ -6,14 +6,19 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/GameScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/_WingIt/Scenes/Menus/TitleScene.unity
+    guid: 34cfcba3c9a5d5341b009918c3898bb3
   - enabled: 1
-    path: Assets/Scenes/GameScenes/StageSelectScene.unity
+    path: Assets/_WingIt/Scenes/Stages/Stage 1-1.unity
+    guid: d372e859bfbcf5e4f8bd92dba660e274
+  - enabled: 1
+    path: Assets/_WingIt/Scenes/Menus/StageSelectScene.unity
     guid: de935a2df609d8e4f8948f08419bd0b5
   - enabled: 1
-    path: Assets/Scenes/GameScenes/StageResultScene.unity
+    path: Assets/_WingIt/Scenes/Results/StageResultScene.unity
     guid: 66af4f2cadb057b4a83dea7a92a821c5
+  - enabled: 1
+    path: Assets/_WingIt/Scenes/Stages/Stage 1-2.unity
+    guid: edbd361f3e7d2a24e8757554e92a36a8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  m_UseUCBPForAssetBundles: 0

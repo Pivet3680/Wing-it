@@ -1,0 +1,1390 @@
+fileFormatVersion: 2
+guid: 9d84d60732051da4b958e98bec7a8d5a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4130697853922659603
+    second: QuillTrace_0
+  - first:
+      213: 4080393414607929159
+    second: QuillTrace_1
+  - first:
+      213: -3018230216321288085
+    second: QuillTrace_2
+  - first:
+      213: 6610145472790970499
+    second: QuillTrace_3
+  - first:
+      213: -2950234816887774233
+    second: QuillTrace_4
+  - first:
+      213: -1106978159107549538
+    second: QuillTrace_5
+  - first:
+      213: 3586177598590252935
+    second: QuillTrace_6
+  - first:
+      213: -5863280419462611871
+    second: QuillTrace_7
+  - first:
+      213: -8443778927740241101
+    second: QuillTrace_8
+  - first:
+      213: -613625225373793957
+    second: QuillTrace_9
+  - first:
+      213: 6309153974799830973
+    second: QuillTrace_10
+  - first:
+      213: -46681545533030421
+    second: QuillTrace_11
+  - first:
+      213: -8907043723294562003
+    second: QuillTrace_12
+  - first:
+      213: -5937757487128509492
+    second: QuillTrace_13
+  - first:
+      213: -4141942276988473164
+    second: QuillTrace_14
+  - first:
+      213: 7678786253668624977
+    second: QuillTrace_15
+  - first:
+      213: -1505017715927441788
+    second: QuillTrace_16
+  - first:
+      213: 1430638423065015718
+    second: QuillTrace_17
+  - first:
+      213: -3674611681213580579
+    second: QuillTrace_18
+  - first:
+      213: -5737836955811288543
+    second: QuillTrace_19
+  - first:
+      213: -1870791352644661605
+    second: QuillTrace_20
+  - first:
+      213: -6232136475397308619
+    second: QuillTrace_21
+  - first:
+      213: -683626227040089384
+    second: QuillTrace_22
+  - first:
+      213: 1950771355012103161
+    second: QuillTrace_23
+  - first:
+      213: -139684145294227269
+    second: QuillTrace_24
+  - first:
+      213: 3008425843455780748
+    second: QuillTrace_25
+  - first:
+      213: 7255361024883655099
+    second: QuillTrace_26
+  - first:
+      213: -7920706687134607274
+    second: QuillTrace_27
+  - first:
+      213: -3202696935055123302
+    second: QuillTrace_28
+  - first:
+      213: -927394130863604909
+    second: QuillTrace_29
+  - first:
+      213: -4727063613871033693
+    second: QuillTrace_30
+  - first:
+      213: -7578630320831013950
+    second: QuillTrace_31
+  - first:
+      213: -8281788038332220752
+    second: QuillTrace_32
+  - first:
+      213: -4437036749153244930
+    second: QuillTrace_33
+  - first:
+      213: 3048640725132852154
+    second: QuillTrace_34
+  - first:
+      213: 7475588427409471956
+    second: QuillTrace_35
+  - first:
+      213: 5018811657801569448
+    second: QuillTrace_36
+  - first:
+      213: -6355495883908769783
+    second: QuillTrace_37
+  - first:
+      213: -7539025510069187419
+    second: QuillTrace_38
+  - first:
+      213: -1144172857861152631
+    second: QuillTrace_39
+  - first:
+      213: 871491499237719964
+    second: QuillTrace_40
+  - first:
+      213: 4254552475547800398
+    second: QuillTrace_41
+  - first:
+      213: 2509922550362034494
+    second: QuillTrace_42
+  - first:
+      213: -6883877712952500383
+    second: QuillTrace_43
+  - first:
+      213: 8236499310663554600
+    second: QuillTrace_44
+  - first:
+      213: 411724383472697593
+    second: QuillTrace_45
+  - first:
+      213: -6318621663262342327
+    second: QuillTrace_46
+  - first:
+      213: -191797811877083762
+    second: QuillTrace_47
+  - first:
+      213: 7751235514014804057
+    second: QuillTrace_48
+  - first:
+      213: 5172224045310689737
+    second: QuillTrace_49
+  - first:
+      213: -386041715409220530
+    second: QuillTrace_50
+  - first:
+      213: 315938470584819234
+    second: QuillTrace_51
+  - first:
+      213: -3894005954025159824
+    second: QuillTrace_52
+  - first:
+      213: -4723309048323266454
+    second: QuillTrace_53
+  - first:
+      213: 8649298012436364563
+    second: QuillTrace_54
+  - first:
+      213: 7193496751069202994
+    second: QuillTrace_55
+  - first:
+      213: -2183416189423719591
+    second: QuillTrace_56
+  - first:
+      213: 373961838727791333
+    second: QuillTrace_57
+  - first:
+      213: 3665065472556251838
+    second: QuillTrace_58
+  - first:
+      213: -2533157697909126886
+    second: QuillTrace_59
+  - first:
+      213: -4986688279840878889
+    second: QuillTrace_60
+  - first:
+      213: -3602248419373330724
+    second: QuillTrace_61
+  - first:
+      213: 8615838563558442423
+    second: QuillTrace_62
+  - first:
+      213: -5252756863010670013
+    second: QuillTrace_63
+  - first:
+      213: -8830646656735239570
+    second: QuillTrace_64
+  - first:
+      213: 1154066697681411927
+    second: QuillTrace_65
+  - first:
+      213: 5241506209586635941
+    second: QuillTrace_66
+  - first:
+      213: -7195234875534117904
+    second: QuillTrace_67
+  - first:
+      213: 8691144459914082870
+    second: QuillTrace_68
+  - first:
+      213: -7266742184534595929
+    second: QuillTrace_69
+  - first:
+      213: 265487246615552157
+    second: QuillTrace_70
+  - first:
+      213: -6282997150293264902
+    second: QuillTrace_71
+  - first:
+      213: -2625532002453746508
+    second: QuillTrace_72
+  - first:
+      213: -430888282207167191
+    second: QuillTrace_73
+  - first:
+      213: -1194004635362304334
+    second: QuillTrace_74
+  - first:
+      213: 9135330812698532050
+    second: QuillTrace_75
+  - first:
+      213: 6513108449247101732
+    second: QuillTrace_76
+  - first:
+      213: -8538794732054699495
+    second: QuillTrace_77
+  - first:
+      213: -977494252516488545
+    second: QuillTrace_78
+  - first:
+      213: 7417901246878626800
+    second: QuillTrace_79
+  - first:
+      213: -6462148430857342842
+    second: QuillTrace_80
+  - first:
+      213: 110582307485444004
+    second: QuillTrace_81
+  - first:
+      213: 2950955833850331209
+    second: QuillTrace_82
+  - first:
+      213: 1544475622984657651
+    second: QuillTrace_83
+  - first:
+      213: -6458638549551983055
+    second: QuillTrace_84
+  - first:
+      213: -2540665385103532842
+    second: QuillTrace_85
+  - first:
+      213: -1170105084428864394
+    second: QuillTrace_86
+  - first:
+      213: -7180913659301505783
+    second: QuillTrace_87
+  - first:
+      213: 6457540478946171425
+    second: QuillTrace_88
+  - first:
+      213: 2278137115567586132
+    second: QuillTrace_89
+  - first:
+      213: -7447860618284122714
+    second: QuillTrace_90
+  - first:
+      213: 8966030850710750752
+    second: QuillTrace_91
+  - first:
+      213: -3048883884206941282
+    second: QuillTrace_92
+  - first:
+      213: -7770176380718728902
+    second: QuillTrace_93
+  - first:
+      213: -7145486758286698140
+    second: QuillTrace_94
+  - first:
+      213: 98656057305145169
+    second: QuillTrace_95
+  - first:
+      213: -7595490642559064281
+    second: QuillTrace_96
+  - first:
+      213: -7207583056046816650
+    second: QuillTrace_97
+  - first:
+      213: 7167250040053097410
+    second: QuillTrace_98
+  - first:
+      213: -1716798336031789020
+    second: QuillTrace_99
+  - first:
+      213: 1626820377720800971
+    second: QuillTrace_100
+  - first:
+      213: 4193678996877041867
+    second: QuillTrace_101
+  - first:
+      213: -5748186030689261079
+    second: QuillTrace_102
+  - first:
+      213: -6597611838460171637
+    second: QuillTrace_103
+  - first:
+      213: -3425848970784119576
+    second: QuillTrace_104
+  - first:
+      213: -4775494983019623816
+    second: QuillTrace_105
+  - first:
+      213: 1449920501634736855
+    second: QuillTrace_106
+  - first:
+      213: 4297285847268724103
+    second: QuillTrace_107
+  - first:
+      213: 4268090178347090658
+    second: QuillTrace_108
+  - first:
+      213: 7382214083145410064
+    second: QuillTrace_109
+  - first:
+      213: -4579790682187208911
+    second: QuillTrace_110
+  - first:
+      213: -819287507135080241
+    second: QuillTrace_111
+  - first:
+      213: -8496256153107074915
+    second: QuillTrace_112
+  - first:
+      213: 7708315581897051634
+    second: QuillTrace_113
+  - first:
+      213: -8690606065332350068
+    second: QuillTrace_114
+  - first:
+      213: 2880828150909480136
+    second: QuillTrace_115
+  - first:
+      213: 477166298468541728
+    second: QuillTrace_116
+  - first:
+      213: -3190918120741753452
+    second: QuillTrace_117
+  - first:
+      213: 2148976166124448086
+    second: QuillTrace_118
+  - first:
+      213: 9141039510024038126
+    second: QuillTrace_119
+  - first:
+      213: -2932766057164382529
+    second: QuillTrace_120
+  - first:
+      213: -215288940437401544
+    second: QuillTrace_121
+  - first:
+      213: -2257407234147214253
+    second: QuillTrace_122
+  - first:
+      213: 5894243073178530138
+    second: QuillTrace_123
+  - first:
+      213: 4940155734319624783
+    second: QuillTrace_124
+  - first:
+      213: -93150060679748085
+    second: QuillTrace_125
+  - first:
+      213: -8321975806086737320
+    second: QuillTrace_126
+  - first:
+      213: 7576851083357645303
+    second: QuillTrace_127
+  - first:
+      213: -7819227387139630021
+    second: QuillTrace_128
+  - first:
+      213: -1435256725526437821
+    second: QuillTrace_129
+  - first:
+      213: -1033909157372630384
+    second: QuillTrace_130
+  - first:
+      213: -6707467045091928504
+    second: QuillTrace_131
+  - first:
+      213: -7631771711214421987
+    second: QuillTrace_132
+  - first:
+      213: -4370484285193819639
+    second: QuillTrace_133
+  - first:
+      213: 1878055459119497969
+    second: QuillTrace_134
+  - first:
+      213: 5285794514385354688
+    second: QuillTrace_135
+  - first:
+      213: -4272724838670808833
+    second: QuillTrace_136
+  - first:
+      213: 4548724363045856092
+    second: QuillTrace_137
+  - first:
+      213: 4151046015460564584
+    second: QuillTrace_138
+  - first:
+      213: 6907819380808992214
+    second: QuillTrace_139
+  - first:
+      213: 5055286864514817648
+    second: QuillTrace_140
+  - first:
+      213: -6826348235796575629
+    second: QuillTrace_141
+  - first:
+      213: -3073366889572727610
+    second: QuillTrace_142
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: QuillTrace_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2b87eef20dca6c0800000000000000
+      internalID: -4130697853922659603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 960
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f7c85113870a830800000000000000
+      internalID: 4080393414607929159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68b1d90c971d16d0800000000000000
+      internalID: -3018230216321288085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 960
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380cc531944fbbb50800000000000000
+      internalID: 6610145472790970499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 960
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e32a67a019ae07d0800000000000000
+      internalID: -2950234816887774233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 960
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e965744ba3933a0f0800000000000000
+      internalID: -1106978159107549538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7877f698689a4c130800000000000000
+      internalID: 3586177598590252935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 768
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c7d63068171aea0800000000000000
+      internalID: -5863280419462611871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_8
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b3d126dcba1da80800000000000000
+      internalID: -8443778927740241101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 768
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b514060db17fb77f0800000000000000
+      internalID: -613625225373793957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf003ddc1e9e8750800000000000000
+      internalID: 6309153974799830973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_11
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 768
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befffe4b1672a5ff0800000000000000
+      internalID: -46681545533030421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29a72adce2d36480800000000000000
+      internalID: -8907043723294562003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_13
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc30a496609d89da0800000000000000
+      internalID: -5937757487128509492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0fdeba17dd486c0800000000000000
+      internalID: -4141942276988473164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_15
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 576
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a221ce967809a60800000000000000
+      internalID: 7678786253668624977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 576
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e997d7c5a1d1be0800000000000000
+      internalID: -1505017715927441788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_17
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 576
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5b0d0e016aad310800000000000000
+      internalID: 1430638423065015718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda73c51528210dc0800000000000000
+      internalID: -3674611681213580579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_19
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a62c560bb1f50b0800000000000000
+      internalID: -5737836955811288543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_20
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e0eb83d2d9906e0800000000000000
+      internalID: -1870791352644661605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_21
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f303815e00389a0800000000000000
+      internalID: -6232136475397308619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da822a81954386f0800000000000000
+      internalID: -683626227040089384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_23
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 384
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fbf0853638821b10800000000000000
+      internalID: 1950771355012103161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8cbfa820ebf0ef0800000000000000
+      internalID: -139684145294227269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_25
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8769448d5310c920800000000000000
+      internalID: 3008425843455780748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_26
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1876d596830b460800000000000000
+      internalID: 7255361024883655099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_27
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658d747db3ff31290800000000000000
+      internalID: -7920706687134607274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_28
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c9ece2b1cbd83d0800000000000000
+      internalID: -3202696935055123302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_29
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bb71793fb3123f0800000000000000
+      internalID: -927394130863604909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2fa8030b8166eb0800000000000000
+      internalID: -4727063613871033693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_31
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbdcd260eb43d690800000000000000
+      internalID: -7578630320831013950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_32
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0baf02e68ad211d80800000000000000
+      internalID: -8281788038332220752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_33
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8ed57c59a7c62c0800000000000000
+      internalID: -4437036749153244930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_34
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb355d4692fe4a20800000000000000
+      internalID: 3048640725132852154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuillTrace_35
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d933ce3110aeb760800000000000000
+      internalID: 7475588427409471956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 149827e868dddab468e3647ea4bd7e7b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      QuillTrace_0: -4130697853922659603
+      QuillTrace_1: 4080393414607929159
+      QuillTrace_10: 6309153974799830973
+      QuillTrace_11: -46681545533030421
+      QuillTrace_12: -8907043723294562003
+      QuillTrace_13: -5937757487128509492
+      QuillTrace_14: -4141942276988473164
+      QuillTrace_15: 7678786253668624977
+      QuillTrace_16: -1505017715927441788
+      QuillTrace_17: 1430638423065015718
+      QuillTrace_18: -3674611681213580579
+      QuillTrace_19: -5737836955811288543
+      QuillTrace_2: -3018230216321288085
+      QuillTrace_20: -1870791352644661605
+      QuillTrace_21: -6232136475397308619
+      QuillTrace_22: -683626227040089384
+      QuillTrace_23: 1950771355012103161
+      QuillTrace_24: -139684145294227269
+      QuillTrace_25: 3008425843455780748
+      QuillTrace_26: 7255361024883655099
+      QuillTrace_27: -7920706687134607274
+      QuillTrace_28: -3202696935055123302
+      QuillTrace_29: -927394130863604909
+      QuillTrace_3: 6610145472790970499
+      QuillTrace_30: -4727063613871033693
+      QuillTrace_31: -7578630320831013950
+      QuillTrace_32: -8281788038332220752
+      QuillTrace_33: -4437036749153244930
+      QuillTrace_34: 3048640725132852154
+      QuillTrace_35: 7475588427409471956
+      QuillTrace_4: -2950234816887774233
+      QuillTrace_5: -1106978159107549538
+      QuillTrace_6: 3586177598590252935
+      QuillTrace_7: -5863280419462611871
+      QuillTrace_8: -8443778927740241101
+      QuillTrace_9: -613625225373793957
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

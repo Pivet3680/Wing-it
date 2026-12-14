@@ -31,11 +31,11 @@ Wing it!은 장난감과 접은 종이로 꾸민 세계를 변신하는 펫과 �
 
 로컬 작업 중인 `Stage 1`에는 새 대시 애니메이션과 임시 조준선을 적용했습니다. 마우스를 움직여 조준하고 왼쪽 버튼을 누르면 루나가 조준선 방향으로 한 발을 쏩니다. `Space`는 잉키 블록 옆에서 발차기를 하고, 그 외에는 대시합니다. 대시 중 블록 측면에 닿으면 대시 방향으로 블록을 날립니다.
 
-로컬 개발 환경에서는 `Assets/Scenes/TitleScene.unity`에서 **게임 시작**을 누르거나 `Assets/Scenes/GameScenes/Stage 1.unity`를 바로 열어 이 버전을 시험할 수 있습니다. 타이틀 UI가 물러나고 종이비행기가 마크를 남기면 왼쪽부터 페이지가 넘어갑니다. **Title Transition V04** 인스펙터에서 프레임과 전환 타이밍을 확인할 수 있습니다.
+로컬 개발 환경에서는 `Assets/_WingIt/Scenes/Menus/TitleScene.unity`에서 **게임 시작**을 누르거나 `Assets/_WingIt/Scenes/Stages/Stage 1-1.unity`를 바로 열어 이 버전을 시험할 수 있습니다. 타이틀 UI가 물러나고 종이비행기가 마크를 남기면 왼쪽부터 페이지가 넘어갑니다. **Title Transition V04** 인스펙터에서 프레임과 전환 타이밍을 확인할 수 있습니다.
 
 | 펫 기본형 | 펫 블록형 |
 | :---: | :---: |
-| <img src="Assets/Animations/Pat/잉키/메인이미지.png" alt="고글을 쓴 보라색 펫" height="138"> | <img src="Assets/Animations/Pat/잉키/큐브타입.png" alt="펫이 변신한 보라색 블록" height="138"> |
+| <img src="Assets/_WingIt/Art/Characters/Inky/메인이미지.png" alt="고글을 쓴 보라색 펫" height="138"> | <img src="Assets/_WingIt/Art/Characters/Inky/큐브타입.png" alt="펫이 변신한 보라색 블록" height="138"> |
 
 <details>
 <summary>이전 프로토타입의 대시 캡처</summary>
@@ -53,8 +53,8 @@ Wing it!은 장난감과 접은 종이로 꾸민 세계를 변신하는 펫과 �
    git clone https://github.com/Pivet3680/Wing-it.git
    ```
 
-2. Unity Hub에서 클론한 프로젝트 폴더를 **Unity `6000.3.28f1`**로 엽니다.
-3. [`Assets/Scenes/GameScene.unity`](Assets/Scenes/GameScene.unity)를 열고 **Play**를 누른 뒤 **Game** 뷰를 클릭합니다.
+2. Unity Hub에서 클론한 프로젝트 폴더를 **Unity `6000.7.0f1`**로 엽니다.
+3. [`Assets/_WingIt/Scenes/Stages/Stage 1-1.unity`](Assets/_WingIt/Scenes/Stages/Stage%201-1.unity)를 열고 **Play**를 누른 뒤 **Game** 뷰를 클릭합니다.
 
 ### 프로토타입 조작
 

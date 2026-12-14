@@ -2,7 +2,7 @@
 
 > **문서 역할:** 중요한 기술·설계 결정(ADR, Architecture Decision Record)의 목차와 관리 기준
 >
-> **현재 상태:** 결정 3건 등록.
+> **현재 상태:** 결정 11건 등록.
 >
 > **위치:** `Docs/Decisions/README.md`
 
@@ -25,6 +25,15 @@
 | 0001 | 2D 플랫포머와 변신 펫 중심으로 전환 | 2026-11-06 | 확정 | [0001-gameplay-direction.md](0001-gameplay-direction.md) |
 | 0002 | Universal 2D 템플릿으로 프로젝트 초기화 | 2026-11-06 | 확정 | [0002-universal-2d-reset.md](0002-universal-2d-reset.md) |
 | 0003 | Tilemap Extras 6.0.3을 프로젝트에 포함 | 2026-11-20 | 확정 | [0003-embed-tilemap-extras.md](0003-embed-tilemap-extras.md) |
+| 0004 | Tilemap Scene 뷰 좌표 변환 수정 | 2026-11-24 | 확정 | [0004-tilemap-editor-screen-ray.md](0004-tilemap-editor-screen-ray.md) |
+| 0005 | 잉키 발사 상태와 충돌 경로 검사 | 2026-11-25 | 확정 | [0005-inky-block-launch.md](0005-inky-block-launch.md) |
+| 0006 | 기존 Wing it!의 Unity 6.7 호환성 이관 | 2026-12-10 | 확정 | [0006-unity-67-compatibility.md](0006-unity-67-compatibility.md) |
+| 0007 | Wing it! 씬과 에셋 구조 정리 | 2026-12-10 | 확정 | [0007-project-structure.md](0007-project-structure.md) |
+| 0008 | 스테이지 배경의 유한 파노라마와 패럴렉스 | 2026-12-11 | 확정 | [0008-stage-panorama-parallax.md](0008-stage-panorama-parallax.md) |
+| 0009 | 초원 1-1의 타일 충돌과 종이 지형 그림 분리 | 2026-12-13 | 확정 | [0009-flutter-meadow-terrain.md](0009-flutter-meadow-terrain.md) |
+| 0010 | 골인 기록 확정과 책장 전환 분리 | 2026-12-14 | 확정 | [0010-storybook-finish.md](0010-storybook-finish.md) |
+| 0011 | 스테이지별 삽화와 공용 결과 엽서 | 2026-12-14 | 확정 | [0011-stage-postcards.md](0011-stage-postcards.md) |
+| 0012 | 적 밟기 반동과 점프 입력 시점 | 2026-12-14 | 확정 | [0012-stomp-bounce-timing.md](0012-stomp-bounce-timing.md) |
 
 새 ADR을 추가하면 번호, 제목, 결정 날짜(`YYYY-MM-DD`), 상태 및 상대 경로 링크를 함께 기록한다.
 
