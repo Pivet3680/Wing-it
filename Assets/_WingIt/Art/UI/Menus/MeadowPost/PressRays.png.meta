@@ -1,0 +1,1017 @@
+fileFormatVersion: 2
+guid: 3f423784a3c1eac49bcb80389b4821fa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3674304725513132490
+    second: PressRays_0
+  - first:
+      213: -3273958335146394211
+    second: PressRays_1
+  - first:
+      213: 3985923704021609824
+    second: PressRays_2
+  - first:
+      213: -951023205265746996
+    second: PressRays_3
+  - first:
+      213: -7347250098518678083
+    second: PressRays_4
+  - first:
+      213: -8021755224704331026
+    second: PressRays_5
+  - first:
+      213: -8698464389112976929
+    second: PressRays_6
+  - first:
+      213: -8574447495743866995
+    second: PressRays_7
+  - first:
+      213: -7988346867810561609
+    second: PressRays_8
+  - first:
+      213: 6226015186985080176
+    second: PressRays_9
+  - first:
+      213: -6146902091022731685
+    second: PressRays_10
+  - first:
+      213: -3802900654660184473
+    second: PressRays_11
+  - first:
+      213: 6718131359317373427
+    second: PressRays_12
+  - first:
+      213: 864798193347135867
+    second: PressRays_13
+  - first:
+      213: 6897317291655020188
+    second: PressRays_14
+  - first:
+      213: -5972962114234734039
+    second: PressRays_15
+  - first:
+      213: 671637831954538967
+    second: PressRays_16
+  - first:
+      213: -7167379111199880124
+    second: PressRays_17
+  - first:
+      213: 1045995809870841397
+    second: PressRays_18
+  - first:
+      213: 5997762123399244446
+    second: PressRays_19
+  - first:
+      213: -9194526376833242590
+    second: PressRays_20
+  - first:
+      213: -605042647741882300
+    second: PressRays_21
+  - first:
+      213: -722148726628029627
+    second: PressRays_22
+  - first:
+      213: 8308403301867523150
+    second: PressRays_23
+  - first:
+      213: 4841224170553626689
+    second: PressRays_24
+  - first:
+      213: -7763668254110898355
+    second: PressRays_25
+  - first:
+      213: 1584055998803671092
+    second: PressRays_26
+  - first:
+      213: -2267935841908983105
+    second: PressRays_27
+  - first:
+      213: -4894052115288738841
+    second: PressRays_28
+  - first:
+      213: -4178287339857362659
+    second: PressRays_29
+  - first:
+      213: -2755017309596057075
+    second: PressRays_30
+  - first:
+      213: -7407092554598993127
+    second: PressRays_31
+  - first:
+      213: -1167887017835752317
+    second: PressRays_32
+  - first:
+      213: -5133785029324703948
+    second: PressRays_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PressRays_0
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 286
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6362047c15f320dc0800000000000000
+      internalID: -3674304725513132490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_1
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 290
+        width: 14
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d7b288d309092d0800000000000000
+      internalID: -3273958335146394211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_2
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 327
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d64009d78d05730800000000000000
+      internalID: 3985923704021609824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_3
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 290
+        width: 13
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc35bfcfe694dc2f0800000000000000
+      internalID: -951023205265746996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_4
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 271
+        width: 45
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db527d976f2590a90800000000000000
+      internalID: -7347250098518678083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_5
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 300
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee25d5ccf100da090800000000000000
+      internalID: -8021755224704331026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_6
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 297
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9298b79b8d84780800000000000000
+      internalID: -8698464389112976929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_7
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 236
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87f2f69e61710980800000000000000
+      internalID: -8574447495743866995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_8
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 261
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b11c8909d0b32190800000000000000
+      internalID: -7988346867810561609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_9
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 277
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075de6263df376650800000000000000
+      internalID: 6226015186985080176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_10
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 270
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56fb7bad11d1baa0800000000000000
+      internalID: -6146902091022731685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_11
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 247
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76611e2d002693bc0800000000000000
+      internalID: -3802900654660184473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_12
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 245
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1368a80e89b3d50800000000000000
+      internalID: 6718131359317373427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_13
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 214
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b790bdcff51600c00800000000000000
+      internalID: 864798193347135867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_14
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 219
+        width: 39
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9eb140888138bf50800000000000000
+      internalID: 6897317291655020188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_15
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 199
+        width: 78
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a2c2c6a96cb1da0800000000000000
+      internalID: -5972962114234734039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_16
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 204
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d12d57bc03225900800000000000000
+      internalID: 671637831954538967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_17
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 167
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c406a3caa588c90800000000000000
+      internalID: -7167379111199880124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_18
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 174
+        width: 77
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53606eba5af148e00800000000000000
+      internalID: 1045995809870841397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_19
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a218cafd45c3350800000000000000
+      internalID: 5997762123399244446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_20
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 146
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a25e699fa766080800000000000000
+      internalID: -9194526376833242590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_21
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 128
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4402263eae47a97f0800000000000000
+      internalID: -605042647741882300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_22
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 99
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54be55a2f896af5f0800000000000000
+      internalID: -722148726628029627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_23
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 103
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c0f7288c06d4370800000000000000
+      internalID: 8308403301867523150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_24
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 38
+        width: 50
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14052e3bbbb7f2340800000000000000
+      internalID: 4841224170553626689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_25
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 99
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d472eb74bd8e14490800000000000000
+      internalID: -7763668254110898355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_26
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 98
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438f409c982bbf510800000000000000
+      internalID: 1584055998803671092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_27
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 96
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba73a92e5ca680e0800000000000000
+      internalID: -2267935841908983105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_28
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 94
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e337fbe785d41cb0800000000000000
+      internalID: -4894052115288738841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_29
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 74
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d114a4a4dcdb306c0800000000000000
+      internalID: -4178287339857362659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_30
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 42
+        width: 16
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0289778a5634c9d0800000000000000
+      internalID: -2755017309596057075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_31
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 50
+        width: 15
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913bfa8e098b43990800000000000000
+      internalID: -7407092554598993127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_32
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 23
+        width: 53
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3841c1ce1f4dacfe0800000000000000
+      internalID: -1167887017835752317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressRays_33
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 25
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437f1ed37b121c8b0800000000000000
+      internalID: -5133785029324703948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PressRays_0: -3674304725513132490
+      PressRays_1: -3273958335146394211
+      PressRays_10: -6146902091022731685
+      PressRays_11: -3802900654660184473
+      PressRays_12: 6718131359317373427
+      PressRays_13: 864798193347135867
+      PressRays_14: 6897317291655020188
+      PressRays_15: -5972962114234734039
+      PressRays_16: 671637831954538967
+      PressRays_17: -7167379111199880124
+      PressRays_18: 1045995809870841397
+      PressRays_19: 5997762123399244446
+      PressRays_2: 3985923704021609824
+      PressRays_20: -9194526376833242590
+      PressRays_21: -605042647741882300
+      PressRays_22: -722148726628029627
+      PressRays_23: 8308403301867523150
+      PressRays_24: 4841224170553626689
+      PressRays_25: -7763668254110898355
+      PressRays_26: 1584055998803671092
+      PressRays_27: -2267935841908983105
+      PressRays_28: -4894052115288738841
+      PressRays_29: -4178287339857362659
+      PressRays_3: -951023205265746996
+      PressRays_30: -2755017309596057075
+      PressRays_31: -7407092554598993127
+      PressRays_32: -1167887017835752317
+      PressRays_33: -5133785029324703948
+      PressRays_4: -7347250098518678083
+      PressRays_5: -8021755224704331026
+      PressRays_6: -8698464389112976929
+      PressRays_7: -8574447495743866995
+      PressRays_8: -7988346867810561609
+      PressRays_9: 6226015186985080176
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

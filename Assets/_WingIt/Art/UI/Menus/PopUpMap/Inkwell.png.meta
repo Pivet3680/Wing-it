@@ -1,0 +1,4813 @@
+fileFormatVersion: 2
+guid: e50630bb35525704085bda695bf99c3a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4839866029345226449
+    second: Inkwell_0
+  - first:
+      213: -4510098030142441706
+    second: Inkwell_1
+  - first:
+      213: -3689418074521175441
+    second: Inkwell_2
+  - first:
+      213: 8333939655457746529
+    second: Inkwell_3
+  - first:
+      213: -5666060785099167025
+    second: Inkwell_4
+  - first:
+      213: -8458197444316335845
+    second: Inkwell_5
+  - first:
+      213: 2805257307953183523
+    second: Inkwell_6
+  - first:
+      213: 4096841875961080388
+    second: Inkwell_7
+  - first:
+      213: -2915321920395238836
+    second: Inkwell_8
+  - first:
+      213: 7918410724656521195
+    second: Inkwell_9
+  - first:
+      213: -5974649850575044786
+    second: Inkwell_10
+  - first:
+      213: -884648349313531280
+    second: Inkwell_11
+  - first:
+      213: 3331028010043787505
+    second: Inkwell_12
+  - first:
+      213: -8582440335790577226
+    second: Inkwell_13
+  - first:
+      213: -2876015815728791161
+    second: Inkwell_14
+  - first:
+      213: -7501352186252838683
+    second: Inkwell_15
+  - first:
+      213: 9190282070870975128
+    second: Inkwell_16
+  - first:
+      213: 5857933356150626162
+    second: Inkwell_17
+  - first:
+      213: -5436367770183998646
+    second: Inkwell_18
+  - first:
+      213: 7411134717097167764
+    second: Inkwell_19
+  - first:
+      213: -2769909633457159046
+    second: Inkwell_20
+  - first:
+      213: -18310355924031372
+    second: Inkwell_21
+  - first:
+      213: -127147741569100693
+    second: Inkwell_22
+  - first:
+      213: 4263584716555858511
+    second: Inkwell_23
+  - first:
+      213: -61887875093533261
+    second: Inkwell_24
+  - first:
+      213: -2567729803899495660
+    second: Inkwell_25
+  - first:
+      213: 7534575987217970886
+    second: Inkwell_26
+  - first:
+      213: 6908904609261516079
+    second: Inkwell_27
+  - first:
+      213: -766726168900279502
+    second: Inkwell_28
+  - first:
+      213: 7107951998636551513
+    second: Inkwell_29
+  - first:
+      213: 3802685821030608897
+    second: Inkwell_30
+  - first:
+      213: 8268969605193575415
+    second: Inkwell_31
+  - first:
+      213: -7386730724546729926
+    second: Inkwell_32
+  - first:
+      213: 7354399846091060068
+    second: Inkwell_33
+  - first:
+      213: 913016679437230701
+    second: Inkwell_34
+  - first:
+      213: 213438189881665090
+    second: Inkwell_35
+  - first:
+      213: -350534193233086716
+    second: Inkwell_36
+  - first:
+      213: -6027705770598770743
+    second: Inkwell_37
+  - first:
+      213: -5683441607415836794
+    second: Inkwell_38
+  - first:
+      213: 572951181221550450
+    second: Inkwell_39
+  - first:
+      213: -3804433280843209875
+    second: Inkwell_40
+  - first:
+      213: 8687338383633220325
+    second: Inkwell_41
+  - first:
+      213: -6924651978429257397
+    second: Inkwell_42
+  - first:
+      213: -4964408172260719138
+    second: Inkwell_43
+  - first:
+      213: 7774726899538038893
+    second: Inkwell_44
+  - first:
+      213: 6063488296721117932
+    second: Inkwell_45
+  - first:
+      213: -1669895631258921835
+    second: Inkwell_46
+  - first:
+      213: -4826496823991964122
+    second: Inkwell_47
+  - first:
+      213: 70187034976327398
+    second: Inkwell_48
+  - first:
+      213: 7426625524265010516
+    second: Inkwell_49
+  - first:
+      213: 9146234725585823920
+    second: Inkwell_50
+  - first:
+      213: -1500764146351595318
+    second: Inkwell_51
+  - first:
+      213: -5640056418881772884
+    second: Inkwell_52
+  - first:
+      213: -3733384559694821029
+    second: Inkwell_53
+  - first:
+      213: -8408981178994963681
+    second: Inkwell_54
+  - first:
+      213: -4258651389681757
+    second: Inkwell_55
+  - first:
+      213: 647922563152990074
+    second: Inkwell_56
+  - first:
+      213: 6154239386404673424
+    second: Inkwell_57
+  - first:
+      213: -7182120434659316577
+    second: Inkwell_58
+  - first:
+      213: 5340492983136857149
+    second: Inkwell_59
+  - first:
+      213: -7360682987888247404
+    second: Inkwell_60
+  - first:
+      213: 822361277477705193
+    second: Inkwell_61
+  - first:
+      213: -4045574124653126191
+    second: Inkwell_62
+  - first:
+      213: 219739014679740197
+    second: Inkwell_63
+  - first:
+      213: -3418282385667628319
+    second: Inkwell_64
+  - first:
+      213: 7741194700194505986
+    second: Inkwell_65
+  - first:
+      213: 6146396696177813947
+    second: Inkwell_66
+  - first:
+      213: -6057701403926336551
+    second: Inkwell_67
+  - first:
+      213: -8049181779449090245
+    second: Inkwell_68
+  - first:
+      213: -1158691059635292080
+    second: Inkwell_69
+  - first:
+      213: -632398360783807295
+    second: Inkwell_70
+  - first:
+      213: -1886220411380418794
+    second: Inkwell_71
+  - first:
+      213: -7917373325982431987
+    second: Inkwell_72
+  - first:
+      213: -6059742258623878979
+    second: Inkwell_73
+  - first:
+      213: -8848353625421827605
+    second: Inkwell_74
+  - first:
+      213: -276188540665150368
+    second: Inkwell_75
+  - first:
+      213: -3180020276958479014
+    second: Inkwell_76
+  - first:
+      213: 5003652614658701891
+    second: Inkwell_77
+  - first:
+      213: 1921498817710309261
+    second: Inkwell_78
+  - first:
+      213: -773977831950007127
+    second: Inkwell_79
+  - first:
+      213: -8850879897894796381
+    second: Inkwell_80
+  - first:
+      213: 2197588639070214688
+    second: Inkwell_81
+  - first:
+      213: 1994000565719088119
+    second: Inkwell_82
+  - first:
+      213: 2956665416163125410
+    second: Inkwell_83
+  - first:
+      213: -4060307798202664780
+    second: Inkwell_84
+  - first:
+      213: 6285484596522187610
+    second: Inkwell_85
+  - first:
+      213: -892253590431653223
+    second: Inkwell_86
+  - first:
+      213: 619622479750215243
+    second: Inkwell_87
+  - first:
+      213: -2157094080539830768
+    second: Inkwell_88
+  - first:
+      213: -9218287659323221175
+    second: Inkwell_89
+  - first:
+      213: 7847794179074148189
+    second: Inkwell_90
+  - first:
+      213: 1795260575544012509
+    second: Inkwell_91
+  - first:
+      213: 3049550446003569639
+    second: Inkwell_92
+  - first:
+      213: -4087500843836239085
+    second: Inkwell_93
+  - first:
+      213: 4531245094023617592
+    second: Inkwell_94
+  - first:
+      213: 1080336715872269438
+    second: Inkwell_95
+  - first:
+      213: 6214995356518500397
+    second: Inkwell_96
+  - first:
+      213: 6926687317008327379
+    second: Inkwell_97
+  - first:
+      213: 3714877363676323121
+    second: Inkwell_98
+  - first:
+      213: -447927990941065923
+    second: Inkwell_99
+  - first:
+      213: 8174595204201374190
+    second: Inkwell_100
+  - first:
+      213: 4494813352917482006
+    second: Inkwell_101
+  - first:
+      213: -4080475595672192459
+    second: Inkwell_102
+  - first:
+      213: 8013465004292334867
+    second: Inkwell_103
+  - first:
+      213: -3276054742421867395
+    second: Inkwell_104
+  - first:
+      213: 4877733986711175963
+    second: Inkwell_105
+  - first:
+      213: 4299438513281069992
+    second: Inkwell_106
+  - first:
+      213: -3314574885835865389
+    second: Inkwell_107
+  - first:
+      213: -9045868954506784294
+    second: Inkwell_108
+  - first:
+      213: -4757804620370563385
+    second: Inkwell_109
+  - first:
+      213: 5518497596249516286
+    second: Inkwell_110
+  - first:
+      213: -7982802605743678539
+    second: Inkwell_111
+  - first:
+      213: 3950826747179526601
+    second: Inkwell_112
+  - first:
+      213: -9173485502683094853
+    second: Inkwell_113
+  - first:
+      213: 1984215853632100483
+    second: Inkwell_114
+  - first:
+      213: -6639134363453344580
+    second: Inkwell_115
+  - first:
+      213: 179210974015036079
+    second: Inkwell_116
+  - first:
+      213: 9096905556035663717
+    second: Inkwell_117
+  - first:
+      213: 5816804055037168293
+    second: Inkwell_118
+  - first:
+      213: 3759686688032073210
+    second: Inkwell_119
+  - first:
+      213: -6738067629316663102
+    second: Inkwell_120
+  - first:
+      213: 8019928567842392340
+    second: Inkwell_121
+  - first:
+      213: 2770289302854515245
+    second: Inkwell_122
+  - first:
+      213: 153212890614473455
+    second: Inkwell_123
+  - first:
+      213: 670415719044986491
+    second: Inkwell_124
+  - first:
+      213: -7306205325965661402
+    second: Inkwell_125
+  - first:
+      213: -2390309923740909394
+    second: Inkwell_126
+  - first:
+      213: -6282981059545513749
+    second: Inkwell_127
+  - first:
+      213: 328612265975732918
+    second: Inkwell_128
+  - first:
+      213: -3409975097496934238
+    second: Inkwell_129
+  - first:
+      213: -5146495047479236643
+    second: Inkwell_130
+  - first:
+      213: 4580751432671685647
+    second: Inkwell_131
+  - first:
+      213: 7690496529185497044
+    second: Inkwell_132
+  - first:
+      213: -6622848993661699173
+    second: Inkwell_133
+  - first:
+      213: -8643400375561578024
+    second: Inkwell_134
+  - first:
+      213: -436191532797483078
+    second: Inkwell_135
+  - first:
+      213: -8727957343819360938
+    second: Inkwell_136
+  - first:
+      213: 725576390202296545
+    second: Inkwell_137
+  - first:
+      213: -311503048908833654
+    second: Inkwell_138
+  - first:
+      213: 5234169534189315339
+    second: Inkwell_139
+  - first:
+      213: -214039680481103656
+    second: Inkwell_140
+  - first:
+      213: -4169260291408862533
+    second: Inkwell_141
+  - first:
+      213: -3357849403327350652
+    second: Inkwell_142
+  - first:
+      213: 5732106668701413892
+    second: Inkwell_143
+  - first:
+      213: 972376433584317026
+    second: Inkwell_144
+  - first:
+      213: -388798442133623850
+    second: Inkwell_145
+  - first:
+      213: -6242904111749937726
+    second: Inkwell_146
+  - first:
+      213: -4375283573510321946
+    second: Inkwell_147
+  - first:
+      213: 2246879346700616777
+    second: Inkwell_148
+  - first:
+      213: -2848594025229179515
+    second: Inkwell_149
+  - first:
+      213: -1507687960742294687
+    second: Inkwell_150
+  - first:
+      213: 610244337761608928
+    second: Inkwell_151
+  - first:
+      213: -5527777366957209276
+    second: Inkwell_152
+  - first:
+      213: -5096794999774360737
+    second: Inkwell_153
+  - first:
+      213: 5697031607004926896
+    second: Inkwell_154
+  - first:
+      213: 445785348508068572
+    second: Inkwell_155
+  - first:
+      213: 2757149776830220502
+    second: Inkwell_156
+  - first:
+      213: -1954192924766720980
+    second: Inkwell_157
+  - first:
+      213: 1805637921685122915
+    second: Inkwell_158
+  - first:
+      213: 3567578084049953401
+    second: Inkwell_159
+  - first:
+      213: -1210935555640369377
+    second: Inkwell_160
+  - first:
+      213: -1978618226879230933
+    second: Inkwell_161
+  - first:
+      213: -4856945645228673430
+    second: Inkwell_162
+  - first:
+      213: -522151040645900284
+    second: Inkwell_163
+  - first:
+      213: -2286752658066656620
+    second: Inkwell_164
+  - first:
+      213: 5587369551390558
+    second: Inkwell_165
+  - first:
+      213: -2895854943826085614
+    second: Inkwell_166
+  - first:
+      213: -6763057107370061583
+    second: Inkwell_167
+  - first:
+      213: 2054081160170982661
+    second: Inkwell_168
+  - first:
+      213: 8383162976627197599
+    second: Inkwell_169
+  - first:
+      213: 7240051530578183145
+    second: Inkwell_170
+  - first:
+      213: -6277393394774564672
+    second: Inkwell_171
+  - first:
+      213: -3461607335134463341
+    second: Inkwell_172
+  - first:
+      213: -2399897096364944296
+    second: Inkwell_173
+  - first:
+      213: 3526514439484118931
+    second: Inkwell_174
+  - first:
+      213: 4460418187075635291
+    second: Inkwell_175
+  - first:
+      213: -7685881995005415498
+    second: Inkwell_176
+  - first:
+      213: 6595253106966305456
+    second: Inkwell_177
+  - first:
+      213: -5951382022928648955
+    second: Inkwell_178
+  - first:
+      213: 9025091381551153242
+    second: Inkwell_179
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Inkwell_0
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1846
+        width: 144
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21c5603d7755dcb0800000000000000
+      internalID: -4839866029345226449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_1
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1846
+        width: 144
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617bb23bcb9e861c0800000000000000
+      internalID: -4510098030142441706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_2
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1845
+        width: 144
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a72400fcd8cccc0800000000000000
+      internalID: -3689418074521175441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_3
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 1844
+        width: 143
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ea91726f918a370800000000000000
+      internalID: 8333939655457746529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_4
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 1843
+        width: 141
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcaa46c6cbb1e51b0800000000000000
+      internalID: -5666060785099167025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_5
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1842
+        width: 139
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b117863ec327e9a80800000000000000
+      internalID: -8458197444316335845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_6
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1840
+        width: 136
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b3e10a8a64ee620800000000000000
+      internalID: 2805257307953183523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_7
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 1838
+        width: 132
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44aea9deaf7ead830800000000000000
+      internalID: 4096841875961080388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_8
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1578
+        width: 129
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42aee0d822ba87d0800000000000000
+      internalID: -2915321920395238836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_9
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1578
+        width: 130
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef9bccb998d3ed60800000000000000
+      internalID: 7918410724656521195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_10
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 1579
+        width: 130
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f322fad97c51da0800000000000000
+      internalID: -5974649850575044786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_11
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1579
+        width: 131
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072080c630919b3f0800000000000000
+      internalID: -884648349313531280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_12
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1579
+        width: 132
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8498b93503a3e20800000000000000
+      internalID: 3331028010043787505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_13
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 1580
+        width: 135
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9e73f7cfb05e880800000000000000
+      internalID: -8582440335790577226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_14
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 1581
+        width: 136
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78184177ad65618d0800000000000000
+      internalID: -2876015815728791161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_15
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 1581
+        width: 137
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8bc433ee7d5e790800000000000000
+      internalID: -7501352186252838683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_16
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1350
+        width: 136
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892e7ebe9d07a8f70800000000000000
+      internalID: 9190282070870975128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_17
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 1350
+        width: 136
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277154bc95f8b4150800000000000000
+      internalID: 5857933356150626162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_18
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 1345
+        width: 133
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43eccde0542e84b0800000000000000
+      internalID: -5436367770183998646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_19
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 1483
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b442362c3a9d660800000000000000
+      internalID: 7411134717097167764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_20
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1325
+        width: 138
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a748add2ddd4f89d0800000000000000
+      internalID: -2769909633457159046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_21
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1326
+        width: 139
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478ef6b04d2febff0800000000000000
+      internalID: -18310355924031372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_22
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1327
+        width: 141
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64d7cd7dc74c3ef0800000000000000
+      internalID: -127147741569100693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_23
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1338
+        width: 137
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42b814d5bb4b2b30800000000000000
+      internalID: 4263584716555858511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_24
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1341
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd65253e41242ff0800000000000000
+      internalID: -61887875093533261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_25
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1235
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b136709579d5cd0800000000000000
+      internalID: -2567729803899495660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_26
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1216
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6b053c0f0309860800000000000000
+      internalID: 7534575987217970886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_27
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1239
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25771e132c51ef50800000000000000
+      internalID: 6908904609261516079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_28
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1238
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233e3b69c9a0c55f0800000000000000
+      internalID: -766726168900279502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_29
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 1236
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d6247eea484a260800000000000000
+      internalID: 7107951998636551513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_30
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1239
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100b1f25b9ad5c430800000000000000
+      internalID: 3802685821030608897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_31
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 1231
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fba0188b0841c270800000000000000
+      internalID: 8268969605193575415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_32
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 1236
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38ade7ea8f0d7990800000000000000
+      internalID: -7386730724546729926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_33
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1223
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463f17ad1b3101660800000000000000
+      internalID: 7354399846091060068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_34
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 1230
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62ecd325dfabac00800000000000000
+      internalID: 913016679437230701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_35
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1212
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246266127e846f200800000000000000
+      internalID: 213438189881665090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_36
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1084
+        width: 133
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407b6ba2207a22bf0800000000000000
+      internalID: -350534193233086716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_37
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1220
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c753eca989495ca0800000000000000
+      internalID: -6027705770598770743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_38
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1210
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68fcd4068fb5021b0800000000000000
+      internalID: -5683441607415836794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_39
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1200
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279d95e401883f700800000000000000
+      internalID: 572951181221550450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_40
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 1221
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63aaab7610f33bc0800000000000000
+      internalID: -3804433280843209875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_41
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 1192
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e203108b30af8870800000000000000
+      internalID: 8687338383633220325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_42
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 1209
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49a488c6b1b6ef90800000000000000
+      internalID: -6924651978429257397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_43
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1075
+        width: 134
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed58a54e111ea1bb0800000000000000
+      internalID: -4964408172260719138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_44
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1201
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6093a04ce065eb60800000000000000
+      internalID: 7774726899538038893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_45
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1196
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2fcc9ea76d52450800000000000000
+      internalID: 6063488296721117932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_46
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1209
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594d5d655c653d8e0800000000000000
+      internalID: -1669895631258921835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_47
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 1187
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e6860e5b6d40db0800000000000000
+      internalID: -4826496823991964122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_48
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1206
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e61a978cba59f000800000000000000
+      internalID: 70187034976327398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_49
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 1201
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4554aadf09ca01760800000000000000
+      internalID: 7426625524265010516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_50
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1064
+        width: 133
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8a2ea2604fdee70800000000000000
+      internalID: 9146234725585823920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_51
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1067
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac02215d5f63c2be0800000000000000
+      internalID: -1500764146351595318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_52
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1068
+        width: 133
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2e36fb19e7ab1b0800000000000000
+      internalID: -5640056418881772884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_53
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 1171
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b594675f58a503cc0800000000000000
+      internalID: -3733384559694821029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_54
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 1066
+        width: 133
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b4f0f9b2c4d4b80800000000000000
+      internalID: -8408981178994963681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_55
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 1061
+        width: 132
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af12b477ced0fff0800000000000000
+      internalID: -4258651389681757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_56
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 1061
+        width: 137
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fc1ba6322edf800800000000000000
+      internalID: 647922563152990074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_57
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 1180
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0975e598d10486550800000000000000
+      internalID: 6154239386404673424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_58
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 1151
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9cae06648bf35c90800000000000000
+      internalID: -7182120434659316577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_59
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1128
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ca651b21e3d1a40800000000000000
+      internalID: 5340492983136857149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_60
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 938
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49df8a232d999d990800000000000000
+      internalID: -7360682987888247404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_61
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 806
+        width: 141
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5581d893d996b00800000000000000
+      internalID: 822361277477705193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_62
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 806
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddd98b94cb3bd7c0800000000000000
+      internalID: -4045574124653126191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_63
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 805
+        width: 132
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fb749387bac0300800000000000000
+      internalID: 219739014679740197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_64
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 805
+        width: 132
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e26e44f742df80d0800000000000000
+      internalID: -3418282385667628319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_65
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 805
+        width: 132
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205ea32b09f3e6b60800000000000000
+      internalID: 7741194700194505986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_66
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 805
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9205cea336c4550800000000000000
+      internalID: 6146396696177813947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_67
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 805
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbe59f0ba8beeba0800000000000000
+      internalID: -6057701403926336551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_68
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 805
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fe36761df8b4090800000000000000
+      internalID: -8049181779449090245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_69
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 903
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058740ace908befe0800000000000000
+      internalID: -1158691059635292080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_70
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 920
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc11fc9a054937f0800000000000000
+      internalID: -632398360783807295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_71
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 879
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617349b878cc2d5e0800000000000000
+      internalID: -1886220411380418794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_72
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 898
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d050aa678e6df1290800000000000000
+      internalID: -7917373325982431987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_73
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 851
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8ec4c858877eba0800000000000000
+      internalID: -6059742258623878979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_74
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 875
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be131bd1245543580800000000000000
+      internalID: -8848353625421827605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_75
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 874
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064ce9e4cf7ca2cf0800000000000000
+      internalID: -276188540665150368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_76
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 845
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5db955186c4ed3d0800000000000000
+      internalID: -3180020276958479014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_77
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 852
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34abf24ea8b807540800000000000000
+      internalID: 5003652614658701891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_78
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 846
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fb4f18ef88aaa10800000000000000
+      internalID: 1921498817710309261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_79
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 825
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4c79633474245f0800000000000000
+      internalID: -773977831950007127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_80
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 824
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3c55870ab5b2580800000000000000
+      internalID: -8850879897894796381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_81
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 825
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ad63259376f7e10800000000000000
+      internalID: 2197588639070214688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_82
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 820
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb3d9923fc1cab10800000000000000
+      internalID: 1994000565719088119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_83
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 825
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8e51ae78f280920800000000000000
+      internalID: 2956665416163125410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_84
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 827
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8b169e193e6a7c0800000000000000
+      internalID: -4060307798202664780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_85
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 825
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bf4e840f68a3750800000000000000
+      internalID: 6285484596522187610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_86
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 825
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99221cc36141e93f0800000000000000
+      internalID: -892253590431653223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_87
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 825
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46bb58cc57599800800000000000000
+      internalID: 619622479750215243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_88
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 814
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016535ecc567012e0800000000000000
+      internalID: -2157094080539830768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_89
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 817
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b1ca4e630121080800000000000000
+      internalID: -9218287659323221175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_90
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 814
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57c71af937f8ec60800000000000000
+      internalID: 7847794179074148189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_91
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 817
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde60945bfb0ae810800000000000000
+      internalID: 1795260575544012509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_92
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 814
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e34da239fd225a20800000000000000
+      internalID: 3049550446003569639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_93
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 817
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313180893a74647c0800000000000000
+      internalID: -4087500843836239085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_94
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 814
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c528bc76732ee30800000000000000
+      internalID: 4531245094023617592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_95
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 811
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74f06be4802efe00800000000000000
+      internalID: 1080336715872269438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_96
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 814
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28ccf92959104650800000000000000
+      internalID: 6214995356518500397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_97
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 812
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d22c786a69802060800000000000000
+      internalID: 6926687317008327379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_98
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 814
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d111ea745ed8330800000000000000
+      internalID: 3714877363676323121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_99
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 813
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dd00f8dd3a8c9f0800000000000000
+      internalID: -447927990941065923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_100
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 814
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1e801070ff17170800000000000000
+      internalID: 8174595204201374190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_101
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 812
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a34501ee8c06e30800000000000000
+      internalID: 4494813352917482006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_102
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 569
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53afe45a01d3f57c0800000000000000
+      internalID: -4080475595672192459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_103
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 549
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3156ed8d6fb853f60800000000000000
+      internalID: 8013465004292334867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_104
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 569
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74f53da19d1982d0800000000000000
+      internalID: -3276054742421867395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_105
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 549
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1305c2b73131b340800000000000000
+      internalID: 4877733986711175963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_106
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 569
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a370c56c8caaab30800000000000000
+      internalID: 4299438513281069992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_107
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 549
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d28254e3b34002d0800000000000000
+      internalID: -3314574885835865389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_108
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 569
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad193e9ec1e967280800000000000000
+      internalID: -9045868954506784294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_109
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 549
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cea91cd7e1e8fdb0800000000000000
+      internalID: -4757804620370563385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_110
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 569
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8ac465354a59c40800000000000000
+      internalID: 5518497596249516286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_111
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 549
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbd5942353673190800000000000000
+      internalID: -7982802605743678539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_112
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 569
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c96fb28ef724d630800000000000000
+      internalID: 3950826747179526601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_113
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 549
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0e06cd98b31b080800000000000000
+      internalID: -9173485502683094853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_114
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 569
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38890795ec9598b10800000000000000
+      internalID: 1984215853632100483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_115
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 549
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4364ad87e0dd3a0800000000000000
+      internalID: -6639134363453344580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_116
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 569
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa940e6e6fac7200800000000000000
+      internalID: 179210974015036079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_117
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 549
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56778ced763be3e70800000000000000
+      internalID: 9096905556035663717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_118
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 558
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aaca84287079b050800000000000000
+      internalID: 5816804055037168293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_119
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 556
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5aae28f171d2430800000000000000
+      internalID: 3759686688032073210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_120
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 558
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c89502e0339d72a0800000000000000
+      internalID: -6738067629316663102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_121
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 556
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419c0428a828c4f60800000000000000
+      internalID: 8019928567842392340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_122
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 558
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a35bd717b027620800000000000000
+      internalID: 2770289302854515245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_123
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 557
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe22610ff42502200800000000000000
+      internalID: 153212890614473455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_124
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 558
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76b3816b8bcd4900800000000000000
+      internalID: 670415719044986491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_125
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 556
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62befb947f42b9a90800000000000000
+      internalID: -7306205325965661402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_126
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 558
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0055ce9c9e3ded0800000000000000
+      internalID: -2390309923740909394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_127
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 556
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be04847d30e5ec8a0800000000000000
+      internalID: -6282981059545513749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_128
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 558
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bad1566d177f8400800000000000000
+      internalID: 328612265975732918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_129
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 556
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a864c437b55da0d0800000000000000
+      internalID: -3409975097496934238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_130
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 558
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd761b8850af398b0800000000000000
+      internalID: -5146495047479236643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_131
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 556
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ce1cc7829129f30800000000000000
+      internalID: 4580751432671685647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_132
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 558
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfd978e8d12aba60800000000000000
+      internalID: 7690496529185497044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_133
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 556
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bbdbbfde9e614a0800000000000000
+      internalID: -6622848993661699173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_134
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 313
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d99c2337297c0880800000000000000
+      internalID: -8643400375561578024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_135
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 293
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7a299ac1652f9f0800000000000000
+      internalID: -436191532797483078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_136
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 313
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65592ead90110e680800000000000000
+      internalID: -8727957343819360938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_137
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 293
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e80b63f1e3c11a00800000000000000
+      internalID: 725576390202296545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_138
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 313
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c765f90a15dabf0800000000000000
+      internalID: -311503048908833654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_139
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 293
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05a683a57183a840800000000000000
+      internalID: 5234169534189315339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_140
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 313
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0f51d6b04970df0800000000000000
+      internalID: -214039680481103656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_141
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 293
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2ee6acadfc326c0800000000000000
+      internalID: -4169260291408862533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_142
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 313
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4887a6122c58661d0800000000000000
+      internalID: -3357849403327350652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_143
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 293
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402789a25a88c8f40800000000000000
+      internalID: 5732106668701413892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_144
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 313
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26221c7e6339e7d00800000000000000
+      internalID: 972376433584317026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_145
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 293
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db666770e5ba9af0800000000000000
+      internalID: -388798442133623850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_146
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 313
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5c15469cfbc59a0800000000000000
+      internalID: -6242904111749937726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_147
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 293
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8c05965ced743c0800000000000000
+      internalID: -4375283573510321946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_148
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 313
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94480418cd48e2f10800000000000000
+      internalID: 2246879346700616777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_149
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 293
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5852ae893d2c778d0800000000000000
+      internalID: -2848594025229179515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_150
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 302
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b82dba9cd931be0800000000000000
+      internalID: -1507687960742294687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_151
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 300
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e46972fdf5087800800000000000000
+      internalID: 610244337761608928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_152
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 302
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449421da5c36943b0800000000000000
+      internalID: -5527777366957209276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_153
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 300
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b4671a3fb8449b0800000000000000
+      internalID: -5096794999774360737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_154
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 302
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b393b9ff0cef0f40800000000000000
+      internalID: 5697031607004926896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_155
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 300
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdaa5ef996fbf2600800000000000000
+      internalID: 445785348508068572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_156
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 302
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d843803d1d534620800000000000000
+      internalID: 2757149776830220502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_157
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 300
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ca2b083ef41e4e0800000000000000
+      internalID: -1954192924766720980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_158
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 302
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f24038f1aee0910800000000000000
+      internalID: 1805637921685122915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_159
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 300
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97224489d55928130800000000000000
+      internalID: 3567578084049953401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_160
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 302
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f5a282784e13fe0800000000000000
+      internalID: -1210935555640369377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_161
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 300
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c00c0b4398a84e0800000000000000
+      internalID: -1978618226879230933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_162
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 302
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66b3ca3ba9a89cb0800000000000000
+      internalID: -4856945645228673430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_163
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 300
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408533f1562f0c8f0800000000000000
+      internalID: -522151040645900284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_164
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 302
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492b1ceb292d340e0800000000000000
+      internalID: -2286752658066656620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_165
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 300
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57e659dea9d31000800000000000000
+      internalID: 5587369551390558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_166
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 57
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219ff20854bdfc7d0800000000000000
+      internalID: -2895854943826085614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_167
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 37
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0d68f946bc422a0800000000000000
+      internalID: -6763057107370061583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_168
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 57
+        width: 44
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d40d3aeef818c10800000000000000
+      internalID: 2054081160170982661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_169
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 37
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f960214bf4af65470800000000000000
+      internalID: 8383162976627197599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_170
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 37
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3c2a3f184d97460800000000000000
+      internalID: 7240051530578183145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_171
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 37
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0241d67f732e8a0800000000000000
+      internalID: -6277393394774564672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_172
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 37
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a7c651876e5ffc0800000000000000
+      internalID: -3461607335134463341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_173
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 37
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8541da95e4ad1bed0800000000000000
+      internalID: -2399897096364944296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_174
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 37
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3979cbcc232b0f030800000000000000
+      internalID: 3526514439484118931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_175
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 37
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58c55675b696ed30800000000000000
+      internalID: 4460418187075635291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_176
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 46
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfa12e0c03465590800000000000000
+      internalID: -7685881995005415498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_177
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 44
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba9484f1cb078b50800000000000000
+      internalID: 6595253106966305456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_178
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 46
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50531b8f491786da0800000000000000
+      internalID: -5951382022928648955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inkwell_179
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 44
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50cbc66bc09f3d70800000000000000
+      internalID: 9025091381551153242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Inkwell_0: -4839866029345226449
+      Inkwell_1: -4510098030142441706
+      Inkwell_10: -5974649850575044786
+      Inkwell_100: 8174595204201374190
+      Inkwell_101: 4494813352917482006
+      Inkwell_102: -4080475595672192459
+      Inkwell_103: 8013465004292334867
+      Inkwell_104: -3276054742421867395
+      Inkwell_105: 4877733986711175963
+      Inkwell_106: 4299438513281069992
+      Inkwell_107: -3314574885835865389
+      Inkwell_108: -9045868954506784294
+      Inkwell_109: -4757804620370563385
+      Inkwell_11: -884648349313531280
+      Inkwell_110: 5518497596249516286
+      Inkwell_111: -7982802605743678539
+      Inkwell_112: 3950826747179526601
+      Inkwell_113: -9173485502683094853
+      Inkwell_114: 1984215853632100483
+      Inkwell_115: -6639134363453344580
+      Inkwell_116: 179210974015036079
+      Inkwell_117: 9096905556035663717
+      Inkwell_118: 5816804055037168293
+      Inkwell_119: 3759686688032073210
+      Inkwell_12: 3331028010043787505
+      Inkwell_120: -6738067629316663102
+      Inkwell_121: 8019928567842392340
+      Inkwell_122: 2770289302854515245
+      Inkwell_123: 153212890614473455
+      Inkwell_124: 670415719044986491
+      Inkwell_125: -7306205325965661402
+      Inkwell_126: -2390309923740909394
+      Inkwell_127: -6282981059545513749
+      Inkwell_128: 328612265975732918
+      Inkwell_129: -3409975097496934238
+      Inkwell_13: -8582440335790577226
+      Inkwell_130: -5146495047479236643
+      Inkwell_131: 4580751432671685647
+      Inkwell_132: 7690496529185497044
+      Inkwell_133: -6622848993661699173
+      Inkwell_134: -8643400375561578024
+      Inkwell_135: -436191532797483078
+      Inkwell_136: -8727957343819360938
+      Inkwell_137: 725576390202296545
+      Inkwell_138: -311503048908833654
+      Inkwell_139: 5234169534189315339
+      Inkwell_14: -2876015815728791161
+      Inkwell_140: -214039680481103656
+      Inkwell_141: -4169260291408862533
+      Inkwell_142: -3357849403327350652
+      Inkwell_143: 5732106668701413892
+      Inkwell_144: 972376433584317026
+      Inkwell_145: -388798442133623850
+      Inkwell_146: -6242904111749937726
+      Inkwell_147: -4375283573510321946
+      Inkwell_148: 2246879346700616777
+      Inkwell_149: -2848594025229179515
+      Inkwell_15: -7501352186252838683
+      Inkwell_150: -1507687960742294687
+      Inkwell_151: 610244337761608928
+      Inkwell_152: -5527777366957209276
+      Inkwell_153: -5096794999774360737
+      Inkwell_154: 5697031607004926896
+      Inkwell_155: 445785348508068572
+      Inkwell_156: 2757149776830220502
+      Inkwell_157: -1954192924766720980
+      Inkwell_158: 1805637921685122915
+      Inkwell_159: 3567578084049953401
+      Inkwell_16: 9190282070870975128
+      Inkwell_160: -1210935555640369377
+      Inkwell_161: -1978618226879230933
+      Inkwell_162: -4856945645228673430
+      Inkwell_163: -522151040645900284
+      Inkwell_164: -2286752658066656620
+      Inkwell_165: 5587369551390558
+      Inkwell_166: -2895854943826085614
+      Inkwell_167: -6763057107370061583
+      Inkwell_168: 2054081160170982661
+      Inkwell_169: 8383162976627197599
+      Inkwell_17: 5857933356150626162
+      Inkwell_170: 7240051530578183145
+      Inkwell_171: -6277393394774564672
+      Inkwell_172: -3461607335134463341
+      Inkwell_173: -2399897096364944296
+      Inkwell_174: 3526514439484118931
+      Inkwell_175: 4460418187075635291
+      Inkwell_176: -7685881995005415498
+      Inkwell_177: 6595253106966305456
+      Inkwell_178: -5951382022928648955
+      Inkwell_179: 9025091381551153242
+      Inkwell_18: -5436367770183998646
+      Inkwell_19: 7411134717097167764
+      Inkwell_2: -3689418074521175441
+      Inkwell_20: -2769909633457159046
+      Inkwell_21: -18310355924031372
+      Inkwell_22: -127147741569100693
+      Inkwell_23: 4263584716555858511
+      Inkwell_24: -61887875093533261
+      Inkwell_25: -2567729803899495660
+      Inkwell_26: 7534575987217970886
+      Inkwell_27: 6908904609261516079
+      Inkwell_28: -766726168900279502
+      Inkwell_29: 7107951998636551513
+      Inkwell_3: 8333939655457746529
+      Inkwell_30: 3802685821030608897
+      Inkwell_31: 8268969605193575415
+      Inkwell_32: -7386730724546729926
+      Inkwell_33: 7354399846091060068
+      Inkwell_34: 913016679437230701
+      Inkwell_35: 213438189881665090
+      Inkwell_36: -350534193233086716
+      Inkwell_37: -6027705770598770743
+      Inkwell_38: -5683441607415836794
+      Inkwell_39: 572951181221550450
+      Inkwell_4: -5666060785099167025
+      Inkwell_40: -3804433280843209875
+      Inkwell_41: 8687338383633220325
+      Inkwell_42: -6924651978429257397
+      Inkwell_43: -4964408172260719138
+      Inkwell_44: 7774726899538038893
+      Inkwell_45: 6063488296721117932
+      Inkwell_46: -1669895631258921835
+      Inkwell_47: -4826496823991964122
+      Inkwell_48: 70187034976327398
+      Inkwell_49: 7426625524265010516
+      Inkwell_5: -8458197444316335845
+      Inkwell_50: 9146234725585823920
+      Inkwell_51: -1500764146351595318
+      Inkwell_52: -5640056418881772884
+      Inkwell_53: -3733384559694821029
+      Inkwell_54: -8408981178994963681
+      Inkwell_55: -4258651389681757
+      Inkwell_56: 647922563152990074
+      Inkwell_57: 6154239386404673424
+      Inkwell_58: -7182120434659316577
+      Inkwell_59: 5340492983136857149
+      Inkwell_6: 2805257307953183523
+      Inkwell_60: -7360682987888247404
+      Inkwell_61: 822361277477705193
+      Inkwell_62: -4045574124653126191
+      Inkwell_63: 219739014679740197
+      Inkwell_64: -3418282385667628319
+      Inkwell_65: 7741194700194505986
+      Inkwell_66: 6146396696177813947
+      Inkwell_67: -6057701403926336551
+      Inkwell_68: -8049181779449090245
+      Inkwell_69: -1158691059635292080
+      Inkwell_7: 4096841875961080388
+      Inkwell_70: -632398360783807295
+      Inkwell_71: -1886220411380418794
+      Inkwell_72: -7917373325982431987
+      Inkwell_73: -6059742258623878979
+      Inkwell_74: -8848353625421827605
+      Inkwell_75: -276188540665150368
+      Inkwell_76: -3180020276958479014
+      Inkwell_77: 5003652614658701891
+      Inkwell_78: 1921498817710309261
+      Inkwell_79: -773977831950007127
+      Inkwell_8: -2915321920395238836
+      Inkwell_80: -8850879897894796381
+      Inkwell_81: 2197588639070214688
+      Inkwell_82: 1994000565719088119
+      Inkwell_83: 2956665416163125410
+      Inkwell_84: -4060307798202664780
+      Inkwell_85: 6285484596522187610
+      Inkwell_86: -892253590431653223
+      Inkwell_87: 619622479750215243
+      Inkwell_88: -2157094080539830768
+      Inkwell_89: -9218287659323221175
+      Inkwell_9: 7918410724656521195
+      Inkwell_90: 7847794179074148189
+      Inkwell_91: 1795260575544012509
+      Inkwell_92: 3049550446003569639
+      Inkwell_93: -4087500843836239085
+      Inkwell_94: 4531245094023617592
+      Inkwell_95: 1080336715872269438
+      Inkwell_96: 6214995356518500397
+      Inkwell_97: 6926687317008327379
+      Inkwell_98: 3714877363676323121
+      Inkwell_99: -447927990941065923
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

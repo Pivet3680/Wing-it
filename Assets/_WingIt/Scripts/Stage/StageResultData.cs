@@ -3,7 +3,20 @@ using UnityEngine;
 public class StageResultData : MonoBehaviour
 {
     // 결과 데이터 존재 여부
-    public static bool HasResult;
+    private static StageMapRecord? _previousBest;
+    public static bool HasResult => _previousBest.HasValue;
+
+    public static void RegisterClear()
+    {
+        _previousBest = StageMapRecord.CurrentResult().SaveBest(StageName);
+    }
+
+    public static StageMapRecord ConsumePreviousBest(StageMapRecord fallback)
+    {
+        var before = _previousBest ?? fallback;
+        _previousBest = null;
+        return before;
+    }
 
     // 스테이지 정보
     public static string StageName;
@@ -56,17 +69,16 @@ public class StageResultData : MonoBehaviour
         (IsCollectionClear ? 1 : 0);
 
     // 최종 랭크
-    public static string Rank
+    public static string Rank => RankFor(AchievementCount);
+
+    public static string RankFor(int achievements)
     {
-        get
+        switch (achievements)
         {
-            switch (AchievementCount)
-            {
-                case 3: return "S";
-                case 2: return "A";
-                case 1: return "B";
-                default: return "C";
-            }
+            case 3: return "S";
+            case 2: return "A";
+            case 1: return "B";
+            default: return "C";
         }
     }
 
@@ -75,7 +87,7 @@ public class StageResultData : MonoBehaviour
         RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetData()
     {
-        HasResult = false;
+        _previousBest = null;
         StageName = null;
         StageTitle = null;
         ResultSilhouette = null;

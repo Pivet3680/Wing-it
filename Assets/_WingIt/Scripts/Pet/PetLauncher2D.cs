@@ -48,15 +48,21 @@ public class PetLauncher2D : MonoBehaviour
 
     public bool TryPrepareKick(Collider2D player, float range, out int direction)
     {
-        direction = 0;
-        if (!CanLaunch(_kickLaunchSpeed) || _kickPrepared) return false;
-
-        direction = _petTransform.BlockCollider.bounds.center.x >= player.bounds.center.x ? 1 : -1;
-        if (!IsAlongside(player, direction, range)) return false;
+        if (!CanPrepareKick(player, range, out direction)) return false;
 
         _kickPrepared = true;
         PlayLaunchVisual(direction, 0f);
         return true;
+    }
+
+    // Let the tutorial check the same reach without preparing a kick or starting animation.
+    internal bool CanPrepareKick(Collider2D player, float range, out int direction)
+    {
+        direction = 0;
+        if (!CanLaunch(_kickLaunchSpeed) || _kickPrepared) return false;
+
+        direction = _petTransform.BlockCollider.bounds.center.x >= player.bounds.center.x ? 1 : -1;
+        return IsAlongside(player, direction, range);
     }
 
     public void LaunchPreparedKick(Collider2D player, int direction, float range)

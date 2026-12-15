@@ -1,0 +1,528 @@
+fileFormatVersion: 2
+guid: 9bb26ee17d406734098bebf2e52c2786
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2951846436385121577
+    second: StompPulse_0
+  - first:
+      213: 4283493706548921791
+    second: StompPulse_1
+  - first:
+      213: 1911774226103678472
+    second: StompPulse_2
+  - first:
+      213: -7571891168738105028
+    second: StompPulse_3
+  - first:
+      213: -2685243927811776733
+    second: StompPulse_4
+  - first:
+      213: -3564605804848677969
+    second: StompPulse_5
+  - first:
+      213: -8459531586695176403
+    second: StompPulse_6
+  - first:
+      213: -2042244300670224448
+    second: StompPulse_7
+  - first:
+      213: -1980722507237682884
+    second: StompPulse_8
+  - first:
+      213: 1789486731499346800
+    second: StompPulse_9
+  - first:
+      213: -2686219998763883716
+    second: StompPulse_10
+  - first:
+      213: -1014243574311849623
+    second: StompPulse_11
+  - first:
+      213: -7281160721127316568
+    second: StompPulse_12
+  - first:
+      213: 9100676440930168149
+    second: StompPulse_13
+  - first:
+      213: 3707149797463345959
+    second: StompPulse_14
+  - first:
+      213: 8866611951581557802
+    second: StompPulse_15
+  - first:
+      213: -6978836009271957959
+    second: StompPulse_16
+  - first:
+      213: -6229052798455892647
+    second: StompPulse_17
+  - first:
+      213: -1619361551266271324
+    second: StompPulse_18
+  - first:
+      213: 3713829592769718553
+    second: StompPulse_19
+  - first:
+      213: -7023812571477593153
+    second: StompPulse_20
+  - first:
+      213: -8878759615594109355
+    second: StompPulse_21
+  - first:
+      213: -5208455549495679743
+    second: StompPulse_22
+  - first:
+      213: 4784452596708272252
+    second: StompPulse_23
+  - first:
+      213: -5997981663893491814
+    second: StompPulse_24
+  - first:
+      213: -4823426307835465328
+    second: StompPulse_25
+  - first:
+      213: 3750271343416346413
+    second: StompPulse_26
+  - first:
+      213: -5146061747387777946
+    second: StompPulse_27
+  - first:
+      213: 3086635188785828903
+    second: StompPulse_28
+  - first:
+      213: -8620966726526192619
+    second: StompPulse_29
+  - first:
+      213: 6575623214053676861
+    second: StompPulse_30
+  - first:
+      213: -8622934402883994980
+    second: StompPulse_31
+  - first:
+      213: 2653040957738069817
+    second: StompPulse_32
+  - first:
+      213: 4041988202315005544
+    second: StompPulse_33
+  - first:
+      213: 5813318225509197886
+    second: StompPulse_34
+  - first:
+      213: 7440870657771915979
+    second: StompPulse_35
+  - first:
+      213: 3610341782335898385
+    second: StompPulse_36
+  - first:
+      213: -3846797107020338297
+    second: StompPulse_37
+  - first:
+      213: -4788872868277479859
+    second: StompPulse_38
+  - first:
+      213: -6194972000237991482
+    second: StompPulse_39
+  - first:
+      213: 1061737183471355601
+    second: StompPulse_40
+  - first:
+      213: -144220469604115966
+    second: StompPulse_41
+  - first:
+      213: 579518572699148784
+    second: StompPulse_42
+  - first:
+      213: -7254944331115781307
+    second: StompPulse_43
+  - first:
+      213: 9210434714182894731
+    second: StompPulse_44
+  - first:
+      213: -914791873797863837
+    second: StompPulse_45
+  - first:
+      213: 2835015272588388836
+    second: StompPulse_46
+  - first:
+      213: 9072765158130668461
+    second: StompPulse_47
+  - first:
+      213: -5634594009376516068
+    second: StompPulse_48
+  - first:
+      213: 4331527508750082747
+    second: StompPulse_49
+  - first:
+      213: -3875432781904109906
+    second: StompPulse_50
+  - first:
+      213: -7056450433349512951
+    second: StompPulse_51
+  - first:
+      213: -8052949431105727403
+    second: StompPulse_52
+  - first:
+      213: -1544188047233728862
+    second: StompPulse_53
+  - first:
+      213: -1329104098949922069
+    second: StompPulse_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 152
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stomp-pulse_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd86a0d3b81b4f242bc861d973c26de9
+      internalID: -521089297
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-pulse_01
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03ebc3e6e0b6d4f4bb1f4456fb8c8080
+      internalID: -1369422586
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-pulse_02
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50e7e99c723165447a1bdb97df981bc4
+      internalID: 51463432
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-pulse_03
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a97ec71607646648ab23ee07cd53e4d
+      internalID: 645366183
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-pulse_04
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 160
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 182d0109e262e5a4fb8f3b732a599bc4
+      internalID: 631869242
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-pulse_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b12c4dec0291564c863419eefeba542
+      internalID: 518165540
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-pulse_06
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8de06c97482e35f40bf4f7c22a64029f
+      internalID: -679414418
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-pulse_07
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccf4ec44828dd2445a5a4ee78bb6c722
+      internalID: -415278987
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-pulse_08
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509269be077c6824b855fa01c38f9caa
+      internalID: 327117122
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-pulse_09
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc21160686f0797478097e3c1da2d560
+      internalID: -1445622378
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData:
+    physicsShape: []
+    bones: []
+    spriteID: 9d092c929e02430429626b18429c6f92
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      stomp-pulse_00: -521089297
+      stomp-pulse_01: -1369422586
+      stomp-pulse_02: 51463432
+      stomp-pulse_03: 645366183
+      stomp-pulse_04: 631869242
+      stomp-pulse_05: 518165540
+      stomp-pulse_06: -679414418
+      stomp-pulse_07: -415278987
+      stomp-pulse_08: 327117122
+      stomp-pulse_09: -1445622378
+  mipmapLimitGroupName:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

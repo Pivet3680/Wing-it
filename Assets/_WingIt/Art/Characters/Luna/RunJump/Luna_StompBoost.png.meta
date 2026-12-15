@@ -1,0 +1,758 @@
+fileFormatVersion: 2
+guid: b8873d84a1489c547bb1aa22bebb033f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5824341718295482157
+    second: Luna_StompBoost_0
+  - first:
+      213: 8410624891611858850
+    second: Luna_StompBoost_1
+  - first:
+      213: 5435807507334144813
+    second: Luna_StompBoost_2
+  - first:
+      213: 6716620512705306488
+    second: Luna_StompBoost_3
+  - first:
+      213: -7603506424435270808
+    second: Luna_StompBoost_4
+  - first:
+      213: 2061865834770587350
+    second: Luna_StompBoost_5
+  - first:
+      213: 5029970947716495440
+    second: Luna_StompBoost_6
+  - first:
+      213: 7884114973435914423
+    second: Luna_StompBoost_7
+  - first:
+      213: -3732638289564823315
+    second: Luna_StompBoost_8
+  - first:
+      213: 5355993307684624360
+    second: Luna_StompBoost_9
+  - first:
+      213: -4552739475057001081
+    second: Luna_StompBoost_10
+  - first:
+      213: 1915939817418067948
+    second: Luna_StompBoost_11
+  - first:
+      213: -6877321475343535667
+    second: Luna_StompBoost_12
+  - first:
+      213: 4738551823710688119
+    second: Luna_StompBoost_13
+  - first:
+      213: 5609110432264980231
+    second: Luna_StompBoost_14
+  - first:
+      213: 6402109701703537890
+    second: Luna_StompBoost_15
+  - first:
+      213: -8907040739753723762
+    second: Luna_StompBoost_16
+  - first:
+      213: 8113472623164988033
+    second: Luna_StompBoost_17
+  - first:
+      213: 9126073234419793618
+    second: Luna_StompBoost_18
+  - first:
+      213: -7459254899476203170
+    second: Luna_StompBoost_19
+  - first:
+      213: -5466649162760797029
+    second: Luna_StompBoost_20
+  - first:
+      213: -8840049951197153411
+    second: Luna_StompBoost_21
+  - first:
+      213: -7105972985602548194
+    second: Luna_StompBoost_22
+  - first:
+      213: 395786625250030423
+    second: Luna_StompBoost_23
+  - first:
+      213: 3702166337951774495
+    second: Luna_StompBoost_24
+  - first:
+      213: 4457495537784639022
+    second: Luna_StompBoost_25
+  - first:
+      213: 4756315132951014157
+    second: Luna_StompBoost_26
+  - first:
+      213: -2753284108348362823
+    second: Luna_StompBoost_27
+  - first:
+      213: 9016065822394474142
+    second: Luna_StompBoost_28
+  - first:
+      213: -4471938544141466633
+    second: Luna_StompBoost_29
+  - first:
+      213: 5302164338135075958
+    second: Luna_StompBoost_30
+  - first:
+      213: 5002733985280479002
+    second: Luna_StompBoost_31
+  - first:
+      213: -6187002556261394247
+    second: Luna_StompBoost_32
+  - first:
+      213: 2242338907802253199
+    second: Luna_StompBoost_33
+  - first:
+      213: -2895252118554207179
+    second: Luna_StompBoost_34
+  - first:
+      213: -5541697393622228803
+    second: Luna_StompBoost_35
+  - first:
+      213: 6304878881838381664
+    second: Luna_StompBoost_36
+  - first:
+      213: -3823786950771828120
+    second: Luna_StompBoost_37
+  - first:
+      213: -2662510894519706906
+    second: Luna_StompBoost_38
+  - first:
+      213: -2207074375539074255
+    second: Luna_StompBoost_39
+  - first:
+      213: 1083553703754996687
+    second: Luna_StompBoost_40
+  - first:
+      213: -5102935728812905832
+    second: Luna_StompBoost_41
+  - first:
+      213: 1946686225526687799
+    second: Luna_StompBoost_42
+  - first:
+      213: 884118527726058062
+    second: Luna_StompBoost_43
+  - first:
+      213: 3450654645076631960
+    second: Luna_StompBoost_44
+  - first:
+      213: -4723572179821033739
+    second: Luna_StompBoost_45
+  - first:
+      213: -5238157546458277625
+    second: Luna_StompBoost_46
+  - first:
+      213: 3574291917669257014
+    second: Luna_StompBoost_47
+  - first:
+      213: -7797568819528390551
+    second: Luna_StompBoost_48
+  - first:
+      213: -8217529107381696824
+    second: Luna_StompBoost_49
+  - first:
+      213: 802566977233970830
+    second: Luna_StompBoost_50
+  - first:
+      213: -1177309868087918315
+    second: Luna_StompBoost_51
+  - first:
+      213: 2087952045571411647
+    second: Luna_StompBoost_52
+  - first:
+      213: -6205898598973068688
+    second: Luna_StompBoost_53
+  - first:
+      213: -8600228415578996939
+    second: Luna_StompBoost_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 204
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stomp-arc_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 981c7d91e4059a34db3207f51014ce9a
+      internalID: 1307077339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_01
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27fa2bc3a7dd09047b72e0c050b44ea7
+      internalID: 1681018910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_02
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47be33157c4fcfd4f9ea530490e325e6
+      internalID: -1276313871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_03
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d4925c32491ad845b4f0e7e1eb50d54
+      internalID: 343290680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_04
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1152
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f380edfae7ca25646970f27e81cbe3ad
+      internalID: 1634072043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79f3a135fb30ec0438c44a880c6f96eb
+      internalID: -280759525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_06
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42d4eaa37f3a73a449fbf483cc460e4f
+      internalID: 601761275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_07
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b51d9a2d78023ff4996634cdb59098ca
+      internalID: 1256180598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_08
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b551bba478b0084ba2abcd8cb5eeb05
+      internalID: 2011681897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_09
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 768
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4b12aea1ab59624eab2afc079a36370
+      internalID: 534928847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 406b7e9a53914944698ede5d91cc0620
+      internalID: 735387590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a26206976f1c8ff4f93a00c0020a412f
+      internalID: -247904705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9742387dcba55449bdd4b596736be4e
+      internalID: 347744648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_13
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a1ada22f9ba95a43844d00cd4abb763
+      internalID: -713781141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_14
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 384
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bbc4dda59c8fba47bd08a1160461a47
+      internalID: 1191444047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a8e415f824013c46bf8946ae4ec01eb
+      internalID: 275764488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_16
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa46d73bea003154bb17ef92aab08107
+      internalID: 1220770688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_17
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7cb8abfebd6894418c80c56eb4a27b8
+      internalID: -781333733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_18
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcf8a676e921e084e9be30a92a307367
+      internalID: -1414803451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stomp-arc_19
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 384
+        height: 384
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c93a75e75fb67574d95aea8dd7ca7cb1
+      internalID: -628978683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7d46cf4a8e728af4dba72d37dbc7d5e5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      stomp-arc_00: 1307077339
+      stomp-arc_01: 1681018910
+      stomp-arc_02: -1276313871
+      stomp-arc_03: 343290680
+      stomp-arc_04: 1634072043
+      stomp-arc_05: -280759525
+      stomp-arc_06: 601761275
+      stomp-arc_07: 1256180598
+      stomp-arc_08: 2011681897
+      stomp-arc_09: 534928847
+      stomp-arc_10: 735387590
+      stomp-arc_11: -247904705
+      stomp-arc_12: 347744648
+      stomp-arc_13: -713781141
+      stomp-arc_14: 1191444047
+      stomp-arc_15: 275764488
+      stomp-arc_16: 1220770688
+      stomp-arc_17: -781333733
+      stomp-arc_18: -1414803451
+      stomp-arc_19: -628978683
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

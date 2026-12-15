@@ -234,6 +234,6 @@ public class StageClearController : MonoBehaviour
                 _collectionManager.IsCollected(i);
         }
 
-        StageResultData.HasResult = true;
+        StageResultData.RegisterClear();
     }
 }

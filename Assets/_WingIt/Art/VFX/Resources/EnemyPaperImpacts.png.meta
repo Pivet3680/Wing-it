@@ -1,0 +1,1921 @@
+fileFormatVersion: 2
+guid: e4d419e10a9aa454faabdf70bb4974aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3780915413079836946
+    second: EnemyPaperImpacts_0
+  - first:
+      213: 4447157515312073030
+    second: EnemyPaperImpacts_1
+  - first:
+      213: 386149430222845042
+    second: EnemyPaperImpacts_2
+  - first:
+      213: -150778221151979690
+    second: EnemyPaperImpacts_3
+  - first:
+      213: -16749598259429324
+    second: EnemyPaperImpacts_4
+  - first:
+      213: -3656815713651949778
+    second: EnemyPaperImpacts_5
+  - first:
+      213: 7778123320194302418
+    second: EnemyPaperImpacts_6
+  - first:
+      213: -5577518991384073787
+    second: EnemyPaperImpacts_7
+  - first:
+      213: -6681760425261397367
+    second: EnemyPaperImpacts_8
+  - first:
+      213: -3304539958619210462
+    second: EnemyPaperImpacts_9
+  - first:
+      213: -5473564458849847349
+    second: EnemyPaperImpacts_10
+  - first:
+      213: -2424374462438469211
+    second: EnemyPaperImpacts_11
+  - first:
+      213: -4965143586891893707
+    second: EnemyPaperImpacts_12
+  - first:
+      213: 1761990437016395664
+    second: EnemyPaperImpacts_13
+  - first:
+      213: -5335378514233454649
+    second: EnemyPaperImpacts_14
+  - first:
+      213: 392738043025221520
+    second: EnemyPaperImpacts_15
+  - first:
+      213: -6425632797183680709
+    second: EnemyPaperImpacts_16
+  - first:
+      213: 7575237806604366760
+    second: EnemyPaperImpacts_17
+  - first:
+      213: 1174897672491282806
+    second: EnemyPaperImpacts_18
+  - first:
+      213: -287280337058429898
+    second: EnemyPaperImpacts_19
+  - first:
+      213: -3677267529282163704
+    second: EnemyPaperImpacts_20
+  - first:
+      213: -811114908008789842
+    second: EnemyPaperImpacts_21
+  - first:
+      213: 3447302895818910205
+    second: EnemyPaperImpacts_22
+  - first:
+      213: -7923277216695840092
+    second: EnemyPaperImpacts_23
+  - first:
+      213: -2164024025676126383
+    second: EnemyPaperImpacts_24
+  - first:
+      213: 3978341671915709267
+    second: EnemyPaperImpacts_25
+  - first:
+      213: 7899018847525954530
+    second: EnemyPaperImpacts_26
+  - first:
+      213: -474301945586644780
+    second: EnemyPaperImpacts_27
+  - first:
+      213: -7127634973646618528
+    second: EnemyPaperImpacts_28
+  - first:
+      213: -377772767168569074
+    second: EnemyPaperImpacts_29
+  - first:
+      213: 1328543040569140388
+    second: EnemyPaperImpacts_30
+  - first:
+      213: -5385622109246528941
+    second: EnemyPaperImpacts_31
+  - first:
+      213: 3037703562212800425
+    second: EnemyPaperImpacts_32
+  - first:
+      213: -6953755875875655867
+    second: EnemyPaperImpacts_33
+  - first:
+      213: -4315993405655575267
+    second: EnemyPaperImpacts_34
+  - first:
+      213: -1589598047431672789
+    second: EnemyPaperImpacts_35
+  - first:
+      213: 7675636814536382429
+    second: EnemyPaperImpacts_36
+  - first:
+      213: -644023835946562870
+    second: EnemyPaperImpacts_37
+  - first:
+      213: 1822262697991232917
+    second: EnemyPaperImpacts_38
+  - first:
+      213: -8787325207814695066
+    second: EnemyPaperImpacts_39
+  - first:
+      213: -2798193204098392757
+    second: EnemyPaperImpacts_40
+  - first:
+      213: -8255855039638506080
+    second: EnemyPaperImpacts_41
+  - first:
+      213: 2097853750337196626
+    second: EnemyPaperImpacts_42
+  - first:
+      213: -8161763779860927406
+    second: EnemyPaperImpacts_43
+  - first:
+      213: -473855977882836467
+    second: EnemyPaperImpacts_44
+  - first:
+      213: 3726749510162152284
+    second: EnemyPaperImpacts_45
+  - first:
+      213: 3223505978253207768
+    second: EnemyPaperImpacts_46
+  - first:
+      213: 6082220504007561322
+    second: EnemyPaperImpacts_47
+  - first:
+      213: -6855483085515555002
+    second: EnemyPaperImpacts_48
+  - first:
+      213: -5919127367240810733
+    second: EnemyPaperImpacts_49
+  - first:
+      213: 7375238302881799273
+    second: EnemyPaperImpacts_50
+  - first:
+      213: 5160861902694571623
+    second: EnemyPaperImpacts_51
+  - first:
+      213: 5580749316794839196
+    second: EnemyPaperImpacts_52
+  - first:
+      213: 676221594292438664
+    second: EnemyPaperImpacts_53
+  - first:
+      213: -755165222200506164
+    second: EnemyPaperImpacts_54
+  - first:
+      213: -2411962949194670547
+    second: EnemyPaperImpacts_55
+  - first:
+      213: 5805705999442690349
+    second: EnemyPaperImpacts_56
+  - first:
+      213: 1491910233620205577
+    second: EnemyPaperImpacts_57
+  - first:
+      213: 5120800247786612420
+    second: EnemyPaperImpacts_58
+  - first:
+      213: 8441150623759143733
+    second: EnemyPaperImpacts_59
+  - first:
+      213: -91980606881888198
+    second: EnemyPaperImpacts_60
+  - first:
+      213: -7856253979735999203
+    second: EnemyPaperImpacts_61
+  - first:
+      213: 7722593804726393799
+    second: EnemyPaperImpacts_62
+  - first:
+      213: 2572777210277467909
+    second: EnemyPaperImpacts_63
+  - first:
+      213: 2692652142695795072
+    second: EnemyPaperImpacts_64
+  - first:
+      213: -3012704934981661355
+    second: EnemyPaperImpacts_65
+  - first:
+      213: -1110032276587871915
+    second: EnemyPaperImpacts_66
+  - first:
+      213: -8688432897159056835
+    second: EnemyPaperImpacts_67
+  - first:
+      213: -6070746249465034132
+    second: EnemyPaperImpacts_68
+  - first:
+      213: -3416445691381899146
+    second: EnemyPaperImpacts_69
+  - first:
+      213: 7807406109066760870
+    second: EnemyPaperImpacts_70
+  - first:
+      213: 5060716393616755519
+    second: EnemyPaperImpacts_71
+  - first:
+      213: 1954503566910248591
+    second: EnemyPaperImpacts_72
+  - first:
+      213: -6494958289304669562
+    second: EnemyPaperImpacts_73
+  - first:
+      213: -4518689834071505693
+    second: EnemyPaperImpacts_74
+  - first:
+      213: -1114978337242738691
+    second: EnemyPaperImpacts_75
+  - first:
+      213: 7722601416182966068
+    second: EnemyPaperImpacts_76
+  - first:
+      213: 9181399014064636989
+    second: EnemyPaperImpacts_77
+  - first:
+      213: 3239648424274336053
+    second: EnemyPaperImpacts_78
+  - first:
+      213: -1302596706887961302
+    second: EnemyPaperImpacts_79
+  - first:
+      213: 394752110922402234
+    second: EnemyPaperImpacts_80
+  - first:
+      213: 4179971220147080196
+    second: EnemyPaperImpacts_81
+  - first:
+      213: -3611498123925636670
+    second: EnemyPaperImpacts_82
+  - first:
+      213: 7704894147400043527
+    second: EnemyPaperImpacts_83
+  - first:
+      213: 6441037806469022553
+    second: EnemyPaperImpacts_84
+  - first:
+      213: 5777949316639953289
+    second: EnemyPaperImpacts_85
+  - first:
+      213: -7019646510838006581
+    second: EnemyPaperImpacts_86
+  - first:
+      213: 1923482323911389088
+    second: EnemyPaperImpacts_87
+  - first:
+      213: -2686744507338030441
+    second: EnemyPaperImpacts_88
+  - first:
+      213: -4388465156499691062
+    second: EnemyPaperImpacts_89
+  - first:
+      213: 5363316098401129674
+    second: EnemyPaperImpacts_90
+  - first:
+      213: -5365156150094786665
+    second: EnemyPaperImpacts_91
+  - first:
+      213: -587549980795474010
+    second: EnemyPaperImpacts_92
+  - first:
+      213: 5882841398484079621
+    second: EnemyPaperImpacts_93
+  - first:
+      213: -6283479748298431325
+    second: EnemyPaperImpacts_94
+  - first:
+      213: 7392969473401468740
+    second: EnemyPaperImpacts_95
+  - first:
+      213: -2756694110535280232
+    second: EnemyPaperImpacts_96
+  - first:
+      213: 1221725086240304155
+    second: EnemyPaperImpacts_97
+  - first:
+      213: -7701096362463521279
+    second: EnemyPaperImpacts_98
+  - first:
+      213: 7309834237244130391
+    second: EnemyPaperImpacts_99
+  - first:
+      213: -5164167808252204261
+    second: EnemyPaperImpacts_100
+  - first:
+      213: -6438758322264884270
+    second: EnemyPaperImpacts_101
+  - first:
+      213: 3050844432539479665
+    second: EnemyPaperImpacts_102
+  - first:
+      213: -5738310411711935516
+    second: EnemyPaperImpacts_103
+  - first:
+      213: 8199919206407900963
+    second: EnemyPaperImpacts_104
+  - first:
+      213: 7486587030812925854
+    second: EnemyPaperImpacts_105
+  - first:
+      213: 3929803153243957256
+    second: EnemyPaperImpacts_106
+  - first:
+      213: -2257737639861041415
+    second: EnemyPaperImpacts_107
+  - first:
+      213: -5131884587033998046
+    second: EnemyPaperImpacts_108
+  - first:
+      213: 944061007116532413
+    second: EnemyPaperImpacts_109
+  - first:
+      213: 7758327122304351349
+    second: EnemyPaperImpacts_110
+  - first:
+      213: -4489202117834651534
+    second: EnemyPaperImpacts_111
+  - first:
+      213: -6830693130094583413
+    second: EnemyPaperImpacts_112
+  - first:
+      213: 8336528385587684769
+    second: EnemyPaperImpacts_113
+  - first:
+      213: -7339850927371647640
+    second: EnemyPaperImpacts_114
+  - first:
+      213: 7937505133954139035
+    second: EnemyPaperImpacts_115
+  - first:
+      213: 7402484644799965704
+    second: EnemyPaperImpacts_116
+  - first:
+      213: 2375697171842001143
+    second: EnemyPaperImpacts_117
+  - first:
+      213: 2851891076984847173
+    second: EnemyPaperImpacts_118
+  - first:
+      213: 7965786162388300887
+    second: EnemyPaperImpacts_119
+  - first:
+      213: -739098376623875500
+    second: EnemyPaperImpacts_120
+  - first:
+      213: 5713970524551084894
+    second: EnemyPaperImpacts_121
+  - first:
+      213: 7184836997339308444
+    second: EnemyPaperImpacts_122
+  - first:
+      213: 905580606215896732
+    second: EnemyPaperImpacts_123
+  - first:
+      213: -3867194238219470440
+    second: EnemyPaperImpacts_124
+  - first:
+      213: -705916420647524984
+    second: EnemyPaperImpacts_125
+  - first:
+      213: -2597666112509212634
+    second: EnemyPaperImpacts_126
+  - first:
+      213: 7337880456037808299
+    second: EnemyPaperImpacts_127
+  - first:
+      213: 342435740601233458
+    second: EnemyPaperImpacts_128
+  - first:
+      213: 9053835068738279601
+    second: EnemyPaperImpacts_129
+  - first:
+      213: 5192547817953604442
+    second: EnemyPaperImpacts_130
+  - first:
+      213: -3500118236608967554
+    second: EnemyPaperImpacts_131
+  - first:
+      213: 5925221562310465231
+    second: EnemyPaperImpacts_132
+  - first:
+      213: 5193571447983086883
+    second: EnemyPaperImpacts_133
+  - first:
+      213: -4006786875462890135
+    second: EnemyPaperImpacts_134
+  - first:
+      213: 1868832983117209761
+    second: EnemyPaperImpacts_135
+  - first:
+      213: 1610157464574133406
+    second: EnemyPaperImpacts_136
+  - first:
+      213: -2115399923418685718
+    second: EnemyPaperImpacts_137
+  - first:
+      213: 775788205345667357
+    second: EnemyPaperImpacts_138
+  - first:
+      213: -5388884943791704199
+    second: EnemyPaperImpacts_139
+  - first:
+      213: 821164253728716476
+    second: EnemyPaperImpacts_140
+  - first:
+      213: 7126815745867362087
+    second: EnemyPaperImpacts_141
+  - first:
+      213: 5331208613642036611
+    second: EnemyPaperImpacts_142
+  - first:
+      213: -4277811466711786576
+    second: EnemyPaperImpacts_143
+  - first:
+      213: -3962462701153371145
+    second: EnemyPaperImpacts_144
+  - first:
+      213: -3415924668316039762
+    second: EnemyPaperImpacts_145
+  - first:
+      213: 3655546642777290332
+    second: EnemyPaperImpacts_146
+  - first:
+      213: 2944875025479342447
+    second: EnemyPaperImpacts_147
+  - first:
+      213: 1787664144999082433
+    second: EnemyPaperImpacts_148
+  - first:
+      213: 7165123958888972194
+    second: EnemyPaperImpacts_149
+  - first:
+      213: -1978919152168496205
+    second: EnemyPaperImpacts_150
+  - first:
+      213: 2218923104647469672
+    second: EnemyPaperImpacts_151
+  - first:
+      213: -6951519702036120115
+    second: EnemyPaperImpacts_152
+  - first:
+      213: 7400118991611575229
+    second: EnemyPaperImpacts_153
+  - first:
+      213: 4370862499871204564
+    second: EnemyPaperImpacts_154
+  - first:
+      213: 6538891061944955818
+    second: EnemyPaperImpacts_155
+  - first:
+      213: -6527010701807848782
+    second: EnemyPaperImpacts_156
+  - first:
+      213: 3421813548038659527
+    second: EnemyPaperImpacts_157
+  - first:
+      213: -7622928623673918655
+    second: EnemyPaperImpacts_158
+  - first:
+      213: -7498561928703211839
+    second: EnemyPaperImpacts_159
+  - first:
+      213: 7720343647307477757
+    second: EnemyPaperImpacts_160
+  - first:
+      213: 196334193570069913
+    second: EnemyPaperImpacts_161
+  - first:
+      213: -2221337778892729130
+    second: EnemyPaperImpacts_162
+  - first:
+      213: -1162376696589585233
+    second: EnemyPaperImpacts_163
+  - first:
+      213: 2904402939446559333
+    second: EnemyPaperImpacts_164
+  - first:
+      213: 603442418789106585
+    second: EnemyPaperImpacts_165
+  - first:
+      213: 6427590248058988344
+    second: EnemyPaperImpacts_166
+  - first:
+      213: -2105088762026446860
+    second: EnemyPaperImpacts_167
+  - first:
+      213: -455317613987700742
+    second: EnemyPaperImpacts_168
+  - first:
+      213: 4007309211406982409
+    second: EnemyPaperImpacts_169
+  - first:
+      213: -3563906431698993686
+    second: EnemyPaperImpacts_170
+  - first:
+      213: 8384733652901208897
+    second: EnemyPaperImpacts_171
+  - first:
+      213: -5471312368418426743
+    second: EnemyPaperImpacts_172
+  - first:
+      213: 1418708117219186360
+    second: EnemyPaperImpacts_173
+  - first:
+      213: -3556466675472538257
+    second: EnemyPaperImpacts_174
+  - first:
+      213: -6255203168995810599
+    second: EnemyPaperImpacts_175
+  - first:
+      213: -3270713185437228513
+    second: EnemyPaperImpacts_176
+  - first:
+      213: 3729292883710130704
+    second: EnemyPaperImpacts_177
+  - first:
+      213: -6031469747653886109
+    second: EnemyPaperImpacts_178
+  - first:
+      213: -521005933863292831
+    second: EnemyPaperImpacts_179
+  - first:
+      213: 3906921677632646993
+    second: EnemyPaperImpacts_180
+  - first:
+      213: -1361706925522437591
+    second: EnemyPaperImpacts_181
+  - first:
+      213: -4070470028920135687
+    second: EnemyPaperImpacts_182
+  - first:
+      213: -426129670463539335
+    second: EnemyPaperImpacts_183
+  - first:
+      213: -4228025590536332678
+    second: EnemyPaperImpacts_184
+  - first:
+      213: -8448688288972646169
+    second: EnemyPaperImpacts_185
+  - first:
+      213: -8048278641137489837
+    second: EnemyPaperImpacts_186
+  - first:
+      213: -2277566670808859162
+    second: EnemyPaperImpacts_187
+  - first:
+      213: 3972265956847467528
+    second: EnemyPaperImpacts_188
+  - first:
+      213: 6734948046678736033
+    second: EnemyPaperImpacts_189
+  - first:
+      213: 4556255932290259227
+    second: EnemyPaperImpacts_190
+  - first:
+      213: 4533806796509593292
+    second: EnemyPaperImpacts_191
+  - first:
+      213: -3360039782899229545
+    second: EnemyPaperImpacts_192
+  - first:
+      213: -5913127352162385631
+    second: EnemyPaperImpacts_193
+  - first:
+      213: 8156609990203058332
+    second: EnemyPaperImpacts_194
+  - first:
+      213: 8266769504667226821
+    second: EnemyPaperImpacts_195
+  - first:
+      213: -2101065925471723845
+    second: EnemyPaperImpacts_196
+  - first:
+      213: 7959795442514667849
+    second: EnemyPaperImpacts_197
+  - first:
+      213: -5536971240386634183
+    second: EnemyPaperImpacts_198
+  - first:
+      213: 5730037068610106735
+    second: EnemyPaperImpacts_199
+  - first:
+      213: 8260723479575005163
+    second: EnemyPaperImpacts_200
+  - first:
+      213: -5402373802608548295
+    second: EnemyPaperImpacts_201
+  - first:
+      213: 2848473950352539671
+    second: EnemyPaperImpacts_202
+  - first:
+      213: 8053839500593105357
+    second: EnemyPaperImpacts_203
+  - first:
+      213: -4808855907189314290
+    second: EnemyPaperImpacts_204
+  - first:
+      213: -8499631616546628640
+    second: EnemyPaperImpacts_205
+  - first:
+      213: 5448574527266831502
+    second: EnemyPaperImpacts_206
+  - first:
+      213: 8526646529293416134
+    second: EnemyPaperImpacts_207
+  - first:
+      213: 1871221855619193919
+    second: EnemyPaperImpacts_208
+  - first:
+      213: 6468275086482987219
+    second: EnemyPaperImpacts_209
+  - first:
+      213: -4239227554245818226
+    second: EnemyPaperImpacts_210
+  - first:
+      213: 8906193603793428560
+    second: EnemyPaperImpacts_211
+  - first:
+      213: 7845182521219130394
+    second: EnemyPaperImpacts_212
+  - first:
+      213: 1296500022100903155
+    second: EnemyPaperImpacts_213
+  - first:
+      213: 3967409370496464018
+    second: EnemyPaperImpacts_214
+  - first:
+      213: -3609863321232564140
+    second: EnemyPaperImpacts_215
+  - first:
+      213: 3826600688598939050
+    second: EnemyPaperImpacts_216
+  - first:
+      213: 4282001533114135368
+    second: EnemyPaperImpacts_217
+  - first:
+      213: -7123210552688673841
+    second: EnemyPaperImpacts_218
+  - first:
+      213: -2188334495497210523
+    second: EnemyPaperImpacts_219
+  - first:
+      213: -5824855730333363809
+    second: EnemyPaperImpacts_220
+  - first:
+      213: -5619424434672860854
+    second: EnemyPaperImpacts_221
+  - first:
+      213: -245728456228032184
+    second: EnemyPaperImpacts_222
+  - first:
+      213: 1508572345623887680
+    second: EnemyPaperImpacts_223
+  - first:
+      213: 3948795682308737349
+    second: EnemyPaperImpacts_224
+  - first:
+      213: 8440131772243750212
+    second: EnemyPaperImpacts_225
+  - first:
+      213: 1433101732571616206
+    second: EnemyPaperImpacts_226
+  - first:
+      213: 5770352640150047763
+    second: EnemyPaperImpacts_227
+  - first:
+      213: 8259423824178437328
+    second: EnemyPaperImpacts_228
+  - first:
+      213: 3833554252423950427
+    second: EnemyPaperImpacts_229
+  - first:
+      213: 3485611375525165746
+    second: EnemyPaperImpacts_230
+  - first:
+      213: -7056735384819309288
+    second: EnemyPaperImpacts_231
+  - first:
+      213: 5365190262999356223
+    second: EnemyPaperImpacts_232
+  - first:
+      213: 4966332263152872736
+    second: EnemyPaperImpacts_233
+  - first:
+      213: -5171929116240096711
+    second: EnemyPaperImpacts_234
+  - first:
+      213: -2073048338773163069
+    second: EnemyPaperImpacts_235
+  - first:
+      213: -8216663276400502249
+    second: EnemyPaperImpacts_236
+  - first:
+      213: -6143048149697458822
+    second: EnemyPaperImpacts_237
+  - first:
+      213: 2535409752497879527
+    second: EnemyPaperImpacts_238
+  - first:
+      213: -7953364864332353132
+    second: EnemyPaperImpacts_239
+  - first:
+      213: -3610905637869288908
+    second: EnemyPaperImpacts_240
+  - first:
+      213: 1549992210296906518
+    second: EnemyPaperImpacts_241
+  - first:
+      213: -4753204906721470537
+    second: EnemyPaperImpacts_242
+  - first:
+      213: -5493924632246943499
+    second: EnemyPaperImpacts_243
+  - first:
+      213: -1860826202838994514
+    second: EnemyPaperImpacts_244
+  - first:
+      213: 1842382856056707827
+    second: EnemyPaperImpacts_245
+  - first:
+      213: -1231131451835681845
+    second: EnemyPaperImpacts_246
+  - first:
+      213: 2924591608691293787
+    second: EnemyPaperImpacts_247
+  - first:
+      213: 7861911452817897595
+    second: EnemyPaperImpacts_248
+  - first:
+      213: 4779715924301912352
+    second: EnemyPaperImpacts_249
+  - first:
+      213: 9185267965592700309
+    second: EnemyPaperImpacts_250
+  - first:
+      213: -8650413972740189032
+    second: EnemyPaperImpacts_251
+  - first:
+      213: 3397606511011366049
+    second: EnemyPaperImpacts_252
+  - first:
+      213: -8937911907646088280
+    second: EnemyPaperImpacts_253
+  - first:
+      213: -5836101617927789324
+    second: EnemyPaperImpacts_254
+  - first:
+      213: 7858460167099710835
+    second: EnemyPaperImpacts_255
+  - first:
+      213: 7738996918286481695
+    second: EnemyPaperImpacts_256
+  - first:
+      213: -6308131868505877140
+    second: EnemyPaperImpacts_257
+  - first:
+      213: 8029360489173348658
+    second: EnemyPaperImpacts_258
+  - first:
+      213: 4089105602225245587
+    second: EnemyPaperImpacts_259
+  - first:
+      213: -3512401105983308110
+    second: EnemyPaperImpacts_260
+  - first:
+      213: 5521344242177618476
+    second: EnemyPaperImpacts_261
+  - first:
+      213: -2176444201203419544
+    second: EnemyPaperImpacts_262
+  - first:
+      213: -2887886500826914784
+    second: EnemyPaperImpacts_263
+  - first:
+      213: 8906878506495626109
+    second: EnemyPaperImpacts_264
+  - first:
+      213: -5818799549660313206
+    second: EnemyPaperImpacts_265
+  - first:
+      213: -7550324622391857617
+    second: EnemyPaperImpacts_266
+  - first:
+      213: 3176608408812139532
+    second: EnemyPaperImpacts_267
+  - first:
+      213: -1970157254637310031
+    second: EnemyPaperImpacts_268
+  - first:
+      213: 9130146219298006036
+    second: EnemyPaperImpacts_269
+  - first:
+      213: 4944333364981341631
+    second: EnemyPaperImpacts_270
+  - first:
+      213: 8360317944901714795
+    second: EnemyPaperImpacts_271
+  - first:
+      213: -6279920204917464803
+    second: EnemyPaperImpacts_272
+  - first:
+      213: -4395441548207380810
+    second: EnemyPaperImpacts_273
+  - first:
+      213: -7550197979793430627
+    second: EnemyPaperImpacts_274
+  - first:
+      213: 8873555065006077764
+    second: EnemyPaperImpacts_275
+  - first:
+      213: -7556901009732807184
+    second: EnemyPaperImpacts_276
+  - first:
+      213: 4890373057687799891
+    second: EnemyPaperImpacts_277
+  - first:
+      213: -5681922177077720043
+    second: EnemyPaperImpacts_278
+  - first:
+      213: -3785848245560710401
+    second: EnemyPaperImpacts_279
+  - first:
+      213: -6658982025746138085
+    second: EnemyPaperImpacts_280
+  - first:
+      213: 630126216015245586
+    second: EnemyPaperImpacts_281
+  - first:
+      213: -8940367437219479570
+    second: EnemyPaperImpacts_282
+  - first:
+      213: -8574094351823053575
+    second: EnemyPaperImpacts_283
+  - first:
+      213: -7743398190252987192
+    second: EnemyPaperImpacts_284
+  - first:
+      213: 7729271234157908552
+    second: EnemyPaperImpacts_285
+  - first:
+      213: -8950914025808527374
+    second: EnemyPaperImpacts_286
+  - first:
+      213: -6502118523003423445
+    second: EnemyPaperImpacts_287
+  - first:
+      213: -1674594053447819345
+    second: EnemyPaperImpacts_288
+  - first:
+      213: 8431952966616573798
+    second: EnemyPaperImpacts_289
+  - first:
+      213: -9151634160171639840
+    second: EnemyPaperImpacts_290
+  - first:
+      213: -1127308058852915795
+    second: EnemyPaperImpacts_291
+  - first:
+      213: -976657272439832727
+    second: EnemyPaperImpacts_292
+  - first:
+      213: 2522673418088365888
+    second: EnemyPaperImpacts_293
+  - first:
+      213: 169110023247096648
+    second: EnemyPaperImpacts_294
+  - first:
+      213: 8525504076219010025
+    second: EnemyPaperImpacts_295
+  - first:
+      213: 3777123859038856550
+    second: EnemyPaperImpacts_296
+  - first:
+      213: 4913487736287393493
+    second: EnemyPaperImpacts_297
+  - first:
+      213: 1649616508085352093
+    second: EnemyPaperImpacts_298
+  - first:
+      213: -2263097185159047978
+    second: EnemyPaperImpacts_299
+  - first:
+      213: -3785212517529042674
+    second: EnemyPaperImpacts_300
+  - first:
+      213: 7860820804905376332
+    second: EnemyPaperImpacts_301
+  - first:
+      213: 1730616060739286201
+    second: EnemyPaperImpacts_302
+  - first:
+      213: -2313138019733130885
+    second: EnemyPaperImpacts_303
+  - first:
+      213: 41761648424146137
+    second: EnemyPaperImpacts_304
+  - first:
+      213: -4635049420096265700
+    second: EnemyPaperImpacts_305
+  - first:
+      213: 6689987505372564932
+    second: EnemyPaperImpacts_306
+  - first:
+      213: -2820138485506056912
+    second: EnemyPaperImpacts_307
+  - first:
+      213: -2122328717472301087
+    second: EnemyPaperImpacts_308
+  - first:
+      213: -6256984331836632646
+    second: EnemyPaperImpacts_309
+  - first:
+      213: -2316928988217209240
+    second: EnemyPaperImpacts_310
+  - first:
+      213: -3652471137039183412
+    second: EnemyPaperImpacts_311
+  - first:
+      213: 3298201324897427494
+    second: EnemyPaperImpacts_312
+  - first:
+      213: 7157578533407857459
+    second: EnemyPaperImpacts_313
+  - first:
+      213: 5899358086469935244
+    second: EnemyPaperImpacts_314
+  - first:
+      213: 460370991329671670
+    second: EnemyPaperImpacts_315
+  - first:
+      213: 7845075630150948352
+    second: EnemyPaperImpacts_316
+  - first:
+      213: 7682193732574053060
+    second: EnemyPaperImpacts_317
+  - first:
+      213: -2541724950430101574
+    second: EnemyPaperImpacts_318
+  - first:
+      213: -6200691510490701117
+    second: EnemyPaperImpacts_319
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 96
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 00_Shot
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1792
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65567509dce29464180935ceb092662a
+      internalID: 19889397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Shot
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1792
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b11e9d595e7244f42bd4040f21017480
+      internalID: 2107331154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Shot
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1792
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 592683444b2698740b7cbab98738085d
+      internalID: -1737496091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Shot
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1792
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4afa1ea837086e14091a73eacea54791
+      internalID: 1033309827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Shot
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1568
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86ee7dc5e32d34f4d8b33632ac988413
+      internalID: 555198365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Shot
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1568
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5be70bd3a2309124f974f6c3858e54ca
+      internalID: 1555347352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Shot
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1568
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7b1a7cb5e3e70143a5e8cc0c180e553
+      internalID: -1792822145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Shot
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1568
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7ef63df4950dfa4ebe06d49f73a5066
+      internalID: -289931074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_Shot
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5f94fc715c045646a5529abf914820e
+      internalID: -1645554222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_Shot
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1344
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 721bae55e0dd5324098ce13e03dba8af
+      internalID: -1123396387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 10_Shot
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1344
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e20f576a6fac8d046b83c9a179be7c9a
+      internalID: -1572825591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Shot
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1344
+        width: 224
+        height: 224
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9d940e795864ce44aecd03559e57da8
+      internalID: 811941022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 12_Stomp
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1168
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a626316af09a8d429130e9b3effe7be
+      internalID: 2135215203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 13_Stomp
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1168
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd754c6745e6dd14f8d3b8d96001f23b
+      internalID: 2128034888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 14_Stomp
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1168
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e69f318bc8a4f447bb9b779e5765c6d
+      internalID: -1508284667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 15_Stomp
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1168
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 135e222b3bddfc9459ce8249c84ae4e3
+      internalID: 1994783243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 16_Stomp
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5d7862216980194ab71ada68c3938b2
+      internalID: 411072773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 17_Stomp
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 992
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06d2f1abb34d17f4f8c886914fee487a
+      internalID: -123837916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 18_Stomp
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 992
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bfad3e0e939e414fb5e70ba1aad8e3d
+      internalID: -785164551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 19_Stomp
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 992
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52aba49acbca4be44b890a3768216dfe
+      internalID: 1973304239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20_Stomp
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 816
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b424f0924ba45eb4fb77837e6d6733a0
+      internalID: 1255197270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 21_Stomp
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 816
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceb10ae530f3b3c48a180b67c88e92ec
+      internalID: -1275579885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 22_Stomp
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 816
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b3f7842721d7264590cad989f44444b
+      internalID: 1059362082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 23_Stomp
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 816
+        width: 384
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.26136363}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81fb1765d16c7324c8de512577c14562
+      internalID: -526580226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 24_Inky
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bd7d095a64667a4487da0ea8db89a86
+      internalID: 1130719948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 25_Inky
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 544
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7426217f813ec342810f958a374e687
+      internalID: 119234075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 26_Inky
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 544
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a20f79a4a71bd7c479c4cdf36b0a1a37
+      internalID: 1656620565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 27_Inky
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 544
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90a40ed219d4c4448a8bb6b0868d2b2f
+      internalID: -1704454940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 28_Inky
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39b5e2c31326ee141802d3a80ed54c22
+      internalID: -881546973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 29_Inky
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 272
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9da24129bb793a74d841577b343873e7
+      internalID: 26384748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 30_Inky
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 272
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bf708218a60b3e45980dd6f8fcafa3e
+      internalID: -948880408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 31_Inky
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 272
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 010d3be650000014280dfc074bc98d67
+      internalID: 2078145923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 32_Inky
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 137704a847932bb4c9a34f07b1c2bb19
+      internalID: 209649230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 33_Inky
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a242628290a8ef4c98b3cd3f8655d40
+      internalID: 1374825465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 34_Inky
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb99c3a3c47b0e94d91f15ddfd0d9221
+      internalID: 944007654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 35_Inky
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 0
+        width: 336
+        height: 272
+      alignment: 9
+      pivot: {x: 0.39880952, y: 0.38235295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 869fbde988d340c42850d06cd33407fa
+      internalID: 503000167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3c649d6f16a821a47abf6cb1863e8045
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      00_Shot: 19889397
+      01_Shot: 2107331154
+      02_Shot: -1737496091
+      03_Shot: 1033309827
+      04_Shot: 555198365
+      05_Shot: 1555347352
+      06_Shot: -1792822145
+      07_Shot: -289931074
+      08_Shot: -1645554222
+      09_Shot: -1123396387
+      10_Shot: -1572825591
+      11_Shot: 811941022
+      12_Stomp: 2135215203
+      13_Stomp: 2128034888
+      14_Stomp: -1508284667
+      15_Stomp: 1994783243
+      16_Stomp: 411072773
+      17_Stomp: -123837916
+      18_Stomp: -785164551
+      19_Stomp: 1973304239
+      20_Stomp: 1255197270
+      21_Stomp: -1275579885
+      22_Stomp: 1059362082
+      23_Stomp: -526580226
+      24_Inky: 1130719948
+      25_Inky: 119234075
+      26_Inky: 1656620565
+      27_Inky: -1704454940
+      28_Inky: -881546973
+      29_Inky: 26384748
+      30_Inky: -948880408
+      31_Inky: 2078145923
+      32_Inky: 209649230
+      33_Inky: 1374825465
+      34_Inky: 944007654
+      35_Inky: 503000167
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -49,7 +49,15 @@ public class EnemyStomp : MonoBehaviour
             float playerFeet = other.bounds.min.y;
             float enemyTop = _bodyCollider.bounds.max.y;
 
-            if (playerFeet < enemyTop - 0.15f) return;
+            float depth = enemyTop - playerFeet;
+            if (depth > 0f && (_bodyCollider.excludeLayers.value & (1 << other.gameObject.layer)) != 0)
+            {
+                // A pass-through shell has no solid contact to stop a fast fall at its top.
+                // Only correct a crossing from above during this physics step.
+                if (depth > -playerRb.linearVelocityY * Time.fixedDeltaTime) return;
+                playerRb.position += Vector2.up * depth;
+            }
+            else if (depth > 0.15f) return;
         }
 
         Bounce(player);
@@ -76,7 +84,10 @@ public class EnemyStomp : MonoBehaviour
             health.Defense.DefendStomp(player);
             return true;
         }
+        // TryDefeat disables the collider immediately and also handles shot defeats.
+        Bounds body = _bodyCollider ? _bodyCollider.bounds : new Bounds(transform.position, Vector3.zero);
         if (!TryDefeat()) return false;
+        EnemyImpact2D.Stomp(new Vector2(body.center.x, body.min.y + .13f));
         player.BounceFromStomp();
         return true;
     }

@@ -1,0 +1,610 @@
+fileFormatVersion: 2
+guid: ed390f96f2cb87643b93e7092442fa65
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2707725295784357199
+    second: Luna_RunCels_0
+  - first:
+      213: 5914951606377854863
+    second: Luna_RunCels_1
+  - first:
+      213: 947000152257911250
+    second: Luna_RunCels_2
+  - first:
+      213: 3442187338257731637
+    second: Luna_RunCels_3
+  - first:
+      213: -6238590597536246522
+    second: Luna_RunCels_4
+  - first:
+      213: -314129981206294056
+    second: Luna_RunCels_5
+  - first:
+      213: -558342924119473383
+    second: Luna_RunCels_6
+  - first:
+      213: -9176363253409190237
+    second: Luna_RunCels_7
+  - first:
+      213: -1004738746396653596
+    second: Luna_RunCels_8
+  - first:
+      213: 6405074938022632598
+    second: Luna_RunCels_9
+  - first:
+      213: 6336599061676245218
+    second: Luna_RunCels_10
+  - first:
+      213: 8907010895679168318
+    second: Luna_RunCels_11
+  - first:
+      213: 3704261826153561624
+    second: Luna_RunCels_12
+  - first:
+      213: 3367350922576997228
+    second: Luna_RunCels_13
+  - first:
+      213: -3276415202539929977
+    second: Luna_RunCels_14
+  - first:
+      213: 6943788969071222843
+    second: Luna_RunCels_15
+  - first:
+      213: 6545226271399538267
+    second: Luna_RunCels_16
+  - first:
+      213: 3490569032433301776
+    second: Luna_RunCels_17
+  - first:
+      213: -1418436769461214687
+    second: Luna_RunCels_18
+  - first:
+      213: -3183954140778264768
+    second: Luna_RunCels_19
+  - first:
+      213: 4525386030759267866
+    second: Luna_RunCels_20
+  - first:
+      213: 8876128588054990903
+    second: Luna_RunCels_21
+  - first:
+      213: -2881119920947397716
+    second: Luna_RunCels_22
+  - first:
+      213: 6168647888669725691
+    second: Luna_RunCels_23
+  - first:
+      213: -2475123978842714679
+    second: Luna_RunCels_24
+  - first:
+      213: 7103977385604278907
+    second: Luna_RunCels_25
+  - first:
+      213: -3508138855115745413
+    second: Luna_RunCels_26
+  - first:
+      213: 3421336420271090421
+    second: Luna_RunCels_27
+  - first:
+      213: -4441147871301797203
+    second: Luna_RunCels_28
+  - first:
+      213: -7720179021099782076
+    second: Luna_RunCels_29
+  - first:
+      213: 1803290561409760399
+    second: Luna_RunCels_30
+  - first:
+      213: 8645107145007801394
+    second: Luna_RunCels_31
+  - first:
+      213: 8399002901196499092
+    second: Luna_RunCels_32
+  - first:
+      213: 2060140359305355391
+    second: Luna_RunCels_33
+  - first:
+      213: -7695365428942581252
+    second: Luna_RunCels_34
+  - first:
+      213: 7594537386111137939
+    second: Luna_RunCels_35
+  - first:
+      213: 8083195875007387090
+    second: Luna_RunCels_36
+  - first:
+      213: -6482288429929929578
+    second: Luna_RunCels_37
+  - first:
+      213: 3939469242891734563
+    second: Luna_RunCels_38
+  - first:
+      213: -1180913631037612719
+    second: Luna_RunCels_39
+  - first:
+      213: -4555419559324692714
+    second: Luna_RunCels_40
+  - first:
+      213: -8589361950413847542
+    second: Luna_RunCels_41
+  - first:
+      213: -8665900307775168963
+    second: Luna_RunCels_42
+  - first:
+      213: 5342529217997058102
+    second: Luna_RunCels_43
+  - first:
+      213: 7774255619776680804
+    second: Luna_RunCels_44
+  - first:
+      213: 3882747205872159204
+    second: Luna_RunCels_45
+  - first:
+      213: -1818411705939831073
+    second: Luna_RunCels_46
+  - first:
+      213: 621140128858018655
+    second: Luna_RunCels_47
+  - first:
+      213: 7120810136128696485
+    second: Luna_RunCels_48
+  - first:
+      213: -7020867671884619432
+    second: Luna_RunCels_49
+  - first:
+      213: 169362336198672816
+    second: Luna_RunCels_50
+  - first:
+      213: 7676185068090725490
+    second: Luna_RunCels_51
+  - first:
+      213: -4979481923588886365
+    second: Luna_RunCels_52
+  - first:
+      213: 5643380402330540488
+    second: Luna_RunCels_53
+  - first:
+      213: 969431243783431879
+    second: Luna_RunCels_54
+  - first:
+      213: -7384181647023538338
+    second: Luna_RunCels_55
+  - first:
+      213: 5952901808595714152
+    second: Luna_RunCels_56
+  - first:
+      213: -4177467955164270953
+    second: Luna_RunCels_57
+  - first:
+      213: 61411480804330501
+    second: Luna_RunCels_58
+  - first:
+      213: 2264188210367283378
+    second: Luna_RunCels_59
+  - first:
+      213: 73053376215495668
+    second: Luna_RunCels_60
+  - first:
+      213: -7388207783789955481
+    second: Luna_RunCels_61
+  - first:
+      213: -2808036486152889594
+    second: Luna_RunCels_62
+  - first:
+      213: 3608195142778839120
+    second: Luna_RunCels_63
+  - first:
+      213: 3174311068366904821
+    second: Luna_RunCels_64
+  - first:
+      213: -3677619631112695400
+    second: Luna_RunCels_65
+  - first:
+      213: 7229367483281247359
+    second: Luna_RunCels_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 204
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: run-loop-cel_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6ef3738d49049d40bb100df1fdfeb9e
+      internalID: -375352814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run-loop-cel_01
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 704
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00fd8f5039f41294aaaff9752d9258fb
+      internalID: 1372514539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run-loop-cel_02
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 704
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5900699f81ac379478bdcf37fbbc850b
+      internalID: 767955573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run-loop-cel_03
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 704
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed0e9f1ac236bc743af499dc055e312a
+      internalID: -976936419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run-loop-cel_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d80dd4c731e254458f71bce32709c27
+      internalID: 1923641839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run-loop-cel_05
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 352
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 984e1513f960f7f42a437b49ef066d50
+      internalID: 1717987262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run-loop-cel_06
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 352
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e29294d7bc3b6b4459055c9ec266e5ae
+      internalID: 43621840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run-loop-cel_07
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 352
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbab5dd4b3fd3e94a96b49b9af8140e2
+      internalID: 759918256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run-loop-cel_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f79d9cb471f9df41b81b963ea775433
+      internalID: -273703751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run-loop-cel_09
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f709f7fc1cd62ac4aae6ea2159ceef8e
+      internalID: 732885301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run-loop-cel_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4a103baa0d1e1f40a7668527620607d
+      internalID: 1412508700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run-loop-cel_11
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 320
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93b3f52923104449bd771603d9872bb
+      internalID: 2121669574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6a717decd6cc32a45befcbd4e127fba8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      run-loop-cel_00: -375352814
+      run-loop-cel_01: 1372514539
+      run-loop-cel_02: 767955573
+      run-loop-cel_03: -976936419
+      run-loop-cel_04: 1923641839
+      run-loop-cel_05: 1717987262
+      run-loop-cel_06: 43621840
+      run-loop-cel_07: 759918256
+      run-loop-cel_08: -273703751
+      run-loop-cel_09: 732885301
+      run-loop-cel_10: 1412508700
+      run-loop-cel_11: 2121669574
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

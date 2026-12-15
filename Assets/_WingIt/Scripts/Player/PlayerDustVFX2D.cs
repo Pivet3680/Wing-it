@@ -31,10 +31,21 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
     [SerializeField, Range(0f, 1f)] private float _maxLandingStrength = 1f;
     [SerializeField] private Sprite[] _landingFrames;
 
+    // StompBoost.anim drives the pulse at the original contact, even on a late input.
+    [SerializeField, HideInInspector] private Sprite _stompFrame;
+    private SpriteRenderer _stompBurst;
+
+    // Hit.anim supplies the spark frames. Keep the burst at contact as Luna recoils.
+    [SerializeField, HideInInspector] private Sprite _hitFrame;
+    private SpriteRenderer _hitBurst;
+    private bool _hitOnGround;
+
     private static readonly int RunLoop = Animator.StringToHash("Base Layer.RunLoop");
     private static readonly int IsRunning = Animator.StringToHash("isRunning");
-    // 현재 루나 달리기 클립의 발구름 프레임을 정규화한 위치입니다.
-    private static readonly float[] LoopFootfalls = { 6f / 15, 12f / 15 };
+    private static readonly int RunShot = Animator.StringToHash("RunShot");
+    // Push-off occurs half a cycle apart, inside poses 11 and 23 of the 25-pose run.
+    private static readonly float[] LoopFootfalls = { 0.43f, 0.93f };
+    private static readonly float[] RunShotFootfalls = { 6f / 15, 12f / 15 };
     private const float MinimumAirTime = 0.085f;
     private const float MinimumFall = 0.16f;
     private const float MinimumRunSpeed = 0.65f;
@@ -45,6 +56,7 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
         public bool Landing;
         public Vector3 Origin;
         public float Age;
+        public float Duration;
         public float Scale;
         public float Drift;
     }
@@ -105,6 +117,7 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
 
         if (!supported)
         {
+            _hitOnGround = false;
             _airTime += step;
             _highestY = Mathf.Max(_highestY, position.y);
         }
@@ -167,6 +180,16 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
 
     private void LateUpdate()
     {
+        if (_hitBurst != null)
+        {
+            _hitBurst.sprite = _hitFrame;
+            _hitBurst.enabled = _hitFrame != null && _animator.isActiveAndEnabled;
+        }
+        if (_stompBurst != null)
+        {
+            _stompBurst.sprite = _stompFrame;
+            _stompBurst.enabled = _stompFrame != null && _animator.isActiveAndEnabled;
+        }
         UpdatePuffs();
         if (Time.timeScale == 0f)
             return;
@@ -190,7 +213,8 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
             !_animator.GetBool(IsRunning) || Time.time < _nextRunTime)
             return;
 
-        foreach (float footfall in LoopFootfalls)
+        var footfalls = _animator.GetFloat(RunShot) > 0f ? RunShotFootfalls : LoopFootfalls;
+        foreach (float footfall in footfalls)
         {
             if (Mathf.Floor(phase - footfall) <= Mathf.Floor(previous - footfall))
                 continue;
@@ -206,8 +230,36 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
 
     internal void EmitStompBoost(Vector2 contact)
     {
-        if (isActiveAndEnabled && _landingDustEnabled)
-            EmitLanding(new Vector3(contact.x, contact.y, transform.position.z), _fullIntensityLandingSpeed);
+        if (!isActiveAndEnabled) return;
+        if (_stompBurst == null)
+            _stompBurst = CreateRenderer("Stomp Pulse");
+
+        _stompBurst.transform.position = new Vector3(contact.x, contact.y, transform.position.z);
+    }
+
+    internal void BeginHit(bool fromLeft)
+    {
+        if (!isActiveAndEnabled) return;
+        _hitOnGround = _supported;
+        if (_hitBurst == null)
+        {
+            _hitBurst = CreateRenderer("Hit Spark");
+            _hitBurst.sortingOrder = _playerArt.sortingOrder + 1;
+        }
+
+        _hitBurst.flipX = fromLeft;
+        _hitBurst.transform.position = transform.position + new Vector3(fromLeft ? -.48f : .48f, -.23f);
+    }
+
+    // Animation event at the hand plant. Real falls already emit their own landing dust.
+    private void OnHitLanding()
+    {
+        if (!_hitOnGround || !_supported || !_landingDustEnabled || !isActiveAndEnabled) return;
+        _hitOnGround = false;
+        Vector3 center = new Vector3(_body.position.x, _groundY, transform.position.z) + (Vector3)_landingOffset;
+        for (int side = -1; side <= 1; side += 2)
+            Emit(center + Vector3.right * (.35f * side), side, _landingHeight * .65f,
+                _landingSpreadSpeed, true, .26f);
     }
 
     private void EmitLanding(float impactSpeed)
@@ -226,7 +278,7 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
         Emit(center + Vector3.right * 0.095f, 1, height, speed, true);
     }
 
-    private void Emit(Vector3 origin, int direction, float height, float speed, bool landing)
+    private void Emit(Vector3 origin, int direction, float height, float speed, bool landing, float duration = 0f)
     {
         Sprite[] frames = landing ? _landingFrames : _runFrames;
         if (frames == null || frames.Length == 0 || frames[0] == null)
@@ -239,12 +291,13 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
                 continue;
 
             if (puff.Renderer == null)
-                puff.Renderer = CreateRenderer(i);
+                puff.Renderer = CreateRenderer($"Dust {i + 1}");
 
             puff.Renderer.flipX = direction < 0;
             puff.Landing = landing;
             puff.Origin = origin;
             puff.Age = 0f;
+            puff.Duration = duration > 0f ? duration : (landing ? _landingDuration : _runDuration);
             puff.Scale = height * _referenceHeight / frames[0].bounds.size.y;
             puff.Drift = direction * speed;
             DrawPuff(ref puff, 0f);
@@ -253,7 +306,7 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
         }
     }
 
-    private SpriteRenderer CreateRenderer(int index)
+    private SpriteRenderer CreateRenderer(string effectName)
     {
         if (_worldRoot == null)
         {
@@ -262,7 +315,7 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
                 SceneManager.MoveGameObjectToScene(_worldRoot, gameObject.scene);
         }
 
-        GameObject instance = new($"Dust {index + 1}");
+        GameObject instance = new(effectName);
         instance.transform.SetParent(_worldRoot.transform, false);
         instance.layer = gameObject.layer;
         SpriteRenderer renderer = instance.AddComponent<SpriteRenderer>();
@@ -281,8 +334,7 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
                 continue;
 
             puff.Age += Time.deltaTime;
-            float duration = puff.Landing ? _landingDuration : _runDuration;
-            float age = puff.Age / Mathf.Max(0.01f, duration);
+            float age = puff.Age / Mathf.Max(0.01f, puff.Duration);
             if (age >= 1f || (puff.Landing ? !_landingDustEnabled : !_runDustEnabled))
                 puff.Renderer.enabled = false;
             else
@@ -294,12 +346,11 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
     {
         Sprite[] frames = puff.Landing ? _landingFrames : _runFrames;
         Color color = puff.Landing ? _landingColor : _runColor;
-        float duration = puff.Landing ? _landingDuration : _runDuration;
         color.a *= 1f - Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(0.37f, 1f, age));
         Sprite sprite = frames[Mathf.Min((int)(age * frames.Length), frames.Length - 1)];
         Transform item = puff.Renderer.transform;
         float spread = 1f - (1f - age) * (1f - age);
-        item.position = puff.Origin + Vector3.right * (puff.Drift * duration * spread * 0.7f);
+        item.position = puff.Origin + Vector3.right * (puff.Drift * puff.Duration * spread * 0.7f);
         item.localScale = Vector3.one * puff.Scale;
         puff.Renderer.sprite = sprite;
         puff.Renderer.color = color;
@@ -308,6 +359,13 @@ public sealed class PlayerDustVFX2D : MonoBehaviour
     // 리스폰 및 명시적인 순간이동 후에는 첫 접지를 기준점으로 다시 잡습니다.
     public void ResetAfterWarp()
     {
+        _hitOnGround = false;
+        _stompFrame = null;
+        if (_stompBurst != null)
+            _stompBurst.enabled = false;
+        _hitFrame = null;
+        if (_hitBurst != null)
+            _hitBurst.enabled = false;
         _hasSample = false;
         _supported = false;
         _ignoreUntilGrounded = true;

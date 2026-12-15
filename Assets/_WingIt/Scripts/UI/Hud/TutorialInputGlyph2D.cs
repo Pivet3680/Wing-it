@@ -6,7 +6,7 @@ using UnityEngine.UI;
 [AddComponentMenu("")]
 public sealed class TutorialInputGlyph2D : MaskableGraphic
 {
-    internal enum Prompt { Move, Jump, Dash, Fire, Stomp, Panel, Block, Launch }
+    internal enum Prompt { Move, Jump, Dash, Fire, Stomp, Panel, Block, Launch, Arrow }
 
     private static readonly Color32 Ink = new(61, 43, 68, 255);
     private static readonly Color32 Paper = new(255, 244, 213, 255);
@@ -16,6 +16,16 @@ public sealed class TutorialInputGlyph2D : MaskableGraphic
     private Prompt _prompt;
     private float _started;
     private int _frame = -1;
+    private bool _pulsing = true;
+
+    internal void SetPulsing(bool pulsing)
+    {
+        if (_pulsing == pulsing) return;
+        _pulsing = pulsing;
+        _started = Time.time;
+        _frame = 0;
+        SetVerticesDirty();
+    }
 
     internal void Configure(Prompt prompt)
     {
@@ -33,7 +43,7 @@ public sealed class TutorialInputGlyph2D : MaskableGraphic
 
     private void Update()
     {
-        if (_prompt == Prompt.Panel)
+        if (_prompt is Prompt.Panel or Prompt.Arrow || !_pulsing)
             return;
 
         // Two deliberate presses per 1.5 s, with a quiet interval between them.
@@ -47,7 +57,7 @@ public sealed class TutorialInputGlyph2D : MaskableGraphic
 
     private float Pulse(int start, int end)
     {
-        if (_frame < start || _frame >= end)
+        if (!_pulsing || _frame < start || _frame >= end)
             return 0f;
 
         return Mathf.Sin(Mathf.PI * (_frame - start + 1) / (end - start + 1));
@@ -68,6 +78,11 @@ public sealed class TutorialInputGlyph2D : MaskableGraphic
                 break;
             case Prompt.Launch:
                 Key(mesh, 0f, 106f, Pulse(0, 8));
+                break;
+            case Prompt.Arrow:
+                Stroke(mesh, new(-15f, 0f), new(15f, 0f), 4f, Ink);
+                Stroke(mesh, new(5f, 10f), new(15f, 0f), 4f, Ink);
+                Stroke(mesh, new(5f, -10f), new(15f, 0f), 4f, Ink);
                 break;
             case Prompt.Dash:
                 Key(mesh, -66f, 45f, Pulse(0, 5));

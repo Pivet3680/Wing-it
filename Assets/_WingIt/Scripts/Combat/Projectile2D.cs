@@ -67,7 +67,11 @@ public class Projectile2D : MonoBehaviour
             {
                 _hasHit = true;
 
+                var point = other.ClosestPoint(_rigidbody.position);
+                int health = enemy.CurrentHealth;
                 enemy.TakeDamage(_damage, _rigidbody.position);
+                if (enemy.CurrentHealth < health)
+                    EnemyImpact2D.Shot(point, _rigidbody.linearVelocity);
 
                 Destroy(gameObject);
                 return;

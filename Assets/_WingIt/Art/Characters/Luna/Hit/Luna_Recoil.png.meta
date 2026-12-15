@@ -1,0 +1,370 @@
+fileFormatVersion: 2
+guid: ec3ef92d3de2be64a832f2902b66c41a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -151182921220528915
+    second: Luna_Recoil_0
+  - first:
+      213: 88384844290389136
+    second: Luna_Recoil_1
+  - first:
+      213: 680677751040117913
+    second: Luna_Recoil_2
+  - first:
+      213: -1465057849383941998
+    second: Luna_Recoil_3
+  - first:
+      213: -5122565748216149309
+    second: Luna_Recoil_4
+  - first:
+      213: 4769451641797723436
+    second: Luna_Recoil_5
+  - first:
+      213: 8216795764682284473
+    second: Luna_Recoil_6
+  - first:
+      213: 2453950067720985103
+    second: Luna_Recoil_7
+  - first:
+      213: 3405526862036249789
+    second: Luna_Recoil_8
+  - first:
+      213: 1990711008490164075
+    second: Luna_Recoil_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 211
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flinch
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 320
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5016026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4da54d62e822c448adf62f467389365
+      internalID: 1068424734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lift_A
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 624
+        width: 320
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45673078}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39fb6c8313086f9489c461d1f95dd20a
+      internalID: 45724673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lift_B
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 624
+        width: 320
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3573718}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b004d7ab4f60b4943baef57d702f62b5
+      internalID: 753752347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recoil_A
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 320
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.28685898}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68da4344409507d4a947864cc9d62cab
+      internalID: 93549924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recoil_B
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 312
+        width: 320
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25160256}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02d40de2d277a0d4882f0bafedc91d5f
+      internalID: 1923583219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brace_A
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 312
+        width: 320
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35096154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37864e6005ca3c24199fe76c7f0b8946
+      internalID: 472055605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brace_B
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4471154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ed278b7917515d4eaf741f97e4576ac
+      internalID: -616795578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Land
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 320
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5016026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b510ee74ab6d58a47881e7bf13e90b12
+      internalID: 2048924447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Recover
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 320
+        height: 312
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5016026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcf6f5eeaa4074e4f96d3198105edff8
+      internalID: 638258727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9a3c17763292d2c4e8c6cc53dd02bdb0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Brace_A: 472055605
+      Brace_B: -616795578
+      Flinch: 1068424734
+      Land: 2048924447
+      Lift_A: 45724673
+      Lift_B: 753752347
+      Recoil_A: 93549924
+      Recoil_B: 1923583219
+      Recover: 638258727
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

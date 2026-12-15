@@ -54,6 +54,8 @@ public class PetTransform2D : MonoBehaviour
     private BoxCollider2D _blockVisualCollider;
     private PetLauncher2D _launcher;
     private Camera _mainCamera;
+    private SpriteRenderer _blockRenderer;
+    private readonly Plane[] _cameraPlanes = new Plane[6];
     private bool _isBlock;
     private int _groundLayer;
     public bool IsBlock => _isBlock;
@@ -66,6 +68,7 @@ public class PetTransform2D : MonoBehaviour
         _rb = GetComponent<Rigidbody2D>();
         _collider = GetComponent<BoxCollider2D>();
         _blockVisualCollider = _blockVisual.GetComponent<BoxCollider2D>();
+        _blockRenderer = _blockVisual.GetComponent<SpriteRenderer>();
         BlockAnimator = _blockVisual.GetComponent<Animator>();
         _launcher = GetComponent<PetLauncher2D>();
         _mainCamera = Camera.main;
@@ -114,6 +117,24 @@ public class PetTransform2D : MonoBehaviour
         Vector2 target = worldPosition;
         if (!_assistBlockPlacement || TryPlaceBlock(ref target))
             SetBlockMode(target);
+    }
+
+    private void LateUpdate()
+    {
+        if (!_isBlock || Time.timeScale == 0f)
+            return;
+
+        if (!_mainCamera || !_mainCamera.isActiveAndEnabled)
+            _mainCamera = Camera.main;
+        if (!_mainCamera)
+            return;
+
+        // 블록 그림이 화면 가장자리에 걸쳐 있는 동안은 발판을 유지한다.
+        Bounds bounds = _blockRenderer && _blockRenderer.sprite
+            ? _blockRenderer.bounds : BlockCollider.bounds;
+        GeometryUtility.CalculateFrustumPlanes(_mainCamera, _cameraPlanes);
+        if (!GeometryUtility.TestPlanesAABB(_cameraPlanes, bounds))
+            SetDefaultMode();
     }
 
     // At a step, nudge the requested position clear of the riser and turf.

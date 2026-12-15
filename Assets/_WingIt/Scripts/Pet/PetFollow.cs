@@ -7,6 +7,9 @@ public class PetFollow : MonoBehaviour
     [SerializeField] private float _moveSpeed = 4f;
     [SerializeField] private Vector2 _follwOffset = new Vector2(-2f, 1f);
     [SerializeField] private float _smoothTime = 0.15f;
+    [SerializeField, Min(0f)] private float _catchUpDistance = 3f;
+    [SerializeField, Min(0.1f)] private float _speedDoublingDistance = 2f;
+    [SerializeField, Min(1f)] private float _maxSpeedMultiplier = 8f;
 
     [Header("Floating Settings")]
     [SerializeField] private float _floatHeight = 0.15f;
@@ -19,6 +22,12 @@ public class PetFollow : MonoBehaviour
     private void Awake()
     {
         _playerMovement = _playerTransform.GetComponent<PlayerMovement2D>();
+    }
+
+    private void OnEnable()
+    {
+        // 블록 변신 전의 추적 속도가 복귀 방향에 영향을 주지 않게 한다.
+        _velocity = Vector2.zero;
     }
 
     public void SnapToPlayer()
@@ -44,13 +53,17 @@ public class PetFollow : MonoBehaviour
         _facingDirection = _playerMovement.FacingDirection;
 
         Vector2 targetPosition = FollowPosition(_facingDirection);
+        float distance = Vector2.Distance(transform.position, _playerTransform.position);
+        float extraDistance = Mathf.Max(0f, distance - _catchUpDistance);
+        float speedMultiplier = Mathf.Min(_maxSpeedMultiplier,
+            Mathf.Pow(2f, extraDistance / _speedDoublingDistance));
 
         Vector2 nextPosition = Vector2.SmoothDamp(
             transform.position,
             targetPosition,
             ref _velocity,
             _smoothTime,
-            _moveSpeed,
+            _moveSpeed * speedMultiplier,
             Time.deltaTime
             );
 

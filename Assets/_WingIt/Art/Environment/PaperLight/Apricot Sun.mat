@@ -29,7 +29,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Haze: 0.115
+    - _Haze: 0.25
     m_Colors:
     - _Rim: {r: 1.58, g: 0.061, b: 0.012, a: 1}
   m_BuildTextureStacks: []

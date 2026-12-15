@@ -105,7 +105,7 @@ public sealed class InkyLaunchFeedback2D : MonoBehaviour
     internal void Impact(Vector3 contact)
     {
         if (!isActiveAndEnabled || !_flying) return;
-        Burst(contact, _impactEffectScale, 8);
+        EnemyImpact2D.Inky(contact, _direction, _impactEffectScale, _source);
         // Simultaneous hits each get paper, but identical audio peaks would add up.
         if (_impactFrame == Time.frameCount) return;
         _impactFrame = Time.frameCount;

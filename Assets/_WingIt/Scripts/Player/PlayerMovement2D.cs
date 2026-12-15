@@ -32,6 +32,8 @@ public class PlayerMovement2D : MonoBehaviour
     private float _knockbackDuration = 0.15f;
     private bool _isknockedBack;
     private float _knockbackEndTime;
+    private static readonly int HitState = Animator.StringToHash("Base Layer.Hit");
+    private bool _hitFromLeft;
     public bool IsKnockedBack =>
         _isknockedBack && Time.time < _knockbackEndTime;
 
@@ -91,9 +93,16 @@ public class PlayerMovement2D : MonoBehaviour
     public int FacingDirection { get; private set; } = 1;
     public bool IsDashing => _isDashing;
     public LayerMask GroundLayers => _groundLayer;
+    internal PetLauncher2D InkyLauncher => _petLauncher;
+    internal bool IsKicking => _isKicking;
+    internal bool CanKickInky => !_isKicking && !_isDashing && !IsKnockedBack &&
+        _petLauncher != null && _petLauncher.CanPrepareKick(_playerCollider, _kickRange, out _);
 
     public int _aimDirection = 1;
 
+    private static readonly int StompBoostState = Animator.StringToHash("Base Layer.StompBoost");
+    private static readonly int RunJumpPhaseHash = Animator.StringToHash("RunJumpPhase");
+    private static readonly int RunJumpStateHash = Animator.StringToHash("Base Layer.RunJump");
     private static readonly int ShootingStateHash =
         Animator.StringToHash("Base Layer.Shooting");
 
@@ -147,7 +156,16 @@ public class PlayerMovement2D : MonoBehaviour
 
         if (_animator != null)
         {
-            _animator.SetBool("isGrounded", _isGrounded);
+            // Before the next physics step the ground probe can still overlap the takeoff point.
+            int state = _animator.GetCurrentAnimatorStateInfo(0).fullPathHash;
+            bool takingOff = _isGrounded && _rb.linearVelocityY > 0f &&
+                (state == RunJumpStateHash || state == StompBoostState);
+            bool grounded = _isGrounded && !takingOff;
+            _animator.SetBool("isGrounded", grounded);
+
+            // The apex is halfway through the pose sequence. Long drops hold the last pose.
+            float phase = grounded ? 0f : Mathf.InverseLerp(_jumpPower, -_jumpPower, _rb.linearVelocityY);
+            _animator.SetFloat(RunJumpPhaseHash, phase);
         }
 
         UpdateKickInputLock();
@@ -229,6 +247,10 @@ public class PlayerMovement2D : MonoBehaviour
         float gravity = Mathf.Abs(Physics2D.gravity.y * _rb.gravityScale);
         float speedSquared = _boostedBounceVelocity * _boostedBounceVelocity - 2f * gravity * rise;
         _rb.linearVelocityY = Mathf.Sqrt(Mathf.Max(0f, speedSquared));
+
+        if (_animator != null && _animator.isActiveAndEnabled && !_isKicking && !_isDashing && !_isknockedBack)
+            _animator.Play(StompBoostState, 0, 0f);
+
         if (TryGetComponent(out PlayerDustVFX2D dust))
             dust.EmitStompBoost(_stompPoint);
     }
@@ -245,9 +267,15 @@ public class PlayerMovement2D : MonoBehaviour
             return;
         }
 
-        bool isShooting =
-            _animator.GetCurrentAnimatorStateInfo(0)
-            .fullPathHash == ShootingStateHash;
+        int state = _animator.GetCurrentAnimatorStateInfo(0).fullPathHash;
+        if (state == HitState)
+        {
+            // Face the impact without changing the direction used by movement or dashing.
+            _spriteRenderer.flipX = _hitFromLeft;
+            return;
+        }
+
+        bool isShooting = state == ShootingStateHash;
 
         if(isShooting && !_isDashing && !_isKicking 
             && !_isCrouching && !_isknockedBack)
@@ -409,6 +437,13 @@ public class PlayerMovement2D : MonoBehaviour
         FinishInkyKick();
         _isknockedBack = false;
         SetCrouch(false);
+        if (_animator != null)
+        {
+            _animator.ResetTrigger("Hit");
+            int state = _animator.GetCurrentAnimatorStateInfo(0).fullPathHash;
+            if (state == HitState || state == StompBoostState)
+                _animator.Play("Base Layer.Idle", 0, 0f);
+        }
     }
 
     public void TakeHit(Vector2 enemyPosition)
@@ -443,7 +478,15 @@ public class PlayerMovement2D : MonoBehaviour
             _animator.ResetTrigger("isJumping");
             _animator.ResetTrigger("Shoot");
 
-            _animator.SetTrigger("Hit");
+            _hitFromLeft = direction > 0f;
+            if (TryGetComponent(out PlayerDustVFX2D dust))
+                dust.BeginHit(_hitFromLeft);
+
+            // An uninterruptible jump blend would otherwise outlast the knockback.
+            if (_animator.IsInTransition(0))
+                _animator.Play(HitState, 0, 0f);
+            else
+                _animator.SetTrigger("Hit");
         }
     }
     private void StartDash()

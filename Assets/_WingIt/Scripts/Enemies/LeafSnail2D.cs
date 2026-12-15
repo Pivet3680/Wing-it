@@ -28,11 +28,11 @@ public sealed class LeafSnail2D : MonoBehaviour, IEnemyDefense2D
     private EnemyContactDamage2D _contact;
     private Animator _animator;
     private BoxCollider2D _body;
-    private Collider2D _head;
     private Rigidbody2D _rb;
     private LayerMask _originalExclusions;
     private bool _passing, _wasMoving;
     private float _until, _nextTap, _deflectUntil;
+    private double _lastStompStep = -1d;
     private Sprite[] _burst;
     private Vector3 _point;
     private float _start, _effectDuration;
@@ -43,7 +43,6 @@ public sealed class LeafSnail2D : MonoBehaviour, IEnemyDefense2D
         _contact = GetComponent<EnemyContactDamage2D>();
         _animator = GetComponent<Animator>();
         _body = GetComponent<BoxCollider2D>();
-        _head = GetComponentInChildren<EnemyStomp>().GetComponent<Collider2D>();
         _rb = GetComponent<Rigidbody2D>();
     }
 
@@ -66,10 +65,9 @@ public sealed class LeafSnail2D : MonoBehaviour, IEnemyDefense2D
         _deflectUntil = 0f;
         if (!_passing)
         {
-            // Keep ground, projectile and launch queries intact. Only Luna passes through.
+            // Luna passes through the body, but can still land on the head trigger.
             _originalExclusions = _body.excludeLayers;
             _body.excludeLayers = _originalExclusions.value | _contact.PlayerLayers.value;
-            _head.enabled = false;
             _passing = true;
         }
         Play(Phase.Retreat, "Retreat", _retreatDuration);
@@ -77,10 +75,14 @@ public sealed class LeafSnail2D : MonoBehaviour, IEnemyDefense2D
 
     void IEnemyDefense2D.DefendStomp(PlayerMovement2D player)
     {
-        if (!Exposed) return;
-        Retreat();
+        // The head trigger and the solid body can both report a single landing.
+        if (State == Phase.Defeated || _lastStompStep == Time.fixedTimeAsDouble) return;
+        _lastStompStep = Time.fixedTimeAsDouble;
+
+        bool enteringShell = Exposed;
+        if (enteringShell) Retreat();
         player.BounceFromStomp();
-        Burst(_dust, _fold, new Vector2(_body.bounds.center.x, _body.bounds.max.y), .21f, false);
+        Burst(_dust, enteringShell ? _fold : _tap, new Vector2(_body.bounds.center.x, _body.bounds.max.y), .21f, false);
         _nextTap = Time.time + .09f;
     }
 
@@ -144,7 +146,6 @@ public sealed class LeafSnail2D : MonoBehaviour, IEnemyDefense2D
         }
         if (!Exposed) return;
         _body.excludeLayers = _originalExclusions;
-        _head.enabled = true;
         _passing = false;
     }
 

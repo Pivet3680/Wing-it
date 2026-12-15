@@ -9875,7 +9875,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 5
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1228943836642758045, guid: aa139f5b3d4d530489ec43b7d640b139, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -12955,7 +12955,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: R
+  m_text: Q
   m_TextDirection: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -14470,6 +14470,7 @@ MonoBehaviour:
   _horizontalPadding: 70
   _barHeight: 96
   _maxBarWidth: 464
+  _heartbeatClip: {fileID: 8300000, guid: 6a47d7aa9accacd48858eca6acd06946, type: 3}
 --- !u!114 &1103431186
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31257,7 +31258,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6690342392142723585, guid: 98a4090f9dcea84498107136eaf70a3d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -32323,7 +32324,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseManager
   _pauseMenu: {fileID: 860349989}
-  _aimCursorUI: {fileID: 0}
+  _aimCursorUI: {fileID: 136040460}
   _resumeButton: {fileID: 2125611445}
   _stageClearController: {fileID: 81513510}
   _stageSelectSceneName: StageSelectScene

@@ -2,6 +2,8 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+// Read the movement flags after PlayerMovement2D updates them for this frame.
+[DefaultExecutionOrder(10)]
 public class PlayerAttack2D : MonoBehaviour
 {
     [Header("Pet")]
@@ -55,6 +57,14 @@ public class PlayerAttack2D : MonoBehaviour
         Animator.StringToHash("AimAngle");
     private static readonly int ShootStateHash =
         Animator.StringToHash("ShootState");
+    private static readonly int RunShotHash = Animator.StringToHash("RunShot");
+    private static readonly int RunningHash = Animator.StringToHash("isRunning");
+    private static readonly int GroundedHash = Animator.StringToHash("isGrounded");
+    private static readonly int CrouchingHash = Animator.StringToHash("isCrouching");
+
+    // Thresholds in RunLoop's blend tree. Each motion shares the same footfalls.
+    private enum RunPose { Normal, Forward, ForwardRecoil, Back, BackRecoil, ForwardLower, BackLower }
+    private float _shotTime = float.NegativeInfinity;
 
     // 메인 카메라 컴포넌트 참조
     private Camera _mainCamera;
@@ -76,6 +86,9 @@ public class PlayerAttack2D : MonoBehaviour
         // 일시정지 중에는 모든 처리 중단
         if (Time.timeScale == 0f)
             return;
+
+        if (_shotTime != float.NegativeInfinity)
+            UpdateRunShot();
         
         // 블록 상태라면 재장전 취소 및 사격 제한
         if(_petTransform != null && _petTransform.IsBlock)
@@ -95,9 +108,9 @@ public class PlayerAttack2D : MonoBehaviour
         if (_movement != null && _movement.IsKnockedBack)
             return;
 
-        // R키 수동 재장전
+        // Q키 수동 재장전
         if(Keyboard.current != null &&
-            Keyboard.current.rKey.wasPressedThisFrame)
+            Keyboard.current.qKey.wasPressedThisFrame)
         {
             StartReload();
 
@@ -234,6 +247,33 @@ public class PlayerAttack2D : MonoBehaviour
 
         _animator.SetFloat(ShootStateHash, 0f);
         _animator.SetFloat(AimAngleHash, aimAngle);
-        _animator.SetTrigger(ShootHash);
+        _shotTime = Time.time;
+        if (!UpdateRunShot())
+            _animator.SetTrigger(ShootHash);
+    }
+
+    private bool UpdateRunShot()
+    {
+        float age = Time.time - _shotTime;
+        if (age >= .42f || !_animator.GetBool(GroundedHash) || _animator.GetBool(CrouchingHash) ||
+            _movement.IsKnockedBack || _movement.IsKicking || _movement.IsDashing ||
+            (_petTransform && _petTransform.IsBlock))
+        {
+            _shotTime = float.NegativeInfinity;
+            _animator.SetFloat(RunShotHash, (float)RunPose.Normal);
+            return false;
+        }
+
+        // Keep RunLoop's clock advancing even when repeated shots restart the recoil.
+        bool forward = _movement._aimDirection == _movement.FacingDirection;
+        RunPose pose;
+        if (age >= .33f)
+            pose = forward ? RunPose.ForwardLower : RunPose.BackLower;
+        else if (age >= .033f && age < .13f)
+            pose = forward ? RunPose.ForwardRecoil : RunPose.BackRecoil;
+        else
+            pose = forward ? RunPose.Forward : RunPose.Back;
+        _animator.SetFloat(RunShotHash, (float)pose);
+        return _animator.GetBool(RunningHash);
     }
 }

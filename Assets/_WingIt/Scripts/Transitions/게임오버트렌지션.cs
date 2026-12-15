@@ -345,8 +345,12 @@ public sealed class 게임오버트렌지션 : MonoBehaviour
         if (paperGrain) Destroy(paperGrain);
         if (!running) return;
         Time.timeScale = previousTimeScale;
-        Cursor.lockState = previousCursorLock;
-        Cursor.visible = previousCursorVisible;
+        // 씬을 떠날 때는 새 씬의 커서 설정을 유지한다.
+        if (!loading)
+        {
+            Cursor.lockState = previousCursorLock;
+            Cursor.visible = previousCursorVisible;
+        }
         foreach (var gate in gates) if (gate) gate.Release();
         foreach (var behaviour in suspended) if (behaviour) behaviour.enabled = true;
         foreach (var system in eventSystems) if (system) system.enabled = true;

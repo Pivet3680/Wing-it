@@ -2,37 +2,48 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public sealed class StageResultController : MonoBehaviour
 {
     [Header("Postcard")]
     [SerializeField] private CanvasGroup _heading;
     [SerializeField] private TMP_Text _stageTitle;
-    [SerializeField] private UnityEngine.UI.Image _silhouette;
+    [SerializeField] private Image _silhouette;
     [SerializeField] private RectTransform _skyInk;
     [SerializeField] private CanvasGroup[] _rows;
     [SerializeField] private TMP_Text _timeText;
     [SerializeField] private TMP_Text _healthText;
     [SerializeField] private TMP_Text _prompt;
-    [SerializeField] private UnityEngine.UI.Image[] _collectionIcons;
+    [SerializeField] private Image[] _collectionIcons;
     [SerializeField] private Sprite _collectedIcon;
     [SerializeField] private Sprite _emptySlot;
 
+    [Header("Passed conditions - time, health, quills")]
+    [SerializeField] private Image[] _checks;
+    [SerializeField] private Image[] _checkRays;
+    [SerializeField] private AudioClip _checkTap;
+
     [Header("Wax seals")]
     [SerializeField] private CanvasGroup _rank;
-    [SerializeField] private UnityEngine.UI.Image _medal;
+    [SerializeField] private Image _medal;
     [SerializeField] private Sprite _sealC, _sealB, _sealA, _sealS;
-    [SerializeField] private UnityEngine.UI.Image[] _sparkles;
+    [SerializeField] private Image[] _sparkles;
+    [SerializeField] private Image _rankRays, _sweep;
     [SerializeField] private AudioSource _stampSound;
+    [SerializeField] private AudioClip _rush, _crown;
 
     [Header("Scene")]
     [SerializeField] private string _stageSelectSceneName = "StageSelectScene";
 
-    private const float Impact = 1.03f;
-    private const float Duration = 1.46f;
-    private float _elapsed;
+    // The graphic and its sound share an impact time, even at low frame rates.
+    private static readonly float[] CheckHits = { .405f, .68f, 1.085f };
+    private static readonly float[] RankHits = { 1.42f, 1.71f, 2f, 2.81f };
+    private readonly bool[] _passed = new bool[3];
+    private int _finalTier;
+    private Vector2 _rest;
+    private float _elapsed, _duration;
     private bool _isLeaving;
-    private bool _perfect;
     private bool _revealed;
     private bool _keyboardReady;
 
@@ -76,13 +87,14 @@ public sealed class StageResultController : MonoBehaviour
             _collectionIcons[i].sprite = full ? _collectedIcon : _emptySlot;
         }
 
-        _medal.sprite = StageResultData.Rank switch
-        {
-            "S" => _sealS, "A" => _sealA, "B" => _sealB, _ => _sealC
-        };
-        _perfect = valid && StageResultData.Rank == "S";
+        _passed[0] = valid && StageResultData.IsTimeClear;
+        _passed[1] = valid && StageResultData.IsHealthClear;
+        _passed[2] = valid && StageResultData.IsCollectionClear;
+        _finalTier = valid ? StageResultData.AchievementCount : -1;
+        _duration = valid ? RankHits[_finalTier] + (_finalTier == 3 ? .56f : .38f) : 1.46f;
+        _rest = _medal.rectTransform.anchoredPosition;
         _rank.gameObject.SetActive(valid);
-        Reveal(0);
+        Reveal(0, 0);
         _prompt.alpha = 0;
     }
 
@@ -96,17 +108,16 @@ public sealed class StageResultController : MonoBehaviour
         if (_isLeaving || StoryPageTurn.IsTurning) return;
 
         float previous = _elapsed;
-        _elapsed += Time.unscaledDeltaTime;
         if (!_revealed)
         {
-            if (previous < Impact && _elapsed >= Impact && StageResultData.HasResult && _stampSound)
-                _stampSound.Play();
-            Reveal(_elapsed);
-            if (_elapsed >= Duration) _revealed = true;
+            _elapsed += Mathf.Min(Time.unscaledDeltaTime, .06f);
+            Reveal(previous, _elapsed);
+            if (_elapsed >= _duration) _revealed = true;
             return;
         }
 
-        _prompt.alpha = .66f + .34f * Mathf.Cos((_elapsed - Duration) * 3.7f);
+        _elapsed += Time.unscaledDeltaTime;
+        _prompt.alpha = .66f + .34f * Mathf.Cos((_elapsed - _duration) * 3.7f);
 
         // Observe a neutral frame after the reveal before accepting a new press.
         var keyboard = Keyboard.current;
@@ -121,7 +132,7 @@ public sealed class StageResultController : MonoBehaviour
 
     private static float Ease(float x) => Mathf.SmoothStep(0, 1, x);
 
-    private void Reveal(float time)
+    private void Reveal(float previous, float time)
     {
         float title = Ease(time / .3f);
         _heading.alpha = Ease(time / .16f);
@@ -129,32 +140,108 @@ public sealed class StageResultController : MonoBehaviour
 
         for (int i = 0; i < _rows.Length; i++)
         {
-            float t = Ease((time - .21f - .135f * i) / .18f);
+            float t = Ease((time - .14f - .265f * i) / .16f);
             _rows[i].alpha = t;
-            _rows[i].transform.localScale = Vector3.one * (.95f + .05f * t);
+            float age = time - CheckHits[i];
+            float kick = _passed[i] && age > 0 ? Mathf.Sin(age * 44) * Mathf.Exp(-19 * age) : 0;
+            float size = .95f + .05f * t;
+            _rows[i].transform.localScale = new Vector3(size + .014f * kick, size - .08f * kick, 1);
+            if (!_passed[i]) continue;
+
+            var check = _checks[i];
+            float fall = Mathf.Clamp01(1 + age / .125f);
+            check.enabled = fall > 0;
+            check.color = new Color(1, 1, 1, Ease(fall * 1.7f));
+            check.rectTransform.localScale = Vector3.one * StampSize(age, fall, 1.65f);
+            check.rectTransform.localRotation = Quaternion.Euler(0, 0, (i == 1 ? 4 : -5) + 14 * (1 - fall));
+            Burst(_checkRays[i], age, .22f, 1);
+            if (previous < CheckHits[i] && age >= 0)
+                Play(_checkTap, .73f, i == 0 ? 1 : i == 1 ? 1.122f : 1.26f);
         }
 
         for (int i = 0; i < _collectionIcons.Length; i++)
         {
             var icon = _collectionIcons[i];
-            float t = Ease((time - .53f - i * .085f) / .155f);
+            float t = Ease((time - .7f - i * .074f) / .15f);
             bool full = icon.sprite == _collectedIcon;
             icon.color = new Color(1, 1, 1, t * (full ? 1 : .54f));
             icon.rectTransform.localScale = Vector3.one * (t + (full ? .21f : .08f) * Mathf.Sin(Mathf.PI * t));
         }
 
-        float fall = Mathf.Clamp01((time - Impact + .175f) / .175f);
-        float settle = Ease((time - Impact) / .13f);
-        _rank.alpha = Ease(fall * 1.6f);
-        _medal.rectTransform.localRotation = Quaternion.Euler(0, 0, 10 * (1 - fall));
-        _medal.rectTransform.localScale = Vector3.one * (1.4f - .46f * fall * fall + .06f * settle);
+        if (_finalTier >= 0) RevealRank(previous, time);
+    }
+
+    private void RevealRank(float previous, float time)
+    {
+        _rank.alpha = Ease((time - RankHits[0] + .22f) / .15f);
+        int tier = 0;
+        for (int i = 0; i <= _finalTier; i++)
+        {
+            // Keep the last impression visible until the next seal enters the frame.
+            if (time >= RankHits[i] - (i == 3 ? .19f : .115f)) tier = i;
+            if (previous < RankHits[i] && time >= RankHits[i])
+            {
+                if (i == 3) Play(_crown, 1.13f);
+                else Play(_stampSound.clip, 1 + .1f * i, .86f + .07f * i);
+            }
+        }
+
+        bool gold = tier == 3;
+        float age = time - RankHits[tier];
+        float fall = Mathf.Clamp01(1 + age / (gold ? .19f : .115f));
+        float scale = StampSize(age, fall, gold ? 1.45f : 1.25f);
+        if (_finalTier == 3)
+        {
+            float start = RankHits[3] - .65f;
+            if (previous < start && time >= start) Play(_rush, 1);
+            float charge = Mathf.Clamp01((time - start) / .65f);
+            if (tier == 2) scale *= 1 - .15f * Ease(charge * 1.5f);
+            _sweep.enabled = time >= start && time < RankHits[3];
+            if (_sweep.enabled)
+            {
+                _sweep.rectTransform.localRotation = Quaternion.Euler(0, 0, -430 * charge * charge);
+                _sweep.rectTransform.localScale = Vector3.one * Mathf.Lerp(.89f, .64f, charge * charge);
+                _sweep.color = new Color(1, 1, 1, Ease(charge * 4) * (1 - Ease((charge - .66f) / .16f)));
+            }
+        }
+
+        _medal.sprite = tier switch { 3 => _sealS, 2 => _sealA, 1 => _sealB, _ => _sealC };
+        _medal.color = new Color(1, 1, 1, Ease(fall * 3));
+        var rect = _medal.rectTransform;
+        // Keep the wax over the rank area as the ribbon scales outwards.
+        float lift = (1 - fall * fall) * (gold ? -23 : 2);
+        rect.anchoredPosition = _rest + Vector2.up * lift;
+        rect.localRotation = Quaternion.Euler(0, 0, (tier % 2 == 0 ? 8 : -8) * (1 - fall));
+        rect.localScale = Vector3.one * scale;
+        Burst(_rankRays, age, gold ? .42f : .17f, gold ? 1f : .83f);
         for (int i = 0; i < _sparkles.Length; i++)
         {
-            float t = Mathf.Clamp01((time - Impact - i * .038f) / .28f);
-            float light = _perfect && t < 1 ? Mathf.Sin(Mathf.PI * t) : 0;
+            float t = Mathf.Clamp01((age - .03f - i * .042f) / .36f);
+            float light = gold && t < 1 ? Mathf.Sin(Mathf.PI * t) : 0;
             _sparkles[i].enabled = light > 0;
             _sparkles[i].rectTransform.localScale = Vector3.one * light;
         }
+    }
+
+    private static float StampSize(float age, float fall, float startSize)
+    {
+        if (age < 0) return Mathf.Lerp(startSize, .85f, fall * fall);
+        return 1 - .15f * Mathf.Exp(-18 * age) * Mathf.Cos(41 * age);
+    }
+
+    private static void Burst(Image rays, float age, float duration, float size)
+    {
+        float t = age / duration;
+        rays.enabled = t >= 0 && t < 1;
+        if (!rays.enabled) return;
+        rays.rectTransform.localScale = Vector3.one * (size * (.65f + .35f * (1 - (1 - t) * (1 - t))));
+        rays.color = new Color(1, 1, 1, 1 - Ease((t - .24f) / .76f));
+    }
+
+    private void Play(AudioClip clip, float gain, float pitch = 1)
+    {
+        _stampSound.pitch = pitch;
+        _stampSound.PlayOneShot(clip, gain);
     }
 
     private void ReturnToStageSelect()
@@ -165,7 +252,7 @@ public sealed class StageResultController : MonoBehaviour
             return;
         }
         _isLeaving = true;
-        StageResultData.HasResult = false;
+        // The map consumes HasResult once, after it has selected the cleared node.
         StageResultData.ResultSilhouette = null;
         SceneManager.LoadScene(_stageSelectSceneName);
     }
