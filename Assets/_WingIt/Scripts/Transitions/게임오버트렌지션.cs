@@ -35,7 +35,6 @@ public sealed class 게임오버트렌지션 : MonoBehaviour
     private float previousTimeScale;
     private CursorLockMode previousCursorLock;
     private bool previousCursorVisible;
-    private PlayerRespawn checkpointPlayer;
     public bool IsRunning => running;
     public bool MenuReady => running && menu && menu.interactable;
 
@@ -55,7 +54,6 @@ public sealed class 게임오버트렌지션 : MonoBehaviour
             Debug.LogError("Game Over: add 게임오버트렌지션 to the gameplay scene.", player);
             return;
         }
-        transition.checkpointPlayer = player.GetComponent<PlayerRespawn>();
         transition.Begin();
     }
 
@@ -264,10 +262,10 @@ public sealed class 게임오버트렌지션 : MonoBehaviour
         menuSystem.SetSelectedGameObject(retryButton.gameObject);
     }
 
-    public void Retry() => LoadScene(gameObject.scene.path, retry: true);
+    public void Retry() => LoadScene(gameObject.scene.path);
     public void ReturnToTitle() => LoadScene(titleScene);
 
-    private void LoadScene(string destination, bool retry = false)
+    private void LoadScene(string destination)
     {
         if (!MenuReady || loading) return;
         if (!Application.CanStreamedLevelBeLoaded(destination))
@@ -277,22 +275,11 @@ public sealed class 게임오버트렌지션 : MonoBehaviour
         }
         loading = true;
         menu.interactable = false;
-        StartCoroutine(Load(destination, retry));
-    }
-
-    private IEnumerator Load(string destination, bool retry)
-    {
-        var operation = SceneManager.LoadSceneAsync(destination);
-        if (operation == null)
+        if (SceneManager.LoadSceneAsync(destination) == null)
         {
             loading = false;
             menu.interactable = true;
-            yield break;
         }
-        if (retry && checkpointPlayer != null)
-            checkpointPlayer.QueueCheckpointRetry();
-
-        yield return operation;
     }
 
     private static CanvasGroup Group(string name, Transform parent)

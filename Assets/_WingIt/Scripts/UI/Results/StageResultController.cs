@@ -15,7 +15,7 @@ public sealed class StageResultController : MonoBehaviour
     [SerializeField] private TMP_Text _healthText;
     [SerializeField] private TMP_Text _prompt;
     [SerializeField] private UnityEngine.UI.Image[] _collectionIcons;
-    [SerializeField] private Sprite _star;
+    [SerializeField] private Sprite _collectedIcon;
     [SerializeField] private Sprite _emptySlot;
 
     [Header("Wax seals")]
@@ -73,7 +73,7 @@ public sealed class StageResultController : MonoBehaviour
         for (int i = 0; i < _collectionIcons.Length; i++)
         {
             bool full = valid && collected != null && i < collected.Length && collected[i];
-            _collectionIcons[i].sprite = full ? _star : _emptySlot;
+            _collectionIcons[i].sprite = full ? _collectedIcon : _emptySlot;
         }
 
         _medal.sprite = StageResultData.Rank switch
@@ -138,7 +138,7 @@ public sealed class StageResultController : MonoBehaviour
         {
             var icon = _collectionIcons[i];
             float t = Ease((time - .53f - i * .085f) / .155f);
-            bool full = icon.sprite == _star;
+            bool full = icon.sprite == _collectedIcon;
             icon.color = new Color(1, 1, 1, t * (full ? 1 : .54f));
             icon.rectTransform.localScale = Vector3.one * (t + (full ? .21f : .08f) * Mathf.Sin(Mathf.PI * t));
         }

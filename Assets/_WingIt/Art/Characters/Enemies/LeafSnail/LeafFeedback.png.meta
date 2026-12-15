@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: f10897ce6560b9c47ae255ed6f0a860a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2773022933105478598
+    second: LeafFeedback_0
+  - first:
+      213: 1457103751762049279
+    second: LeafFeedback_1
+  - first:
+      213: -3794307493557066899
+    second: LeafFeedback_2
+  - first:
+      213: 1194531276178890712
+    second: LeafFeedback_3
+  - first:
+      213: -2992747301727397621
+    second: LeafFeedback_4
+  - first:
+      213: 1312896767105215546
+    second: LeafFeedback_5
+  - first:
+      213: -973999343347905529
+    second: LeafFeedback_6
+  - first:
+      213: 8073271446714525465
+    second: LeafFeedback_7
+  - first:
+      213: -8805635035570058944
+    second: LeafFeedback_8
+  - first:
+      213: 1390092545429135252
+    second: LeafFeedback_9
+  - first:
+      213: 4060894000957082602
+    second: LeafFeedback_10
+  - first:
+      213: 1899962659945538533
+    second: LeafFeedback_11
+  - first:
+      213: 9093039934634502891
+    second: LeafFeedback_12
+  - first:
+      213: -6690692469576390148
+    second: LeafFeedback_13
+  - first:
+      213: -880409133251743255
+    second: LeafFeedback_14
+  - first:
+      213: 5566142769926734086
+    second: LeafFeedback_15
+  - first:
+      213: -6168900738083794517
+    second: LeafFeedback_16
+  - first:
+      213: 3158611781488666375
+    second: LeafFeedback_17
+  - first:
+      213: -306618985753319713
+    second: LeafFeedback_18
+  - first:
+      213: -2513159994664498895
+    second: LeafFeedback_19
+  - first:
+      213: 8723370843988747316
+    second: LeafFeedback_20
+  - first:
+      213: 4940690298840024164
+    second: LeafFeedback_21
+  - first:
+      213: 3370932581649544277
+    second: LeafFeedback_22
+  - first:
+      213: 8094495635552567093
+    second: LeafFeedback_23
+  - first:
+      213: -9117847927755079023
+    second: LeafFeedback_24
+  - first:
+      213: -4744830663448550331
+    second: LeafFeedback_25
+  - first:
+      213: -1249997333456926023
+    second: LeafFeedback_26
+  - first:
+      213: 3940623852543731519
+    second: LeafFeedback_27
+  - first:
+      213: -6640913974872367114
+    second: LeafFeedback_28
+  - first:
+      213: -8555652398357999073
+    second: LeafFeedback_29
+  - first:
+      213: -3795297868408074218
+    second: LeafFeedback_30
+  - first:
+      213: 2286282939450579912
+    second: LeafFeedback_31
+  - first:
+      213: -8059093134512578223
+    second: LeafFeedback_32
+  - first:
+      213: 7548058724143978596
+    second: LeafFeedback_33
+  - first:
+      213: 3485078729112126768
+    second: LeafFeedback_34
+  - first:
+      213: -7980376579192779119
+    second: LeafFeedback_35
+  - first:
+      213: 1301562323672275549
+    second: LeafFeedback_36
+  - first:
+      213: -7260869432269631927
+    second: LeafFeedback_37
+  - first:
+      213: 672189565117630834
+    second: LeafFeedback_38
+  - first:
+      213: 752533379133270118
+    second: LeafFeedback_39
+  - first:
+      213: -124687505362292374
+    second: LeafFeedback_40
+  - first:
+      213: 7474113350232493521
+    second: LeafFeedback_41
+  - first:
+      213: 2706701292715253092
+    second: LeafFeedback_42
+  - first:
+      213: 7677082571232219872
+    second: LeafFeedback_43
+  - first:
+      213: -3118098714637936899
+    second: LeafFeedback_44
+  - first:
+      213: 4400252068229155140
+    second: LeafFeedback_45
+  - first:
+      213: -6866110086977149224
+    second: LeafFeedback_46
+  - first:
+      213: -465511161372911286
+    second: LeafFeedback_47
+  - first:
+      213: 7872072615598565068
+    second: LeafFeedback_48
+  - first:
+      213: 6994475425246112429
+    second: LeafFeedback_49
+  - first:
+      213: 1299990658609311775
+    second: LeafFeedback_50
+  - first:
+      213: -5651505836648293261
+    second: LeafFeedback_51
+  - first:
+      213: 4566113150776807494
+    second: LeafFeedback_52
+  - first:
+      213: -2326706683865680481
+    second: LeafFeedback_53
+  - first:
+      213: -2937456129047687123
+    second: LeafFeedback_54
+  - first:
+      213: 3717865540648621782
+    second: LeafFeedback_55
+  - first:
+      213: -8338439508857397887
+    second: LeafFeedback_56
+  - first:
+      213: 6864599263435887310
+    second: LeafFeedback_57
+  - first:
+      213: -1807566819037476866
+    second: LeafFeedback_58
+  - first:
+      213: -963542564235822219
+    second: LeafFeedback_59
+  - first:
+      213: -5309420636727090695
+    second: LeafFeedback_60
+  - first:
+      213: -4411383455625060151
+    second: LeafFeedback_61
+  - first:
+      213: 4808716575085922223
+    second: LeafFeedback_62
+  - first:
+      213: -6089801766596057490
+    second: LeafFeedback_63
+  - first:
+      213: 3271882795865037843
+    second: LeafFeedback_64
+  - first:
+      213: 1778743716625495241
+    second: LeafFeedback_65
+  - first:
+      213: 1411539954617042230
+    second: LeafFeedback_66
+  - first:
+      213: -7403742711228335790
+    second: LeafFeedback_67
+  - first:
+      213: -8561504993925355801
+    second: LeafFeedback_68
+  - first:
+      213: -1572632813954000397
+    second: LeafFeedback_69
+  - first:
+      213: 5164866189176555931
+    second: LeafFeedback_70
+  - first:
+      213: -5650430955959959647
+    second: LeafFeedback_71
+  - first:
+      213: -4637085015270190227
+    second: LeafFeedback_72
+  - first:
+      213: -8469372320696422210
+    second: LeafFeedback_73
+  - first:
+      213: -1400312244571012236
+    second: LeafFeedback_74
+  - first:
+      213: -3367230763913235378
+    second: LeafFeedback_75
+  - first:
+      213: -2106832730012782327
+    second: LeafFeedback_76
+  - first:
+      213: 6171000697257902148
+    second: LeafFeedback_77
+  - first:
+      213: 5292976369114478610
+    second: LeafFeedback_78
+  - first:
+      213: 316314089531676642
+    second: LeafFeedback_79
+  - first:
+      213: 4405524713650165135
+    second: LeafFeedback_80
+  - first:
+      213: 3105383945942423748
+    second: LeafFeedback_81
+  - first:
+      213: -2992423651434460059
+    second: LeafFeedback_82
+  - first:
+      213: -8921558997729088214
+    second: LeafFeedback_83
+  - first:
+      213: 1698239592781406865
+    second: LeafFeedback_84
+  - first:
+      213: -4273596650608471682
+    second: LeafFeedback_85
+  - first:
+      213: -3561846343819522247
+    second: LeafFeedback_86
+  - first:
+      213: -3497143798523108979
+    second: LeafFeedback_87
+  - first:
+      213: -209976805950912656
+    second: LeafFeedback_88
+  - first:
+      213: -4041649814310312325
+    second: LeafFeedback_89
+  - first:
+      213: -1720638615634296833
+    second: LeafFeedback_90
+  - first:
+      213: 1720416726542877531
+    second: LeafFeedback_91
+  - first:
+      213: 4880070765839696120
+    second: LeafFeedback_92
+  - first:
+      213: 5293749901861237701
+    second: LeafFeedback_93
+  - first:
+      213: -7521553784397315175
+    second: LeafFeedback_94
+  - first:
+      213: -6760702679268311253
+    second: LeafFeedback_95
+  - first:
+      213: -4776417699464194584
+    second: LeafFeedback_96
+  - first:
+      213: 7633293472360478777
+    second: LeafFeedback_97
+  - first:
+      213: -3796337422678837588
+    second: LeafFeedback_98
+  - first:
+      213: 5113372611450348359
+    second: LeafFeedback_99
+  - first:
+      213: -6369424177890376956
+    second: LeafFeedback_100
+  - first:
+      213: -3728254308325617093
+    second: LeafFeedback_101
+  - first:
+      213: 4525193061667356033
+    second: LeafFeedback_102
+  - first:
+      213: 8797396492015178735
+    second: LeafFeedback_103
+  - first:
+      213: -7979889701000434975
+    second: LeafFeedback_104
+  - first:
+      213: -2450561802799736823
+    second: LeafFeedback_105
+  - first:
+      213: 4388949868125959959
+    second: LeafFeedback_106
+  - first:
+      213: -7211248630812938405
+    second: LeafFeedback_107
+  - first:
+      213: 2197136139243558342
+    second: LeafFeedback_108
+  - first:
+      213: 4594541219395575027
+    second: LeafFeedback_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tap_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0009a2c2cf5724141b0fe05221245b78
+      internalID: -390975797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap_01
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d0bd2585294cc44d98cf67474f3f35b
+      internalID: -2144880290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap_02
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb4367e04a5a8984aaf7f9457cd6ad89
+      internalID: -1176640054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap_03
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ddc76c6ddfe52c4f90be05628d52104
+      internalID: -1955839492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap_04
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 960
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dd2c64b986eb7444825495c3c369870
+      internalID: 1445932483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tap_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaf132407554da042afcc7335fcb787c
+      internalID: -236207722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dust_00
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e113e61674a2854784bf99021de7fc0
+      internalID: -153890300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dust_01
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd61862827f20004ba568eaa57afd804
+      internalID: -1398088836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dust_02
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 621c3e0e9c5b69c4f8761397319f6df0
+      internalID: 698211959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dust_03
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 640
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d88a5fea93355d04381c08f5398cf1cb
+      internalID: -1397061468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dust_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e318d6e6e774614294ba8a94a5fb4bf
+      internalID: 1946294614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dust_05
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccc46c3901a7a174ebc3e10e55d5160a
+      internalID: 315823023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leaves_00
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b32132b373a8cfe439ffda706d1488a7
+      internalID: -1022868055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leaves_01
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65d0ec24266b0754d89f2a9d6ef88feb
+      internalID: 182569963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leaves_02
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 320
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a8a84c4595e44e40977e0c64f868917
+      internalID: 1887944525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leaves_03
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e03af9ca8604e4242b8f97ec8815e831
+      internalID: -956016660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leaves_04
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae63688e25017944f8fd85814b520826
+      internalID: 924658247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leaves_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc48f11e2f57c3740918302b5abe55ab
+      internalID: -393444309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leaves_06
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e004b1ec92474ce4fa62c2b0838566bb
+      internalID: 1798850100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leaves_07
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29924c0cd3ac7b548962ade7c082a36b
+      internalID: 646430555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 07c18b4094fced740aeff4f259d7796f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dust_00: -153890300
+      Dust_01: -1398088836
+      Dust_02: 698211959
+      Dust_03: -1397061468
+      Dust_04: 1946294614
+      Dust_05: 315823023
+      Leaves_00: -1022868055
+      Leaves_01: 182569963
+      Leaves_02: 1887944525
+      Leaves_03: -956016660
+      Leaves_04: 924658247
+      Leaves_05: -393444309
+      Leaves_06: 1798850100
+      Leaves_07: 646430555
+      Tap_00: -390975797
+      Tap_01: -2144880290
+      Tap_02: -1176640054
+      Tap_03: -1955839492
+      Tap_04: 1445932483
+      Tap_05: -236207722
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

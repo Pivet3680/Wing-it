@@ -67,7 +67,7 @@ public class Projectile2D : MonoBehaviour
             {
                 _hasHit = true;
 
-                enemy.TakeDamage(_damage);
+                enemy.TakeDamage(_damage, _rigidbody.position);
 
                 Destroy(gameObject);
                 return;

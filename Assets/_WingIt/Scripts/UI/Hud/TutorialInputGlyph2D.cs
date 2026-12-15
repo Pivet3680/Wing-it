@@ -6,7 +6,7 @@ using UnityEngine.UI;
 [AddComponentMenu("")]
 public sealed class TutorialInputGlyph2D : MaskableGraphic
 {
-    internal enum Prompt { Move, Jump, Dash, Fire, Stomp, Panel, Block }
+    internal enum Prompt { Move, Jump, Dash, Fire, Stomp, Panel, Block, Launch }
 
     private static readonly Color32 Ink = new(61, 43, 68, 255);
     private static readonly Color32 Paper = new(255, 244, 213, 255);
@@ -66,6 +66,9 @@ public sealed class TutorialInputGlyph2D : MaskableGraphic
             case Prompt.Jump:
                 Key(mesh, 0f, 48f, Pulse(0, 8));
                 break;
+            case Prompt.Launch:
+                Key(mesh, 0f, 106f, Pulse(0, 8));
+                break;
             case Prompt.Dash:
                 Key(mesh, -66f, 45f, Pulse(0, 5));
                 Key(mesh, 40f, 99f, Pulse(6, 14));
@@ -117,7 +120,7 @@ public sealed class TutorialInputGlyph2D : MaskableGraphic
 
     private void Stomp(VertexHelper mesh)
     {
-        // Hooded silhouette drops onto the beetle, then bounces after contact.
+        // Hooded silhouette drops onto the bunny, then bounces after contact.
         float t = Mathf.Max(0, _frame) / 12f;
         float height = t < 0.4f
             ? Mathf.Lerp(19f, -5f, Mathf.Pow(t / 0.4f, 1.55f))
@@ -125,14 +128,24 @@ public sealed class TutorialInputGlyph2D : MaskableGraphic
         bool contact = _frame >= 5 && _frame <= 7;
         float squash = contact ? 3f : 0f;
 
-        // GearBeet: paper shell, wind-up knob and two eyes.
-        Rounded(mesh, new(-23f, -29f, 46f, 21f - squash), 8f, Ink);
-        Rounded(mesh, new(-20.5f, -26.5f, 41f, 16f - squash), 6f, Edge);
-        Rounded(mesh, new(-17f, -19f, 34f, 7f - squash), 2f, Gold);
-        Rounded(mesh, new(12f, -13f - squash, 13f, 10f), 4f, Ink);
-        Rounded(mesh, new(14.5f, -11f - squash, 8f, 6f), 2.5f, Gold);
-        Rounded(mesh, new(-12f, -24f, 5f, 5f), 2f, Paper);
-        Rounded(mesh, new(2f, -24f, 5f, 5f), 2f, Paper);
+        // Keep the ears outside Luna's silhouette at contact.
+        var peach = new Color32(248, 164, 116, 255);
+        for (int side = -1; side <= 1; side += 2)
+        {
+            Vector2 start = new(9f * side, -14f - squash);
+            Vector2 tip = new((17f + squash * 2f) * side, -1f - squash * 3f);
+            Stroke(mesh, start, tip, 10f, Ink);
+            Stroke(mesh, start, tip, 6f, Paper);
+            Stroke(mesh, start, tip, 3f, peach);
+        }
+        Rounded(mesh, new(-21f, -29f, 42f, 21f - squash), 9f, Ink);
+        Rounded(mesh, new(-18.5f, -26.5f, 37f, 16f - squash), 7f, Paper);
+        for (int side = -1; side <= 1; side += 2)
+        {
+            Rounded(mesh, new(side * 13f - 2.5f, -23f, 5f, 4f), 2f, peach);
+            Rounded(mesh, new(side * 8f - 2f, -19f - squash, 4f, 5f), 2f, Ink);
+        }
+        Triangle(mesh, new(-3f, -20f), new(3f, -20f), new(0f, -23f), Edge);
 
         // Luna: pointed paper hood, face and boots. No arrow resembling a key input.
         Triangle(mesh, new(-15f, height + 7f), new(-4f, height + 21f), new(13f, height + 9f), Ink);

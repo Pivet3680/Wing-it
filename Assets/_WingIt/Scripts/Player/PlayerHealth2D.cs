@@ -45,33 +45,29 @@ public class PlayerHealth2D : MonoBehaviour
     }
     public void TakeDamage(int damage, Vector2 damageSource)
     {
-        // 사망, 무적, 잘못된 피해량 검사
-        if(_stageComplete || _isDead || IsInvincible || damage <= 0)
-        {
-            return;
-        }
+        if (!IsInvincible && ApplyDamage(damage))
+            _movement?.TakeHit(damageSource);
+    }
 
-        // 현재 체력 감소
-        _currentHealth = Mathf.Max(0, _currentHealth - damage);
-        NotifyHealthChanged();
+    // 낙사는 피격 무적 중에도 한 칸을 잃는다. 살아남은 경우에만 복귀한다.
+    internal bool TakeFallDamage() => ApplyDamage(1);
 
-        Debug.Log($"Player Hp : {_currentHealth}/{_maxHealth}");
+    private bool ApplyDamage(int damage)
+    {
+        if (_stageComplete || _isDead || damage <= 0)
+            return false;
 
-        // 사망처리
-        if(_currentHealth <= 0)
+        if (damage >= _currentHealth)
         {
             Die();
-            return;
+            return false;
         }
 
-        // 무적 시간 설정
+        _currentHealth -= damage;
         _invincibleUntil = Time.time + _invincibleDuration;
-
-        // 넉백 및 피격 애니메이션 실행
-        if(_movement != null)
-        {
-            _movement.TakeHit(damageSource);
-        }
+        NotifyHealthChanged();
+        Debug.Log($"Player Hp : {_currentHealth}/{_maxHealth}");
+        return true;
     }
 
     public void Heal(int amount)

@@ -51,7 +51,7 @@ public sealed class StageCheckpoint2D : MonoBehaviour
         if (_activatedPaper)
             _flag.sharedMaterial = _activatedPaper;
 
-        // Loading a retry restores the final pose without releasing the paper again.
+        // 앞선 깃발은 펼친 상태만 표시하고 현재 도달한 깃발만 연출한다.
         if (!playEffect)
         {
             _flag.sprite = _paper[_paper.Length - 1];

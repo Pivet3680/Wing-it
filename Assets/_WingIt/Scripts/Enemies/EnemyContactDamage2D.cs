@@ -3,9 +3,10 @@ using UnityEngine;
 public class EnemyContactDamage2D : MonoBehaviour
 {
     [Header("Damage Settings")]
-    [SerializeField, Min(1)] private int _damage = 1;
+    [SerializeField, Min(1), Tooltip("루나가 몸통에 닿았을 때 잃는 체력.")] private int _damage = 1;
 
     [SerializeField] private LayerMask _playerLayers;
+    internal LayerMask PlayerLayers => _playerLayers;
 
     private EnemyHealth2D _enemyHealth;
     private EnemyStomp _head;
@@ -30,10 +31,10 @@ public class EnemyContactDamage2D : MonoBehaviour
         TryDamagePlayer(collision.collider);
     }
 
-    private void TryDamagePlayer(Collider2D other)
+    internal void TryDamagePlayer(Collider2D other)
     {
         // 죽은 몬스터는 피해를 줄 수 없음
-        if (_enemyHealth != null && _enemyHealth.IsDead)
+        if (!isActiveAndEnabled || (_enemyHealth != null && _enemyHealth.IsDead))
             return;
 
         // 플레이어 레이어인지 검사

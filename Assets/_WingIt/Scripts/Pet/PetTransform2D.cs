@@ -311,7 +311,7 @@ public class PetTransform2D : MonoBehaviour
         _petFollow?.SnapToPlayer();
     }
 
-    private void SetDefaultMode()
+    internal void SetDefaultMode(bool stopLaunch = true)
     {
         // 블록 상태에서 복귀할 때만 쿨타임 시작
         if (_isBlock)
@@ -322,8 +322,9 @@ public class PetTransform2D : MonoBehaviour
         // 기본형으로 상태 변경
         _isBlock = false;
 
-        // 발사 중이라면 중단
-        _launcher?.StopLaunch();
+        // 정상 종료 시 마지막 타격의 파편과 소리는 끝까지 재생한다.
+        if (stopLaunch)
+            _launcher?.StopLaunch();
 
         _rb.constraints = RigidbodyConstraints2D.FreezeRotation;
 

@@ -27,7 +27,9 @@ public class EnemyMovement2D : MonoBehaviour
 
     [Header("Patrol Settings")]
     [SerializeField] private bool _enablePatrol = true;
-    [SerializeField, Min(0f)] private float _patrolSpeed = 1.5f;
+    [SerializeField, Min(0f), Tooltip("순찰 중 이동 속도(유닛/초). 0이면 제자리에 머뭅니다.")] private float _patrolSpeed = 1.5f;
+    [SerializeField, Min(0f), Tooltip("시작점에서 좌우 각각의 최대 순찰 거리. 0이면 벽과 낭떠러지만 검사합니다.")]
+    private float _patrolDistance;
     [SerializeField] private bool _preventFallDuringPatrol = true;
 
     [Header("Chase Settings")]
@@ -58,9 +60,11 @@ public class EnemyMovement2D : MonoBehaviour
     private Camera _mainCamera;
 
     private int _moveDirection;
+    private float _patrolOriginX;
 
     public EnemyState CurrentState => _currentState;
     public int FacingDirection => _moveDirection;
+    internal LayerMask TerrainLayers => _groundLayer | _obstacleLayer;
 
     private void Awake()
     {
@@ -91,6 +95,7 @@ public class EnemyMovement2D : MonoBehaviour
 
     private void Start()
     {
+        _patrolOriginX = _rb.position.x;
         if (_player == null)
         {
             GameObject playerObject =
@@ -175,18 +180,12 @@ public class EnemyMovement2D : MonoBehaviour
             return;
         }
 
-        if (IsDirectionBlocked(
-            _moveDirection,
-            _preventFallDuringPatrol,
-            _patrolSpeed))
+        if (PatrolBlocked(_moveDirection))
         {
             int oppositeDirection = -_moveDirection;
 
             // 반대쪽도 이동할 수 없다면 정지
-            if (IsDirectionBlocked(
-                oppositeDirection,
-                _preventFallDuringPatrol,
-                _patrolSpeed))
+            if (PatrolBlocked(oppositeDirection))
             {
                 StopMovement();
                 return;
@@ -197,6 +196,14 @@ public class EnemyMovement2D : MonoBehaviour
 
         UpdateFacing();
         Move(_patrolSpeed);
+    }
+
+    private bool PatrolBlocked(int direction)
+    {
+        float nextDistance = (_rb.position.x - _patrolOriginX) * direction
+                             + _patrolSpeed * Time.fixedDeltaTime;
+        return (_patrolDistance > 0f && nextDistance > _patrolDistance)
+               || IsDirectionBlocked(direction, _preventFallDuringPatrol, _patrolSpeed);
     }
 
     // ==============================
@@ -271,7 +278,7 @@ public class EnemyMovement2D : MonoBehaviour
     // Environment Detection
     // ==============================
 
-    private bool IsDirectionBlocked(
+    internal bool IsDirectionBlocked(
         int direction,
         bool preventFall,
         float speed)
@@ -295,14 +302,11 @@ public class EnemyMovement2D : MonoBehaviour
             + _wallCheckDistance
             + speed * Time.fixedDeltaTime;
 
-        LayerMask combinedLayer =
-            _groundLayer | _obstacleLayer;
-
         RaycastHit2D hit = Physics2D.Raycast(
             origin,
             Vector2.right * direction,
             distance,
-            combinedLayer
+            TerrainLayers
         );
 
         return hit.collider != null;

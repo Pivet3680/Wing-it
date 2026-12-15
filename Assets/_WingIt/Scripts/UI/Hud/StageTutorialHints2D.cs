@@ -46,7 +46,8 @@ public sealed class StageTutorialHints2D : MonoBehaviour
                 card.anchorMin = card.anchorMax = Vector2.one * 0.5f;
                 card.localScale = new Vector3(_promptScale, _promptScale, 1f);
                 // The pivot is at the top; center the icon-and-label group, not the pivot.
-                float lift = card.name == StompBoostCard ? 148f : 0f;
+                float lift = card.name == StompBoostCard || card.name == "Inky Launch" ||
+                             card.name == "Fire" ? 148f : 0f;
                 card.anchoredPosition = new Vector2(0f, 45f * _promptScale + lift);
             }
         }
@@ -69,6 +70,8 @@ public sealed class StageTutorialHints2D : MonoBehaviour
             case "Spikes and Stairs": prompt = TutorialInputGlyph2D.Prompt.Jump; label = "점프"; break;
             case "Air Dash": prompt = TutorialInputGlyph2D.Prompt.Dash; label = "대시"; break;
             case "Shoot": prompt = TutorialInputGlyph2D.Prompt.Fire; label = "발사"; break;
+            case "Fire": prompt = TutorialInputGlyph2D.Prompt.Fire; label = "발사"; break;
+            case "Inky Launch": prompt = TutorialInputGlyph2D.Prompt.Launch; label = "잉키 발사"; break;
             default: return;
         }
 
@@ -81,11 +84,13 @@ public sealed class StageTutorialHints2D : MonoBehaviour
             if (child != title.transform)
                 child.gameObject.SetActive(false);
 
+        bool showStomp = card.name == "Shoot";
         float panelWidth = prompt switch
         {
             TutorialInputGlyph2D.Prompt.Jump when card.name == StompBoostCard => 218f,
             TutorialInputGlyph2D.Prompt.Block => 172f,
-            TutorialInputGlyph2D.Prompt.Fire => 270f,
+            TutorialInputGlyph2D.Prompt.Launch => 166f,
+            TutorialInputGlyph2D.Prompt.Fire => showStomp ? 270f : 120f,
             TutorialInputGlyph2D.Prompt.Dash => 224f,
             TutorialInputGlyph2D.Prompt.Move => 150f,
             _ => 116f
@@ -96,16 +101,16 @@ public sealed class StageTutorialHints2D : MonoBehaviour
         panel.transform.SetAsFirstSibling();
 
         TutorialInputGlyph2D icon = AddImage<TutorialInputGlyph2D>(
-            card.transform, "Input Icons", new Vector2(prompt == TutorialInputGlyph2D.Prompt.Fire ? -67 : 0, -31), new Vector2(200, 64));
+            card.transform, "Input Icons", new Vector2(showStomp ? -67 : 0, -31), new Vector2(200, 64));
         icon.Configure(prompt);
 
-        float titleX = prompt == TutorialInputGlyph2D.Prompt.Fire ? -67 : 0;
+        float titleX = showStomp ? -67 : 0;
         StyleLabel(title, title.font, label, titleX, -78, 27);
-        if (prompt == TutorialInputGlyph2D.Prompt.Block || card.name == StompBoostCard)
+        if (prompt is TutorialInputGlyph2D.Prompt.Block or TutorialInputGlyph2D.Prompt.Launch || card.name == StompBoostCard)
             title.rectTransform.sizeDelta = new Vector2(panelWidth - 7f, 38);
         title.transform.SetAsLastSibling();
 
-        if (prompt == TutorialInputGlyph2D.Prompt.Fire)
+        if (showStomp)
         {
             TutorialInputGlyph2D stomp = AddImage<TutorialInputGlyph2D>(
                 card.transform, "Stomp Demo", new Vector2(67, -31), new Vector2(80, 82));
@@ -125,6 +130,9 @@ public sealed class StageTutorialHints2D : MonoBehaviour
                 break;
             case TutorialInputGlyph2D.Prompt.Jump:
                 AddKeyLetter(card.transform, title.font, "W", 0, 24);
+                break;
+            case TutorialInputGlyph2D.Prompt.Launch:
+                AddKeyLetter(card.transform, title.font, "Space", 0, 21);
                 break;
             case TutorialInputGlyph2D.Prompt.Dash:
                 AddKeyLetter(card.transform, title.font, "W", -66, 24);

@@ -25,7 +25,8 @@ public class PetLauncher2D : MonoBehaviour
 
     private static readonly int LaunchState = Animator.StringToHash("Base Layer.Launch");
     private static readonly int IdleState = Animator.StringToHash("Base Layer.Idle");
-    private const float ContactPoseTime = 0.28f / 1.2f;
+    private const float ContactPoseTime = .10f / .64f;
+    private InkyLaunchFeedback2D _feedback;
 
     private readonly List<RaycastHit2D> _launchHits = new();
     private Rigidbody2D _rb;
@@ -42,6 +43,7 @@ public class PetLauncher2D : MonoBehaviour
     {
         _rb = GetComponent<Rigidbody2D>();
         _petTransform = GetComponent<PetTransform2D>();
+        _feedback = GetComponent<InkyLaunchFeedback2D>();
     }
 
     public bool TryPrepareKick(Collider2D player, float range, out int direction)
@@ -113,6 +115,9 @@ public class PetLauncher2D : MonoBehaviour
         _remainingDistance = _maxLaunchDistance;
         _remainingTime = _maxLaunchDuration;
         IsLaunching = true;
+        if (_feedback && _petTransform.BlockAnimator &&
+            _petTransform.BlockAnimator.TryGetComponent(out SpriteRenderer art))
+            _feedback.Launch(art, _petTransform.BlockCollider.bounds, direction, speed);
     }
 
     private void FixedUpdate()
@@ -124,8 +129,9 @@ public class PetLauncher2D : MonoBehaviour
         Vector2 direction = Vector2.right * _launchDirection;
         Collider2D block = _petTransform.BlockCollider;
         Bounds bounds = block.bounds;
-        // 바닥 접촉 여유만큼 아래쪽을 올려 동일한 타일맵의 벽을 검사한다.
-        float floorClearance = Mathf.Min(Physics2D.defaultContactOffset, bounds.size.y * 0.1f);
+        // 착지 직후 바닥에 조금 겹치면 같은 CompositeCollider2D의 벽이 가려진다.
+        // 벽 검사만 접촉 여유보다 높이고 실제 블록과 적중 범위는 그대로 둔다.
+        float floorClearance = Mathf.Min(3f * Physics2D.defaultContactOffset, bounds.size.y * 0.1f);
         Vector2 center = (Vector2)bounds.center + Vector2.up * (floorClearance * 0.5f);
         Vector2 size = (Vector2)bounds.size - Vector2.up * floorClearance;
         ContactFilter2D filter = new() { useTriggers = true };
@@ -150,8 +156,13 @@ public class PetLauncher2D : MonoBehaviour
         _rb.position += direction * travel;
         _remainingDistance -= travel;
         _remainingTime -= stepTime;
+        if (blocked && _feedback && travel > 0f)
+            _feedback.Bump(bounds.center + (Vector3)direction * (bounds.extents.x + travel));
         if (blocked || _remainingDistance <= 0.0001f || _remainingTime <= 0.0001f)
-            StopLaunch();
+        {
+            EndFlight();
+            _petTransform.SetDefaultMode(stopLaunch: false);
+        }
     }
 
     private void CheckEnemyHits
@@ -196,7 +207,13 @@ public class PetLauncher2D : MonoBehaviour
                     GetComponentInChildren<EnemyStomp>();
             }
 
-            enemy?.TryDefeatByBlock(direction.x);
+            if (!enemy) continue;
+            // Snapshot the contact before the defeat disables the target's colliders.
+            Bounds target = hit.collider.bounds;
+            Vector3 point = target.center;
+            point.x -= direction.x * target.extents.x;
+            if (enemy.TryDefeatByBlock(direction.x, _feedback ? _feedback.HitStop : 0f) && _feedback)
+                _feedback.Impact(point);
         }
     }
 
@@ -228,9 +245,16 @@ public class PetLauncher2D : MonoBehaviour
 
     public void StopLaunch()
     {
+        if (_feedback) _feedback.Clear();
         CancelPreparedKick();
+        EndFlight();
+    }
+
+    private void EndFlight()
+    {
         if (!IsLaunching) return;
         IsLaunching = false;
+        if (_feedback) _feedback.EndFlight();
         ResetLaunchVisual();
     }
 }

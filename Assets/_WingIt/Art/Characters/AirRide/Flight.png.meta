@@ -1,0 +1,384 @@
+fileFormatVersion: 2
+guid: a24f4e09878fb1b46b839b89b473ea75
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4795363162621231457
+    second: Flight_0
+  - first:
+      213: -3652676412848291748
+    second: Flight_1
+  - first:
+      213: -596950462376016933
+    second: Flight_2
+  - first:
+      213: -4538786591655478766
+    second: Flight_3
+  - first:
+      213: 8639066506597270619
+    second: Flight_4
+  - first:
+      213: -4262185617143388622
+    second: Flight_5
+  - first:
+      213: 5066340549283584134
+    second: Flight_6
+  - first:
+      213: 7784096630628774620
+    second: Flight_7
+  - first:
+      213: 624892691946627188
+    second: Flight_8
+  - first:
+      213: -3066163259945249742
+    second: Flight_9
+  - first:
+      213: 6304285722794839683
+    second: Flight_10
+  - first:
+      213: -6020851179778265045
+    second: Flight_11
+  - first:
+      213: -6127659801541343650
+    second: Flight_12
+  - first:
+      213: 8473144466548620726
+    second: Flight_13
+  - first:
+      213: 1235745097543722082
+    second: Flight_14
+  - first:
+      213: 1395447935430839193
+    second: Flight_15
+  - first:
+      213: -1663004425147767626
+    second: Flight_16
+  - first:
+      213: -7619543786287605191
+    second: Flight_17
+  - first:
+      213: 7395353139714102588
+    second: Flight_18
+  - first:
+      213: 8191834697651946922
+    second: Flight_19
+  - first:
+      213: 7256810375371952046
+    second: Flight_20
+  - first:
+      213: 7635529016357484801
+    second: Flight_21
+  - first:
+      213: -5678831527699298490
+    second: Flight_22
+  - first:
+      213: 6300429006583397939
+    second: Flight_23
+  - first:
+      213: -5121139623081528473
+    second: Flight_24
+  - first:
+      213: 2735811877630694284
+    second: Flight_25
+  - first:
+      213: -515712395711139186
+    second: Flight_26
+  - first:
+      213: 6618564225216523641
+    second: Flight_27
+  - first:
+      213: 5370821748456563852
+    second: Flight_28
+  - first:
+      213: -7373887076935419383
+    second: Flight_29
+  - first:
+      213: -702453270087836675
+    second: Flight_30
+  - first:
+      213: 8858784794582212559
+    second: Flight_31
+  - first:
+      213: 5993448374035592139
+    second: Flight_32
+  - first:
+      213: 892921004157178649
+    second: Flight_33
+  - first:
+      213: 6063209261225771032
+    second: Flight_34
+  - first:
+      213: -5612430445827428351
+    second: Flight_35
+  - first:
+      213: -3149314306029929364
+    second: Flight_36
+  - first:
+      213: 1143798306708033210
+    second: Flight_37
+  - first:
+      213: -7776630106793735247
+    second: Flight_38
+  - first:
+      213: 2399548444339272347
+    second: Flight_39
+  - first:
+      213: 3543949431653151336
+    second: Flight_40
+  - first:
+      213: 498553051914972908
+    second: Flight_41
+  - first:
+      213: -650206880209060929
+    second: Flight_42
+  - first:
+      213: 5910022408782611125
+    second: Flight_43
+  - first:
+      213: -3205458680165071461
+    second: Flight_44
+  - first:
+      213: 4656645525570556070
+    second: Flight_45
+  - first:
+      213: 6330025265288458328
+    second: Flight_46
+  - first:
+      213: -2022082198115806228
+    second: Flight_47
+  - first:
+      213: -733291733561608295
+    second: Flight_48
+  - first:
+      213: 2891710218342689375
+    second: Flight_49
+  - first:
+      213: 1968645387816494043
+    second: Flight_50
+  - first:
+      213: 5902169778770746805
+    second: Flight_51
+  - first:
+      213: 2880717234965641135
+    second: Flight_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Luna Cast
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 629
+        width: 506
+        height: 601
+      alignment: 9
+      pivot: {x: 0.508, y: 0.092}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a72d572b251fd49bd219eba7d0c50b
+      internalID: 585972355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Inky
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 666
+        width: 500
+        height: 523
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91dfdc4c51e52a04cafc6ec5c0e5fbc4
+      internalID: -115465472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bat Wing
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 60
+        width: 607
+        height: 474
+      alignment: 9
+      pivot: {x: 0.92, y: 0.105}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ce60590e46774947bb5aeacc13d8cb4
+      internalID: 1841713100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Casting Arm
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 126
+        width: 541
+        height: 319
+      alignment: 9
+      pivot: {x: 0.116, y: 0.535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f95592989bdd884ca3328e32b718994
+      internalID: -644376229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d62826e65b6514a48bac89baadee508c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bat Wing: 1841713100
+      Casting Arm: -644376229
+      Inky: -115465472
+      Luna Cast: 585972355
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

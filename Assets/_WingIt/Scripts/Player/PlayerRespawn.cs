@@ -18,10 +18,6 @@ public class PlayerRespawn : MonoBehaviour
     private PlayerMovement2D _movement;
     private Vector2 _initialPosition;
     private StageCheckpoint2D _currentCheckpoint;
-    private static (string scenePath, int progressionIndex)? _pendingRetry;
-
-    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    private static void ClearRetry() => _pendingRetry = null;
 
     private void Awake()
     {
@@ -31,23 +27,12 @@ public class PlayerRespawn : MonoBehaviour
         _initialPosition = _rb.position;
     }
 
-    private void Start()
-    {
-        if (_pendingRetry is not { } retry || retry.scenePath != gameObject.scene.path)
-            return;
-
-        _pendingRetry = null;
-        var checkpoint = Array.Find(_checkpoints, c => c != null && c.ProgressionIndex == retry.progressionIndex);
-        if (checkpoint != null && checkpoint.SpawnPoint != null)
-        {
-            SetCheckpoint(checkpoint, false);
-            Respawn();
-        }
-    }
-
     private void Update()
     {
-        if (_rb.position.y < _deathY && Time.timeScale > 0f && (_health == null || !_health.IsDead))
+        if (Time.timeScale <= 0f || _rb.position.y >= _deathY)
+            return;
+
+        if (_health == null || _health.TakeFallDamage())
             Respawn();
     }
 
@@ -59,23 +44,13 @@ public class PlayerRespawn : MonoBehaviour
         if (_currentCheckpoint != null && checkpoint.ProgressionIndex <= _currentCheckpoint.ProgressionIndex)
             return;
 
-        if (Array.IndexOf(_checkpoints, checkpoint) >= 0)
-            SetCheckpoint(checkpoint, true);
-    }
+        if (Array.IndexOf(_checkpoints, checkpoint) < 0)
+            return;
 
-    private void SetCheckpoint(StageCheckpoint2D checkpoint, bool playEffect)
-    {
         _currentCheckpoint = checkpoint;
         foreach (var marker in _checkpoints)
             if (marker != null)
-                marker.ShowProgress(checkpoint.ProgressionIndex, playEffect && marker == checkpoint);
-    }
-
-    // 게임 오버 메뉴에서 같은 씬을 다시 불러올 때 한 번만 사용한다.
-    public void QueueCheckpointRetry()
-    {
-        if (_currentCheckpoint != null)
-            _pendingRetry = (gameObject.scene.path, _currentCheckpoint.ProgressionIndex);
+                marker.ShowProgress(checkpoint.ProgressionIndex, marker == checkpoint);
     }
 
     private void Respawn()

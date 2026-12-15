@@ -34,6 +34,9 @@
 | 0010 | 골인 기록 확정과 책장 전환 분리 | 2026-12-14 | 확정 | [0010-storybook-finish.md](0010-storybook-finish.md) |
 | 0011 | 스테이지별 삽화와 공용 결과 엽서 | 2026-12-14 | 확정 | [0011-stage-postcards.md](0011-stage-postcards.md) |
 | 0012 | 적 밟기 반동과 점프 입력 시점 | 2026-12-14 | 확정 | [0012-stomp-bounce-timing.md](0012-stomp-bounce-timing.md) |
+| 0013 | 방어형 적의 공격별 반응과 플레이어 통과 | 2026-12-14 | 확정 | [0013-enemy-defense.md](0013-enemy-defense.md) |
+| 0014 | 태엽 토끼의 순찰과 돌진 제어 | 2026-12-14 | 확정 | [0014-clockwork-bunny.md](0014-clockwork-bunny.md) |
+| 0015 | 루나와 잉키의 공중 탑승 조작 분리 | 2026-12-14 | 확정 | [0015-air-ride.md](0015-air-ride.md) |
 
 새 ADR을 추가하면 번호, 제목, 결정 날짜(`YYYY-MM-DD`), 상태 및 상대 경로 링크를 함께 기록한다.
 
